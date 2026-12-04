@@ -864,42 +864,25 @@ def build_azota_c4_p1():
                 style_option_paragraph_xml(op, ans, orig_qnum)
                 append_el(op)
 
-        # ----- LỜI GIẢI CHUẨN AZOTA -----
-        p_lg = doc.add_paragraph()
-        p_lg.paragraph_format.space_before = Pt(3)
-        p_lg.paragraph_format.space_after = Pt(2)
-        r_lg = p_lg.add_run("Lời giải:")
-        r_lg.font.name = "Times New Roman"
-        r_lg.font.size = Pt(12)
+        # (Không xuất phần Lời giải và Chọn đáp án theo yêu cầu)
 
-        if orig_qnum in SOL_OVERRIDE:
-            make_chem_paragraph(doc, SOL_OVERRIDE[orig_qnum], before_pt=1, after_pt=2)
-        elif patch and "sol" in patch:
-            make_chem_paragraph(doc, patch["sol"], before_pt=1, after_pt=2)
-        elif q["sol_els"]:
-            valid_sol_written = False
-            for s_el in q["sol_els"]:
-                sp = copy.deepcopy(s_el)
-                stxt = get_p_text(sp).strip()
-                if not stxt and not has_visual_or_math(sp):
-                    continue
-                for r in sp.xpath("./w:r"):
-                    normalize_run_font(r, force_black=True, clear_underline=False, size_pt=12)
-                set_para_spacing(sp, before_pt=1, after_pt=2)
-                append_el(sp)
-                valid_sol_written = True
-            if not valid_sol_written:
-                make_chem_paragraph(doc, f"Chọn đáp án {ans}.", before_pt=1, after_pt=2)
-        else:
-            make_chem_paragraph(doc, f"Chọn đáp án {ans}.", before_pt=1, after_pt=2)
-
-    # 3. Lưu file vào cả 2 vị trí chuẩn
+    # 3. Lưu file vào cả 2 vị trí chuẩn (xử lý an toàn nếu file đang mở trong Word)
+    saved_paths = []
     for out_p in (OUT_PATH_1, OUT_PATH_2):
         os.makedirs(os.path.dirname(out_p), exist_ok=True)
-        doc.save(out_p)
-        print(f"  + Đã lưu: {out_p}")
+        try:
+            doc.save(out_p)
+            print(f"  + Đã lưu: {out_p}")
+            saved_paths.append(out_p)
+        except PermissionError:
+            base, ext = os.path.splitext(out_p)
+            alt_p = base + "_KhongLoiGiai" + ext
+            doc.save(alt_p)
+            print(f"  [!] File gốc đang mở trong Word, đã lưu sang: {alt_p}")
+            saved_paths.append(alt_p)
 
-    print("\n=== HOÀN TẤT XUẤT FILE AZOTA CHƯƠNG 4 (POLYMER - 149 CÂU 4 LỰA CHỌN) ===")
+    print("\n=== HOÀN TẤT XUẤT FILE AZOTA CHƯƠNG 4 (POLYMER - 149 CÂU 4 LỰA CHỌN, KHÔNG LỜI GIẢI) ===")
+    return saved_paths
 
 
 if __name__ == "__main__":
