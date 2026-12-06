@@ -1,0 +1,632 @@
+{
+  "summary": {
+    "C1": {
+      "before_total": 350,
+      "before_p2": 72,
+      "nap_extracted": 90,
+      "incomplete_skipped": 0,
+      "dup_with_bank": 10,
+      "dup_within_nap": 4,
+      "added_unique": 76,
+      "added_with_images": 9,
+      "after_total": 426,
+      "after_p2": 148
+    },
+    "C2": {
+      "before_total": 266,
+      "before_p2": 32,
+      "nap_extracted": 69,
+      "incomplete_skipped": 0,
+      "dup_with_bank": 16,
+      "dup_within_nap": 0,
+      "added_unique": 53,
+      "added_with_images": 2,
+      "after_total": 319,
+      "after_p2": 85
+    },
+    "C3": {
+      "before_total": 349,
+      "before_p2": 44,
+      "nap_extracted": 102,
+      "incomplete_skipped": 0,
+      "dup_with_bank": 10,
+      "dup_within_nap": 0,
+      "added_unique": 92,
+      "added_with_images": 17,
+      "after_total": 441,
+      "after_p2": 136
+    },
+    "C4": {
+      "before_total": 256,
+      "before_p2": 47,
+      "nap_extracted": 51,
+      "incomplete_skipped": 0,
+      "dup_with_bank": 8,
+      "dup_within_nap": 0,
+      "added_unique": 43,
+      "added_with_images": 6,
+      "after_total": 299,
+      "after_p2": 90
+    },
+    "C5": {
+      "before_total": 343,
+      "before_p2": 63,
+      "nap_extracted": 70,
+      "incomplete_skipped": 1,
+      "dup_with_bank": 9,
+      "dup_within_nap": 0,
+      "added_unique": 60,
+      "added_with_images": 4,
+      "after_total": 403,
+      "after_p2": 123
+    },
+    "C6": {
+      "before_total": 194,
+      "before_p2": 12,
+      "nap_extracted": 80,
+      "incomplete_skipped": 0,
+      "dup_with_bank": 0,
+      "dup_within_nap": 0,
+      "added_unique": 80,
+      "added_with_images": 2,
+      "after_total": 274,
+      "after_p2": 92
+    },
+    "C7": {
+      "before_total": 155,
+      "before_p2": 30,
+      "nap_extracted": 62,
+      "incomplete_skipped": 0,
+      "dup_with_bank": 0,
+      "dup_within_nap": 0,
+      "added_unique": 62,
+      "added_with_images": 3,
+      "after_total": 217,
+      "after_p2": 92
+    },
+    "C8": {
+      "before_total": 140,
+      "before_p2": 31,
+      "nap_extracted": 75,
+      "incomplete_skipped": 0,
+      "dup_with_bank": 0,
+      "dup_within_nap": 1,
+      "added_unique": 74,
+      "added_with_images": 7,
+      "after_total": 214,
+      "after_p2": 105
+    }
+  },
+  "duplicates": [
+    {
+      "chap": "C1",
+      "lesson": "C1_B1",
+      "orig_q_num": 2,
+      "type": "BANK",
+      "matched_with": "C1-P2-TH-200",
+      "reason": "exact (1.00)",
+      "stem": "Isopropyl formate là một ester có trong cà phê Arabica (còn gọi là cà phê chè)."
+    },
+    {
+      "chap": "C1",
+      "lesson": "C1_B1",
+      "orig_q_num": 4,
+      "type": "BANK",
+      "matched_with": "C1-P2-TH-201",
+      "reason": "exact (1.00)",
+      "stem": "Cho các thông tin trong bảng sau:"
+    },
+    {
+      "chap": "C1",
+      "lesson": "C1_B1",
+      "orig_q_num": 6,
+      "type": "BANK",
+      "matched_with": "C1-P2-TH-202",
+      "reason": "full (0.99)",
+      "stem": "Cho ba hợp chất butan-1-ol, propanoic acid, methyl acetate và các giá trị nhiệt độ sôi (kh"
+    },
+    {
+      "chap": "C1",
+      "lesson": "C1_B1",
+      "orig_q_num": 9,
+      "type": "SELF",
+      "matched_with": "C1_B1_ESTER_Q8",
+      "reason": "full (0.82)",
+      "stem": "Tiến hành các thí nghiệm theo các bước sau:"
+    },
+    {
+      "chap": "C1",
+      "lesson": "C1_B1",
+      "orig_q_num": 32,
+      "type": "BANK",
+      "matched_with": "C1-P2-TH-262",
+      "reason": "full (0.97)",
+      "stem": "Một học sinh tiến hành tổng hợp isoamyl acetate (thành phần chính của dầu chuối) từ acetic"
+    },
+    {
+      "chap": "C1",
+      "lesson": "C1_B1",
+      "orig_q_num": 38,
+      "type": "SELF",
+      "matched_with": "C1_B1_ESTER_Q37",
+      "reason": "stmts=3/4 (0.75)",
+      "stem": "Cho sơ đồ phản ứng:"
+    },
+    {
+      "chap": "C1",
+      "lesson": "C1_B1",
+      "orig_q_num": 42,
+      "type": "SELF",
+      "matched_with": "C1_B1_ESTER_Q41",
+      "reason": "full (0.83)",
+      "stem": "Cho E (C3H6O3) và F (C4H6O4) là hai chất hữu cơ mạch hở đều tạo từ carboxylic acid và alco"
+    },
+    {
+      "chap": "C1",
+      "lesson": "C1_B1",
+      "orig_q_num": 47,
+      "type": "SELF",
+      "matched_with": "C1_B1_ESTER_Q46",
+      "reason": "full (0.83)",
+      "stem": "Phân tích nguyên tố hợp chất hữu cơ mạch hở E cho kết quả phần trăm khối lượng carbon, hyd"
+    },
+    {
+      "chap": "C1",
+      "lesson": "C1_B1",
+      "orig_q_num": 3,
+      "type": "BANK",
+      "matched_with": "C1-P2-TH-304",
+      "reason": "full (1.00)",
+      "stem": "Với acid béo không no, số thứ tự chỉ vị trí liên kết đôi (C=C) đầu tiên tính từ đuôi CH3 l"
+    },
+    {
+      "chap": "C1",
+      "lesson": "C1_B1",
+      "orig_q_num": 18,
+      "type": "BANK",
+      "matched_with": "C1-P2-TH-308",
+      "reason": "full (0.82)",
+      "stem": "Triglyceride đóng vai trò là nguồn cung cấp năng lượng và chuyên chở các chất béo trong qu"
+    },
+    {
+      "chap": "C1",
+      "lesson": "C1_B2",
+      "orig_q_num": 1,
+      "type": "BANK",
+      "matched_with": "C1-P2-TH-336",
+      "reason": "full (1.00)",
+      "stem": "Xà phòng là hỗn hợp muối sodium và potassium của các acid béo và các chất phụ gia. Thành p"
+    },
+    {
+      "chap": "C1",
+      "lesson": "C1_B2",
+      "orig_q_num": 2,
+      "type": "BANK",
+      "matched_with": "C1-P2-TH-337",
+      "reason": "exact (1.00)",
+      "stem": "Chất giặt rửa tổng hợp là các chất được tổng hợp hóa học, có tác dụng giặt rửa như xà phòn"
+    },
+    {
+      "chap": "C1",
+      "lesson": "C1_B2",
+      "orig_q_num": 4,
+      "type": "BANK",
+      "matched_with": "C1-P2-VD-338",
+      "reason": "full (0.99)",
+      "stem": "Trong công nghiệp, để sản xuất xà phòng, người ta thường đun chất béo (mỡ động vật, dầu th"
+    },
+    {
+      "chap": "C1",
+      "lesson": "C1_B2",
+      "orig_q_num": 5,
+      "type": "BANK",
+      "matched_with": "C1-P2-TH-339",
+      "reason": "full (1.00)",
+      "stem": "Có hai ống nghiệm được đánh số (1) và (2). Ống nghiệm (1) chứa 3 mL nước cất và 3 giọt dun"
+    },
+    {
+      "chap": "C2",
+      "lesson": "C2_B4",
+      "orig_q_num": 7,
+      "type": "BANK",
+      "matched_with": "C2-P2-TH-163",
+      "reason": "exact (1.00)",
+      "stem": "Fructose có công thức phân tử C6H12O6. Tương tự glucose, fructose tồn tại đồng thời ở dạng"
+    },
+    {
+      "chap": "C2",
+      "lesson": "C2_B4",
+      "orig_q_num": 8,
+      "type": "BANK",
+      "matched_with": "C2-P2-TH-164",
+      "reason": "exact (1.00)",
+      "stem": "Các nghiên cứu sâu hơn về cấu tạo cho biết glucose có một dạng mạch hở và hai dạng mạch vò"
+    },
+    {
+      "chap": "C2",
+      "lesson": "C2_B4",
+      "orig_q_num": 15,
+      "type": "BANK",
+      "matched_with": "C2-P2-VD-167",
+      "reason": "stmts=3/4 (0.75)",
+      "stem": "Tiến hành thí nghiệm theo các bước sau:"
+    },
+    {
+      "chap": "C2",
+      "lesson": "C2_B4",
+      "orig_q_num": 16,
+      "type": "BANK",
+      "matched_with": "C2-P2-VD-166",
+      "reason": "exact (1.00)",
+      "stem": "Tiến hành thí nghiệm theo các bước sau:"
+    },
+    {
+      "chap": "C2",
+      "lesson": "C2_B4",
+      "orig_q_num": 17,
+      "type": "BANK",
+      "matched_with": "C2-P2-VD-167",
+      "reason": "exact (1.00)",
+      "stem": "Tiến hành thí nghiệm theo các bước sau:"
+    },
+    {
+      "chap": "C2",
+      "lesson": "C2_B4",
+      "orig_q_num": 19,
+      "type": "BANK",
+      "matched_with": "C2-P2-VD-167",
+      "reason": "stmts=3/4 (0.75)",
+      "stem": "Tiến hành thí nghiệm theo các bước sau:"
+    },
+    {
+      "chap": "C2",
+      "lesson": "C2_B4",
+      "orig_q_num": 20,
+      "type": "BANK",
+      "matched_with": "C2-P2-VD-166",
+      "reason": "full (0.84)",
+      "stem": "Tiến hành thí nghiệm theo các bước sau:"
+    },
+    {
+      "chap": "C2",
+      "lesson": "C2_B4",
+      "orig_q_num": 21,
+      "type": "BANK",
+      "matched_with": "C2-P2-VD-166",
+      "reason": "stmts=3/4 (0.75)",
+      "stem": "Tiến hành thí nghiệm theo các bước sau:"
+    },
+    {
+      "chap": "C2",
+      "lesson": "C2_B5",
+      "orig_q_num": 1,
+      "type": "BANK",
+      "matched_with": "C2-P2-TH-202",
+      "reason": "exact (1.00)",
+      "stem": "Saccharose được cấu tạo từ một đơn vị α-glucose và một đơn vị β-fructose. Công thức cấu tạ"
+    },
+    {
+      "chap": "C2",
+      "lesson": "C2_B5",
+      "orig_q_num": 2,
+      "type": "BANK",
+      "matched_with": "C2-P2-TH-203",
+      "reason": "exact (1.00)",
+      "stem": "Phân tử maltose được tạo bởi hai đơn vị glucose, liên kết với nhau qua nguyên tử oxygen gi"
+    },
+    {
+      "chap": "C2",
+      "lesson": "C2_B5",
+      "orig_q_num": 4,
+      "type": "BANK",
+      "matched_with": "C2-P2-TH-204",
+      "reason": "full (1.00)",
+      "stem": "Cấu trúc phân tử saccharose và maltose được cho dưới đây:"
+    },
+    {
+      "chap": "C2",
+      "lesson": "C2_B5",
+      "orig_q_num": 12,
+      "type": "BANK",
+      "matched_with": "C2-P2-VD-206",
+      "reason": "exact (1.00)",
+      "stem": "Tiến hành thí nghiệm theo các bước sau:"
+    },
+    {
+      "chap": "C2",
+      "lesson": "C2_B6",
+      "orig_q_num": 9,
+      "type": "BANK",
+      "matched_with": "C2-P2-VD-247",
+      "reason": "full (1.00)",
+      "stem": "Tiến hành thí nghiệm theo các bước sau:"
+    },
+    {
+      "chap": "C2",
+      "lesson": "C2_B6",
+      "orig_q_num": 10,
+      "type": "BANK",
+      "matched_with": "C2-P2-VD-248",
+      "reason": "full (1.00)",
+      "stem": "Tiến hành thí nghiệm theo các bước sau:"
+    },
+    {
+      "chap": "C2",
+      "lesson": "C2_B6",
+      "orig_q_num": 11,
+      "type": "BANK",
+      "matched_with": "C2-P2-VD-249",
+      "reason": "exact (1.00)",
+      "stem": "Tiến hành thí nghiệm theo các bước sau:"
+    },
+    {
+      "chap": "C2",
+      "lesson": "C2_B6",
+      "orig_q_num": 14,
+      "type": "BANK",
+      "matched_with": "C2-P2-VD-250",
+      "reason": "full (1.00)",
+      "stem": "Tiến hành thí nghiệm theo các bước sau:"
+    },
+    {
+      "chap": "C3",
+      "lesson": "C3_B8",
+      "orig_q_num": 11,
+      "type": "BANK",
+      "matched_with": "C3-P2-TH-233",
+      "reason": "exact (1.00)",
+      "stem": "Nhiệt độ nóng chảy, nhiệt độ sôi, độ tan trong nước của một số amine được thể hiện trong b"
+    },
+    {
+      "chap": "C3",
+      "lesson": "C3_B8",
+      "orig_q_num": 19,
+      "type": "BANK",
+      "matched_with": "C3-P2-VD-235",
+      "reason": "exact (1.00)",
+      "stem": "Tiến hành thí nghiệm theo các bước sau:"
+    },
+    {
+      "chap": "C3",
+      "lesson": "C3_B8",
+      "orig_q_num": 21,
+      "type": "BANK",
+      "matched_with": "C3-P2-VD-236",
+      "reason": "exact (1.00)",
+      "stem": "Tiến hành thí nghiệm theo các bước sau:"
+    },
+    {
+      "chap": "C3",
+      "lesson": "C3_B8",
+      "orig_q_num": 22,
+      "type": "BANK",
+      "matched_with": "C3-P2-VD-237",
+      "reason": "exact (1.00)",
+      "stem": "Tiến hành thí nghiệm theo các bước sau:"
+    },
+    {
+      "chap": "C3",
+      "lesson": "C3_B9",
+      "orig_q_num": 11,
+      "type": "BANK",
+      "matched_with": "C3-P2-TH-276",
+      "reason": "full (1.00)",
+      "stem": "Valine là một amino acid, valine tham gia vào nhiều chức năng của cơ thể, thúc đẩy quá trì"
+    },
+    {
+      "chap": "C3",
+      "lesson": "C3_B9",
+      "orig_q_num": 13,
+      "type": "BANK",
+      "matched_with": "C3-P2-TH-277",
+      "reason": "exact (1.00)",
+      "stem": "Isoleucine cần thiết cho việc hình thành huyết sắc tố. Bên cạnh đó, isoleucine còn có ảnh "
+    },
+    {
+      "chap": "C3",
+      "lesson": "C3_B9",
+      "orig_q_num": 15,
+      "type": "BANK",
+      "matched_with": "C3-P2-TH-278",
+      "reason": "full (0.94)",
+      "stem": "Trong dung dịch, tồn tại cân bằng hóa học giữa ion lưỡng cực với các dạng ion của amino ac"
+    },
+    {
+      "chap": "C3",
+      "lesson": "C3_B9",
+      "orig_q_num": 14,
+      "type": "BANK",
+      "matched_with": "C3-P2-TH-313",
+      "reason": "exact (1.00)",
+      "stem": "Peptide X có công thức cấu tạo như sau:"
+    },
+    {
+      "chap": "C3",
+      "lesson": "C3_B10",
+      "orig_q_num": 12,
+      "type": "BANK",
+      "matched_with": "C3-P2-VD-342",
+      "reason": "exact (1.00)",
+      "stem": "Tiến hành thí nghiệm theo các bước sau:"
+    },
+    {
+      "chap": "C3",
+      "lesson": "C3_B10",
+      "orig_q_num": 20,
+      "type": "BANK",
+      "matched_with": "C3-P2-VD-344",
+      "reason": "stmts=4/4 (1.00)",
+      "stem": "Enzyme amylase là một protein có khả năng xúc tác cho phản ứng thủy phân tinh bột. Hoạt tí"
+    },
+    {
+      "chap": "C4",
+      "lesson": "C4_B12",
+      "orig_q_num": 7,
+      "type": "BANK",
+      "matched_with": "C4-P2-TH-163",
+      "reason": "full (0.93)",
+      "stem": "Poly(vinyl acetate) bị thủy phân trong môi trường kiềm theo phương trình hóa học sau:"
+    },
+    {
+      "chap": "C4",
+      "lesson": "C4_B12",
+      "orig_q_num": 15,
+      "type": "BANK",
+      "matched_with": "C4-P2-TH-162",
+      "reason": "full (0.95)",
+      "stem": "Polyisoprene phản ứng với hydrogen chloride theo phương trình hóa học sau:"
+    },
+    {
+      "chap": "C4",
+      "lesson": "C4_B12",
+      "orig_q_num": 18,
+      "type": "BANK",
+      "matched_with": "C4-P2-TH-077",
+      "reason": "stmts=3/4 (0.75)",
+      "stem": "Vật liệu polymer đã và đang được sử dụng rộng rãi trong rất nhiều lĩnh vực. Với những ưu đ"
+    },
+    {
+      "chap": "C4",
+      "lesson": "C4_B13",
+      "orig_q_num": 11,
+      "type": "BANK",
+      "matched_with": "C4-P2-TH-238",
+      "reason": "stmts=4/4 (1.00)",
+      "stem": "Poly(ethylene terephthalate) (viết tắt là PET) là một polymer được điều chế từ terephthali"
+    },
+    {
+      "chap": "C4",
+      "lesson": "C4_B13",
+      "orig_q_num": 15,
+      "type": "BANK",
+      "matched_with": "C4-P2-TH-234",
+      "reason": "exact (1.00)",
+      "stem": "Polypropylene (PP) được sản xuất từ propylene. Polymer này được dùng nhiều trong sản xuất "
+    },
+    {
+      "chap": "C4",
+      "lesson": "C4_B13",
+      "orig_q_num": 17,
+      "type": "BANK",
+      "matched_with": "C4-P2-TH-235",
+      "reason": "exact (1.00)",
+      "stem": "Poly(vinyl chloride) (PVC) là chất dẻo có tính cách điện tốt, bền với acid, dùng phổ biến "
+    },
+    {
+      "chap": "C4",
+      "lesson": "C4_B13",
+      "orig_q_num": 19,
+      "type": "BANK",
+      "matched_with": "C4-P2-TH-236",
+      "reason": "exact (1.00)",
+      "stem": "Polystyrene (PS) thường được dùng để sản xuất vỏ của các dụng cụ điện tử như tivi, tủ lạnh"
+    },
+    {
+      "chap": "C4",
+      "lesson": "C4_B13",
+      "orig_q_num": 29,
+      "type": "BANK",
+      "matched_with": "C4-P2-TH-242",
+      "reason": "full (0.97)",
+      "stem": "Poly(ethylene terephthalate) (viết tắt là PET) được điều chế theo sơ đồ phản ứng sau:"
+    },
+    {
+      "chap": "C5",
+      "lesson": "C5_B15",
+      "orig_q_num": 5,
+      "type": "BANK",
+      "matched_with": "C5-P2-TH-198",
+      "reason": "full (0.94)",
+      "stem": "Có phản ứng: Ag+(aq) + Fe2+(aq) → Ag(s) + Fe3+(aq)."
+    },
+    {
+      "chap": "C5",
+      "lesson": "C5_B15",
+      "orig_q_num": 8,
+      "type": "BANK",
+      "matched_with": "C5-P2-TH-196",
+      "reason": "full (0.99)",
+      "stem": "Nhúng thanh kim loại X và thanh kim loại Y (cùng hoá trị II) vào các dung dịch muối sulfat"
+    },
+    {
+      "chap": "C5",
+      "lesson": "C5_B15",
+      "orig_q_num": 13,
+      "type": "BANK",
+      "matched_with": "C5-P2-TH-199",
+      "reason": "stmts=4/4 (1.00)",
+      "stem": "Cho phản ứng oxi hoá – khử sau: X(s) + Y2+(aq) → X2+(aq) + Y(s)."
+    },
+    {
+      "chap": "C5",
+      "lesson": "C5_B15",
+      "orig_q_num": 16,
+      "type": "BANK",
+      "matched_with": "C5-P2-TH-239",
+      "reason": "stmts=4/4 (1.00)",
+      "stem": "Khi nói về pin Galvani, mỗi phát biểu sau đây là đúng hay sai?"
+    },
+    {
+      "chap": "C5",
+      "lesson": "C5_B15",
+      "orig_q_num": 36,
+      "type": "BANK",
+      "matched_with": "C5-P2-TH-102",
+      "reason": "stmts=3/4 (0.75)",
+      "stem": "Một pin Galvani có cấu tạo như sau:"
+    },
+    {
+      "chap": "C5",
+      "lesson": "C5_B15",
+      "orig_q_num": 38,
+      "type": "BANK",
+      "matched_with": "C5-P2-TH-241",
+      "reason": "full (0.99)",
+      "stem": "Acquy chì có cấu tạo như hình vẽ dưới đây:"
+    },
+    {
+      "chap": "C5",
+      "lesson": "C5_B16",
+      "orig_q_num": 4,
+      "type": "BANK",
+      "matched_with": "C5-P2-TH-299",
+      "reason": "full (0.96)",
+      "stem": "Tiến hành điện phân NaCl nóng chảy với anode bằng than chì và cathode bằng Fe."
+    },
+    {
+      "chap": "C5",
+      "lesson": "C5_B16",
+      "orig_q_num": 9,
+      "type": "BANK",
+      "matched_with": "C5-P2-TH-300",
+      "reason": "full (0.93)",
+      "stem": "Điện phân dung dịch CuSO4 với các điện cực đều làm bằng Cu."
+    },
+    {
+      "chap": "C5",
+      "lesson": "C5_B16",
+      "orig_q_num": 30,
+      "type": "BANK",
+      "matched_with": "C5-P2-TH-306",
+      "reason": "full (1.00)",
+      "stem": "Một nhóm học sinh tìm hiểu quá trình thu hồi kim loại đồng (copper) bằng phương pháp điện "
+    },
+    {
+      "chap": "C8",
+      "lesson": "C8_B28",
+      "orig_q_num": 4,
+      "type": "SELF",
+      "matched_with": "C8_B28_MAIN_Q3",
+      "reason": "stmts=3/4 (0.75)",
+      "stem": "Mỗi phát biểu sau đây là đúng hay sai?"
+    }
+  ],
+  "incomplete": [
+    {
+      "chap": "C5",
+      "lesson": "C5_B15",
+      "orig_q_num": 23,
+      "reason": "Thiếu phát biểu (lỗi in ấn trong file PDF gốc)"
+    }
+  ]
+}
