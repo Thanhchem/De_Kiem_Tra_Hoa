@@ -1,0 +1,1019 @@
+{
+  "grade": 11,
+  "raw_extracted": 3711,
+  "dup_with_bank": 509,
+  "dup_internal": 1699,
+  "total_added": 1503,
+  "chapters": {
+    "C1": {
+      "before": 280,
+      "added": 269,
+      "added_P1": 180,
+      "added_P2": 23,
+      "added_P3": 66,
+      "after": 549
+    },
+    "C2": {
+      "before": 369,
+      "added": 464,
+      "added_P1": 322,
+      "added_P2": 51,
+      "added_P3": 91,
+      "after": 833
+    },
+    "C3": {
+      "before": 292,
+      "added": 265,
+      "added_P1": 174,
+      "added_P2": 36,
+      "added_P3": 55,
+      "after": 557
+    },
+    "C4": {
+      "before": 388,
+      "added": 303,
+      "added_P1": 219,
+      "added_P2": 30,
+      "added_P3": 54,
+      "after": 691
+    },
+    "C5": {
+      "before": 355,
+      "added": 136,
+      "added_P1": 85,
+      "added_P2": 19,
+      "added_P3": 32,
+      "after": 491
+    },
+    "C6": {
+      "before": 281,
+      "added": 66,
+      "added_P1": 28,
+      "added_P2": 12,
+      "added_P3": 26,
+      "after": 347
+    }
+  },
+  "sample_duplicates": [
+    {
+      "type": "BANK",
+      "part": "P2",
+      "matched_with": "H11-C5-P2-TH-249",
+      "ratio": 1.0,
+      "stem": "Ethanol là hợp chất hữu cơ có nhiều trong đồ uống có cồn, được sản xuất bằng cách lên",
+      "source": "[THPT tân kỳ 3-Dũng-Nghệ An – CK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P2",
+      "matched_with": "H11-C5-P2-TH-249",
+      "ratio": 1.0,
+      "stem": "Ethanol là hợp chất hữu cơ có nhiều trong đồ uống có cồn, được sản xuất bằng cách lên",
+      "source": "[THPT tân kỳ 3-Dũng-Nghệ An – CK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P3",
+      "matched_with": "H11-C3-P3-VD-276",
+      "ratio": 1.0,
+      "stem": "Cho các chất sau: C2H6O, C3H8O3, C6H12O6, C5H8 và C2H2. Có bao nhiêu chất trong số cá",
+      "source": "[THPT QUỐC OAI-HÀ NỘI- LÊ NHÀN – CK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P3",
+      "matched_with": "H11-C3-P3-VD-263",
+      "ratio": 0.88,
+      "stem": "Ngâm củ nghệ với ethanol nóng, sau đó lọc bỏ bã, lấy dung dịch đem cô để làm bay hơi ",
+      "source": "[THPTVINHBINH-PHẠM THỊ MỸ HIỀN-ĐỒNG THÁP – CK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P3",
+      "matched_with": "H11-C2-P3-VD-303",
+      "ratio": 0.874,
+      "stem": "Ở 472 °C, hằng số cân bằng của phản ứng tổng hợp ammonia từ nitrogen và hydrogen theo",
+      "source": "[THPT Đức Hòa-Dương Thanh Phương – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C3_6",
+      "ratio": 1.0,
+      "stem": "Cho sơ đồ phổ hồng ngoại (IR) của  CH3CH2OH như sau:",
+      "source": "[THPT SẦM SƠN- ĐẶNG HƯƠNG -THANH HOÁ – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C3_6",
+      "ratio": 1.0,
+      "stem": "Cho sơ đồ phổ hồng ngoại (IR) của  CH3CH2OH như sau:",
+      "source": "[THPT SẦM SƠN- ĐẶNG HƯƠNG -THANH HOÁ – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C1_7",
+      "ratio": 1.0,
+      "stem": "Để xác định nồng độ của một dung dịch HCl, người ta đã tiến hành chuẩn độ bằng dung d",
+      "source": "[THPT SẦM SƠN- ĐẶNG HƯƠNG -THANH HOÁ – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C1_7",
+      "ratio": 1.0,
+      "stem": "Để xác định nồng độ của một dung dịch HCl, người ta đã tiến hành chuẩn độ bằng dung d",
+      "source": "[THPT SẦM SƠN- ĐẶNG HƯƠNG -THANH HOÁ – CK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P3",
+      "matched_with": "H11-C5-P3-VD-317",
+      "ratio": 0.887,
+      "stem": "Từ 0,5 tấn tinh bột ngô có thể sản xuất được bao nhiêu lít xăng E5 (chứa 5% ethanol v",
+      "source": "[THPT Nguyễn Trãi NH-Trương Trường – CK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C2_13",
+      "ratio": 0.865,
+      "stem": "Cho chuỗi phản ứng sau:",
+      "source": "[THPT Đức Hòa-Dương Thanh Phương – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C2_4",
+      "ratio": 0.992,
+      "stem": "Một nông trại dùng 15,0 kg phân NPK mỗi ngày cho ruộng gần ao. Sau mưa lớn, 20% lượng",
+      "source": "[THPT Đức Hòa-Dương Thanh Phương – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C2_14",
+      "ratio": 1.0,
+      "stem": "Khi nhỏ vài giọt sulfuric acid đặc vào một cốc thuỷ tinh chứa đường mía (C12H22O11), ",
+      "source": "[THPT SẦM SƠN- ĐẶNG HƯƠNG -THANH HOÁ – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C2_14",
+      "ratio": 1.0,
+      "stem": "Khi nhỏ vài giọt sulfuric acid đặc vào một cốc thuỷ tinh chứa đường mía (C12H22O11), ",
+      "source": "[THPT SẦM SƠN- ĐẶNG HƯƠNG -THANH HOÁ – CK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P3",
+      "matched_with": "H11-C4-P3-VD-333",
+      "ratio": 0.85,
+      "stem": "Số nguyên tử hydrogen trong 2-methylbutane là bao nhiêu?",
+      "source": "[THPTVINHBINH-PHẠM THỊ MỸ HIỀN-ĐỒNG THÁP – GK2 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P3",
+      "matched_with": "H11-C5-P3-TH-271",
+      "ratio": 0.981,
+      "stem": "Cho các chất có công thức: CH3F, CH3Cl, CH3Br, CH3I và nhiệt độ sôi của chúng (không ",
+      "source": "[THPTVINHBINH-PHẠM THỊ MỸ HIỀN-ĐỒNG THÁP – GK2 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P3",
+      "matched_with": "H11-C5-P3-TH-271",
+      "ratio": 0.896,
+      "stem": "Cho các chất có công thức cấu tạo như sau: CH3F, CH3Cl, CH3Br, CH3I và nhiệt độ sôi c",
+      "source": "[THPT Đức Hòa- Dương Thanh Phương-T – GK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C4_8",
+      "ratio": 0.874,
+      "stem": "Khi phản ứng với HNO3 đặc trong H2SO4 đặc, phenol tham gia phản ứng thế nguyên tử hyd",
+      "source": "[THPT Đức Hòa-Dương Thanh Phương-TN – CK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C4_9",
+      "ratio": 0.909,
+      "stem": "Cho các phản ứng sau của hợp chất hydrocarbon no, mạch hở:",
+      "source": "[THPT Đức Hòa- Dương Thanh Phương-T – GK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C3_11",
+      "ratio": 1.0,
+      "stem": "Từ eugenol (trong tinh dầu hương nhu) điều chế được methyl eugenol là chất dẫn dụ côn",
+      "source": "[THPT SẦM SƠN- ĐẶNG HƯƠNG -THANH HOÁ – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C3_11",
+      "ratio": 1.0,
+      "stem": "Từ eugenol (trong tinh dầu hương nhu) điều chế được methyl eugenol là chất dẫn dụ côn",
+      "source": "[THPT SẦM SƠN- ĐẶNG HƯƠNG -THANH HOÁ – CK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P3",
+      "matched_with": "H11-C2-P3-VD-324",
+      "ratio": 0.985,
+      "stem": "Cho dung dịch HNO3 tác dụng với các chất sau: NH3, CuO, CaCO3, Fe và NaOH. Có bao nhi",
+      "source": "[Trường THPT An Giang - Phạm Tâm – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C3_10",
+      "ratio": 0.981,
+      "stem": "Cho các chất sau:",
+      "source": "[THPT Đức Hòa-Dương Thanh Phương – CK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P3",
+      "matched_with": "H11-C4-P3-TH-301",
+      "ratio": 0.9,
+      "stem": "Khi cho neopentane tác dụng với chlorine thu được tối đa bao nhiêu dẫn xuất monochlor",
+      "source": "[THPT Tôn Đức Thắng- Phạm Thế Dũng - Đắk – GK2 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P3",
+      "matched_with": "H11-C4-P3-VD-362",
+      "ratio": 0.943,
+      "stem": "Số đồng phân hydrocarbon thơm ứng với công thức phân tử C8H10 là bao nhiêu?",
+      "source": "[THPTVINHBINH-PHẠM THỊ MỸ HIỀN-ĐỒNG THÁP – GK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C5_2",
+      "ratio": 0.984,
+      "stem": "Cho các chất sau: butanal, butan-1-ol, butanoic acid và nhiệt độ sôi của chúng không ",
+      "source": "[THPT Đức Hòa-Dương Thanh Phương-TN – CK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C6_1",
+      "ratio": 0.995,
+      "stem": "Citric acid được tìm thấy trong quả chanh có công thức cấu tạo như sau:",
+      "source": "[THPT Đức Hòa-Dương Thanh Phương-TN – CK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C4_10",
+      "ratio": 0.916,
+      "stem": "Naphthalene là arene đa vòng có chứa 2 vòng benzene, có công thức:",
+      "source": "[THPT Đức Hòa- Dương Thanh Phương-T – GK2 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P3",
+      "matched_with": "H11-C5-P3-VD-305",
+      "ratio": 0.871,
+      "stem": "Có bao nhiêu đồng phân cấu tạo mạch hở ứng với công thức phân tử C2H6O?",
+      "source": "[THPTVINHBINH-PHẠM THỊ MỸ HIỀN-ĐỒNG THÁP – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C3_29",
+      "ratio": 1.0,
+      "stem": "Hợp chất X có công thức khung phân tử như sau:",
+      "source": "[THPT A HẢI HẬU-LÊ THỊ DIỆP- NINH BÌNH – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_33",
+      "ratio": 1.0,
+      "stem": "Sulfur là một trong những nguyên liệu chính trong công nghiệp sản xuất sulfuric acid ",
+      "source": "[Đào Thị Hạnh - LÊ QUÝ ĐÔN - NINH BÌNH – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C3_30",
+      "ratio": 1.0,
+      "stem": "Acetic acid (X) có công thức cấu tạo như sau:",
+      "source": "[Đào Thị Hạnh - LÊ QUÝ ĐÔN - NINH BÌNH – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_33",
+      "ratio": 1.0,
+      "stem": "Sulfur là một trong những nguyên liệu chính trong công nghiệp sản xuất sulfuric acid ",
+      "source": "[Đào Thị Hạnh - LÊ QUÝ ĐÔN - NINH BÌNH – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C3_30",
+      "ratio": 1.0,
+      "stem": "Acetic acid (X) có công thức cấu tạo như sau:",
+      "source": "[Đào Thị Hạnh - LÊ QUÝ ĐÔN - NINH BÌNH – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_33",
+      "ratio": 1.0,
+      "stem": "Sulfur là một trong những nguyên liệu chính trong công nghiệp sản xuất sulfuric acid ",
+      "source": "[Đào Thị Hạnh - LÊ QUÝ ĐÔN - NINH BÌNH – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C3_30",
+      "ratio": 1.0,
+      "stem": "Acetic acid (X) có công thức cấu tạo như sau:",
+      "source": "[Đào Thị Hạnh - LÊ QUÝ ĐÔN - NINH BÌNH – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_33",
+      "ratio": 1.0,
+      "stem": "Sulfur là một trong những nguyên liệu chính trong công nghiệp sản xuất sulfuric acid ",
+      "source": "[Đào Thị Hạnh - LÊ QUÝ ĐÔN - NINH BÌNH – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C3_32",
+      "ratio": 1.0,
+      "stem": "Ethanol (C2H5OH) là một chất rất quan trọng được sử dụng phổ biến làm dung môi, chất ",
+      "source": "[Đào Thị Hạnh - LÊ QUÝ ĐÔN - NINH BÌNH – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C3_33",
+      "ratio": 1.0,
+      "stem": "Mỗi chất hữu cơ trong tự nhiên thường lẫn các tạp chất. Tuỳ vào đặc điểm của từng chấ",
+      "source": "[Đào Thị Hạnh - LÊ QUÝ ĐÔN - NINH BÌNH – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C3_32",
+      "ratio": 1.0,
+      "stem": "Ethanol (C2H5OH) là một chất rất quan trọng được sử dụng phổ biến làm dung môi, chất ",
+      "source": "[Đào Thị Hạnh - LÊ QUÝ ĐÔN - NINH BÌNH – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C3_33",
+      "ratio": 1.0,
+      "stem": "Mỗi chất hữu cơ trong tự nhiên thường lẫn các tạp chất. Tuỳ vào đặc điểm của từng chấ",
+      "source": "[Đào Thị Hạnh - LÊ QUÝ ĐÔN - NINH BÌNH – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C3_33",
+      "ratio": 1.0,
+      "stem": "Mỗi chất hữu cơ trong tự nhiên thường lẫn các tạp chất. Tuỳ vào đặc điểm của từng chấ",
+      "source": "[Đào Thị Hạnh - LÊ QUÝ ĐÔN - NINH BÌNH – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C3_32",
+      "ratio": 1.0,
+      "stem": "Ethanol (C2H5OH) là một chất rất quan trọng được sử dụng phổ biến làm dung môi, chất ",
+      "source": "[Đào Thị Hạnh - LÊ QUÝ ĐÔN - NINH BÌNH – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C3_33",
+      "ratio": 1.0,
+      "stem": "Mỗi chất hữu cơ trong tự nhiên thường lẫn các tạp chất. Tuỳ vào đặc điểm của từng chấ",
+      "source": "[Đào Thị Hạnh - LÊ QUÝ ĐÔN - NINH BÌNH – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C3_32",
+      "ratio": 1.0,
+      "stem": "Ethanol (C2H5OH) là một chất rất quan trọng được sử dụng phổ biến làm dung môi, chất ",
+      "source": "[Đào Thị Hạnh - LÊ QUÝ ĐÔN - NINH BÌNH – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_36",
+      "ratio": 1.0,
+      "stem": "Tiến hành thí nghiệm khi cho dung dịch sulfuric acid đặc tác dụng với đường kính theo",
+      "source": "[THPT A HẢI HẬU-LÊ THỊ DIỆP- NINH BÌNH – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C1_23",
+      "ratio": 1.0,
+      "stem": "Trong dạ dày người, hydrochloric acid (HCl) là thành phần chủ yếu của dịch vị, được t",
+      "source": "[HK1 - Trường THPTAT-Hưng Yên-Dung Lê – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C1_24",
+      "ratio": 1.0,
+      "stem": "Natri Hydroxide NaOH, thường được gọi là xút ăn da (caustic soda), là một hóa chất cô",
+      "source": "[HK1 - Trường THPTAT-Hưng Yên-Dung Lê – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C3_38",
+      "ratio": 1.0,
+      "stem": "Cho các phát biểu sau về phương pháp tách biệt và tinh chế hợp chất hữu cơ:",
+      "source": "[THPT SẦM SƠN- ĐẶNG HƯƠNG -THANH HOÁ – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C3_38",
+      "ratio": 1.0,
+      "stem": "Cho các phát biểu sau về phương pháp tách biệt và tinh chế hợp chất hữu cơ:",
+      "source": "[THPT SẦM SƠN- ĐẶNG HƯƠNG -THANH HOÁ – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C4_28",
+      "ratio": 1.0,
+      "stem": "Tiến hành phản ứng thủy phân bromoethane, theo các bước sau:",
+      "source": "[GHII-THPT Phước Long-BVNga-Đồng Nai – GK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C4_28",
+      "ratio": 1.0,
+      "stem": "Tiến hành phản ứng thủy phân bromoethane, theo các bước sau:",
+      "source": "[GHII-THPT Phước Long-BVNga-Đồng Nai – GK2 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P2",
+      "matched_with": "H11-C5-P2-TH-249",
+      "ratio": 1.0,
+      "stem": "Ethanol là hợp chất hữu cơ có nhiều trong đồ uống có cồn, được sản xuất bằng cách lên",
+      "source": "[THPT QUẢNG NAM - THIPHAM - ĐÀ NẴNG – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C6_8",
+      "ratio": 1.0,
+      "stem": "Cinnamaldehyde là hợp chất có trong tinh dầu quế (hình 23.1), menthone là hợp chất có",
+      "source": "[THPT Lê Hoàn-Đỗ văn Dục-Thanh Hóa – CK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C6_9",
+      "ratio": 1.0,
+      "stem": "Cho công thức cấu trúc của hợp chất X như sau:",
+      "source": "[THPT Lê Hoàn-Đỗ văn Dục-Thanh Hóa – CK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C6_8",
+      "ratio": 1.0,
+      "stem": "Cinnamaldehyde là hợp chất có trong tinh dầu quế (hình 23.1), menthone là hợp chất có",
+      "source": "[THPT Lê Hoàn-Đỗ văn Dục-Thanh Hóa – CK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C6_8",
+      "ratio": 1.0,
+      "stem": "Cinnamaldehyde là hợp chất có trong tinh dầu quế (hình 23.1), menthone là hợp chất có",
+      "source": "[THPT Lê Hoàn-Đỗ văn Dục-Thanh Hóa – CK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C6_9",
+      "ratio": 1.0,
+      "stem": "Cho công thức cấu trúc của hợp chất X như sau:",
+      "source": "[THPT Lê Hoàn-Đỗ văn Dục-Thanh Hóa – CK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C6_12",
+      "ratio": 1.0,
+      "stem": "Dung dịch formol ( còn gọi là formalin) có tác dụng diệt khuẩn, đặc biệt là vi khuẩn ",
+      "source": "[THPT Lê Hoàn-Đỗ văn Dục-Thanh Hóa – CK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C6_13",
+      "ratio": 1.0,
+      "stem": "Dung dịch formol ( còn gọi là formalin) có tác dụng diệt khuẩn, đặc biệt là vi khuẩn ",
+      "source": "[THPT Lê Hoàn-Đỗ văn Dục-Thanh Hóa – CK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C6_12",
+      "ratio": 1.0,
+      "stem": "Dung dịch formol ( còn gọi là formalin) có tác dụng diệt khuẩn, đặc biệt là vi khuẩn ",
+      "source": "[THPT Lê Hoàn-Đỗ văn Dục-Thanh Hóa – CK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C6_13",
+      "ratio": 1.0,
+      "stem": "Dung dịch formol ( còn gọi là formalin) có tác dụng diệt khuẩn, đặc biệt là vi khuẩn ",
+      "source": "[THPT Lê Hoàn-Đỗ văn Dục-Thanh Hóa – CK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C6_12",
+      "ratio": 1.0,
+      "stem": "Dung dịch formol ( còn gọi là formalin) có tác dụng diệt khuẩn, đặc biệt là vi khuẩn ",
+      "source": "[THPT Lê Hoàn-Đỗ văn Dục-Thanh Hóa – CK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C4_29",
+      "ratio": 0.982,
+      "stem": "Một alkene X .Trên phổ MS của X có peak ion phân tử ứng với giá trị m/z = 42.",
+      "source": "[THPT NGUYỄN QUÁN NHO - THANH HÓA – GK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C4_29",
+      "ratio": 1.0,
+      "stem": "Một alkene X .Trên phổ MS của X có peak ion phân tử ứng với giá trị m/z = 42.",
+      "source": "[THPT NGUYỄN QUÁN NHO - THANH HÓA – GK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C4_30",
+      "ratio": 1.0,
+      "stem": "Benzene là 1 hydrocarbon thơm có công thức phân tử là C6H6.",
+      "source": "[THPT NGUYỄN QUÁN NHO - THANH HÓA – GK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C4_29",
+      "ratio": 1.0,
+      "stem": "Một alkene X .Trên phổ MS của X có peak ion phân tử ứng với giá trị m/z = 42.",
+      "source": "[THPT NGUYỄN QUÁN NHO - THANH HÓA – GK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C4_30",
+      "ratio": 1.0,
+      "stem": "Benzene là 1 hydrocarbon thơm có công thức phân tử là C6H6.",
+      "source": "[THPT NGUYỄN QUÁN NHO - THANH HÓA – GK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C1_23",
+      "ratio": 1.0,
+      "stem": "Trong dạ dày người, hydrochloric acid (HCl) là thành phần chủ yếu của dịch vị, được t",
+      "source": "[THPT Đức Hòa-Dương Thanh Phương – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_33",
+      "ratio": 1.0,
+      "stem": "Sulfur là một trong những nguyên liệu chính trong công nghiệp sản xuất sulfuric acid ",
+      "source": "[THPT LÊ QUÝ ĐÔN-PHẠM THU HƯƠNG – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C3_30",
+      "ratio": 1.0,
+      "stem": "Acetic acid (X) có công thức cấu tạo như sau:",
+      "source": "[THPT LÊ QUÝ ĐÔN-PHẠM THU HƯƠNG – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_33",
+      "ratio": 1.0,
+      "stem": "Sulfur là một trong những nguyên liệu chính trong công nghiệp sản xuất sulfuric acid ",
+      "source": "[THPT LÊ QUÝ ĐÔN-PHẠM THU HƯƠNG – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C3_30",
+      "ratio": 1.0,
+      "stem": "Acetic acid (X) có công thức cấu tạo như sau:",
+      "source": "[THPT LÊ QUÝ ĐÔN-PHẠM THU HƯƠNG – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C3_32",
+      "ratio": 0.999,
+      "stem": "Ethanol (C2H5OH) là một chất rất quan trọng được sử dụng phổ biến làm dung môi, chất ",
+      "source": "[THPT LÊ QUÝ ĐÔN-PHẠM THU HƯƠNG – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C3_33",
+      "ratio": 1.0,
+      "stem": "Mỗi chất hữu cơ trong tự nhiên thường lẫn các tạp chất. Tuỳ vào đặc điểm của từng chấ",
+      "source": "[THPT LÊ QUÝ ĐÔN-PHẠM THU HƯƠNG – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C3_32",
+      "ratio": 1.0,
+      "stem": "Ethanol (C2H5OH) là một chất rất quan trọng được sử dụng phổ biến làm dung môi, chất ",
+      "source": "[THPT LÊ QUÝ ĐÔN-PHẠM THU HƯƠNG – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C3_33",
+      "ratio": 1.0,
+      "stem": "Mỗi chất hữu cơ trong tự nhiên thường lẫn các tạp chất. Tuỳ vào đặc điểm của từng chấ",
+      "source": "[THPT LÊ QUÝ ĐÔN-PHẠM THU HƯƠNG – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_51",
+      "ratio": 1.0,
+      "stem": "Trong tự nhiên, khí sulfur dioxide (SO2) được phát sinh từ nhiều nguồn như hoạt động ",
+      "source": "[THPT Văn Lang - Lê Khắc Huynh – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_51",
+      "ratio": 1.0,
+      "stem": "Trong tự nhiên, khí sulfur dioxide (SO2) được phát sinh từ nhiều nguồn như hoạt động ",
+      "source": "[THPT Văn Lang - Lê Khắc Huynh – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_51",
+      "ratio": 1.0,
+      "stem": "Trong tự nhiên, khí sulfur dioxide (SO2) được phát sinh từ nhiều nguồn như hoạt động ",
+      "source": "[THPT Văn Lang - Lê Khắc Huynh – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_54",
+      "ratio": 1.0,
+      "stem": "Xét các phát biểu về ammonia.",
+      "source": "[THPT Văn Lang - Lê Khắc Huynh – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_52",
+      "ratio": 1.0,
+      "stem": "Mưa acid là hiện tượng nước mưa có pH < 5,6.",
+      "source": "[THPT Văn Lang - Lê Khắc Huynh – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_53",
+      "ratio": 1.0,
+      "stem": "Mưa acid là hiện tượng nước mưa có pH < 5,6.",
+      "source": "[THPT Văn Lang - Lê Khắc Huynh – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_54",
+      "ratio": 1.0,
+      "stem": "Xét các phát biểu về ammonia.",
+      "source": "[THPT Văn Lang - Lê Khắc Huynh – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_54",
+      "ratio": 1.0,
+      "stem": "Xét các phát biểu về ammonia.",
+      "source": "[THPT Văn Lang - Lê Khắc Huynh – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_51",
+      "ratio": 1.0,
+      "stem": "Trong tự nhiên, khí sulfur dioxide (SO2) được phát sinh từ nhiều nguồn như hoạt động ",
+      "source": "[THPT Văn Lang - Lê Khắc Huynh – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_55",
+      "ratio": 1.0,
+      "stem": "Phú dưỡng là hiện tượng dư thừa quá nhiều các nguyên tố dinh dưỡng (N, P) trong các n",
+      "source": "[THPT Văn Lang - Lê Khắc Huynh – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_52",
+      "ratio": 1.0,
+      "stem": "Mưa acid là hiện tượng nước mưa có pH < 5,6.",
+      "source": "[THPT Văn Lang - Lê Khắc Huynh – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_53",
+      "ratio": 1.0,
+      "stem": "Mưa acid là hiện tượng nước mưa có pH < 5,6.",
+      "source": "[THPT Văn Lang - Lê Khắc Huynh – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_54",
+      "ratio": 1.0,
+      "stem": "Xét các phát biểu về ammonia.",
+      "source": "[THPT Văn Lang - Lê Khắc Huynh – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_54",
+      "ratio": 1.0,
+      "stem": "Xét các phát biểu về ammonia.",
+      "source": "[THPT Văn Lang - Lê Khắc Huynh – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_51",
+      "ratio": 1.0,
+      "stem": "Trong tự nhiên, khí sulfur dioxide (SO2) được phát sinh từ nhiều nguồn như hoạt động ",
+      "source": "[THPT Văn Lang - Lê Khắc Huynh – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_55",
+      "ratio": 1.0,
+      "stem": "Phú dưỡng là hiện tượng dư thừa quá nhiều các nguyên tố dinh dưỡng (N, P) trong các n",
+      "source": "[THPT Văn Lang - Lê Khắc Huynh – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_66",
+      "ratio": 1.0,
+      "stem": "Phương trình hóa học của phản ứng tổng hợp ammonia từ nitrogen và hydrogen bằng quá t",
+      "source": "[THPT tân kỳ 3-Dũng-Nghệ An – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_30",
+      "ratio": 1.0,
+      "stem": "Nông dân thường sử dụng phân đạm để bón cho cây trồng, trong đó có các loại phân chứa",
+      "source": "[THPT LỘC THÀNH_NGUYỄN LAN – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C3_54",
+      "ratio": 1.0,
+      "stem": "Hợp chất hữu cơ A có thành phần các nguyên tố C, H và O. Cho sơ đồ phổ hồng ngoại (IR",
+      "source": "[THPT Vĩnh Bảo - Bùi Duy Thành - Hải Phòng – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C3_54",
+      "ratio": 1.0,
+      "stem": "Hợp chất hữu cơ A có thành phần các nguyên tố C, H và O. Cho sơ đồ phổ hồng ngoại (IR",
+      "source": "[THPT Vĩnh Bảo - Bùi Duy Thành - Hải Phòng – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C3_54",
+      "ratio": 1.0,
+      "stem": "Hợp chất hữu cơ A có thành phần các nguyên tố C, H và O. Cho sơ đồ phổ hồng ngoại (IR",
+      "source": "[THPT Vĩnh Bảo - Bùi Duy Thành - Hải Phòng – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C2_69",
+      "ratio": 0.982,
+      "stem": "Hòa tan hết 6,76 gam oleum có công thức H2SO4.3SO3 vào nước dư, thu được dung dịch X.",
+      "source": "[Trường THPT Gia Lộc II - Nguyễn Mạnh Việt – GK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P1",
+      "matched_with": "H11-C2-P1-TH-095",
+      "ratio": 1.0,
+      "stem": "Khi cho dung dịch NaOH vào dung dịch NH4Cl, đun nóng thì thấy thoát ra",
+      "source": "[GKÌ1-Trường THPY Yên Khánh A-Trần Thị Thúy – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P1",
+      "matched_with": "NEW_C2_74",
+      "ratio": 1.0,
+      "stem": "Nitric acid thể hiện tính acid khi phản ứng với chất nào sau đây?",
+      "source": "[GKÌ1-Trường THPY Yên Khánh A-Trần Thị Thúy – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P1",
+      "matched_with": "NEW_C2_72",
+      "ratio": 1.0,
+      "stem": "Phân tử ammonia có dạng hình học là",
+      "source": "[GKÌ1-Trường THPY Yên Khánh A-Trần Thị Thúy – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P1",
+      "matched_with": "NEW_C1_40",
+      "ratio": 1.0,
+      "stem": "Chất nào sau đây là chất điện li?",
+      "source": "[GKÌ1-Trường THPY Yên Khánh A-Trần Thị Thúy – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P1",
+      "matched_with": "NEW_C2_71",
+      "ratio": 1.0,
+      "stem": "Trong tự nhiên, nguyên tố nitrogen  tồn tại ở dạng nào sau đây?",
+      "source": "[GKÌ1-Trường THPY Yên Khánh A-Trần Thị Thúy – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P1",
+      "matched_with": "NEW_C1_43",
+      "ratio": 1.0,
+      "stem": "Theo thuyết Bronsted-Lowry chất nào sau đây là base?",
+      "source": "[GKÌ1-Trường THPY Yên Khánh A-Trần Thị Thúy – GK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P1",
+      "matched_with": "H11-C2-P1-TH-095",
+      "ratio": 1.0,
+      "stem": "Khi cho dung dịch NaOH vào dung dịch NH4Cl, đun nóng thì thấy thoát ra",
+      "source": "[GKÌ1-Trường THPY Yên Khánh A-Trần Thị Thúy – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P1",
+      "matched_with": "NEW_C2_73",
+      "ratio": 1.0,
+      "stem": "Một loại phân bón cung cấp cho cây trồng nguyên tố nitrogen, có vai trò thúc đẩy quá ",
+      "source": "[GKÌ1-Trường THPY Yên Khánh A-Trần Thị Thúy – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P1",
+      "matched_with": "NEW_C1_42",
+      "ratio": 1.0,
+      "stem": "Hằng số cân bằng của phản ứng thuận nghịch phụ thuộc vào",
+      "source": "[GKÌ1-Trường THPY Yên Khánh A-Trần Thị Thúy – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P1",
+      "matched_with": "NEW_C1_41",
+      "ratio": 1.0,
+      "stem": "Sự điện li là",
+      "source": "[GKÌ1-Trường THPY Yên Khánh A-Trần Thị Thúy – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P1",
+      "matched_with": "NEW_C2_71",
+      "ratio": 1.0,
+      "stem": "Trong tự nhiên, nguyên tố nitrogen  tồn tại ở dạng nào sau đây?",
+      "source": "[GKÌ1-Trường THPY Yên Khánh A-Trần Thị Thúy – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P1",
+      "matched_with": "NEW_C1_40",
+      "ratio": 1.0,
+      "stem": "Chất nào sau đây là chất điện li?",
+      "source": "[GKÌ1-Trường THPY Yên Khánh A-Trần Thị Thúy – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P1",
+      "matched_with": "NEW_C1_42",
+      "ratio": 1.0,
+      "stem": "Hằng số cân bằng của phản ứng thuận nghịch phụ thuộc vào",
+      "source": "[GKÌ1-Trường THPY Yên Khánh A-Trần Thị Thúy – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P1",
+      "matched_with": "NEW_C2_72",
+      "ratio": 1.0,
+      "stem": "Phân tử ammonia có dạng hình học là",
+      "source": "[GKÌ1-Trường THPY Yên Khánh A-Trần Thị Thúy – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P1",
+      "matched_with": "NEW_C2_73",
+      "ratio": 1.0,
+      "stem": "Một loại phân bón cung cấp cho cây trồng nguyên tố nitrogen, có vai trò thúc đẩy quá ",
+      "source": "[GKÌ1-Trường THPY Yên Khánh A-Trần Thị Thúy – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P1",
+      "matched_with": "NEW_C1_41",
+      "ratio": 1.0,
+      "stem": "Sự điện li là",
+      "source": "[GKÌ1-Trường THPY Yên Khánh A-Trần Thị Thúy – GK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P1",
+      "matched_with": "H11-C2-P1-TH-095",
+      "ratio": 1.0,
+      "stem": "Khi cho dung dịch NaOH vào dung dịch NH4Cl, đun nóng thì thấy thoát ra",
+      "source": "[GKÌ1-Trường THPY Yên Khánh A-Trần Thị Thúy – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P1",
+      "matched_with": "NEW_C2_74",
+      "ratio": 1.0,
+      "stem": "Nitric acid thể hiện tính acid khi phản ứng với chất nào sau đây?",
+      "source": "[GKÌ1-Trường THPY Yên Khánh A-Trần Thị Thúy – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P1",
+      "matched_with": "NEW_C1_43",
+      "ratio": 1.0,
+      "stem": "Theo thuyết Bronsted-Lowry chất nào sau đây là base?",
+      "source": "[GKÌ1-Trường THPY Yên Khánh A-Trần Thị Thúy – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P1",
+      "matched_with": "NEW_C1_41",
+      "ratio": 1.0,
+      "stem": "Sự điện li là",
+      "source": "[GKÌ1-Trường THPY Yên Khánh A-Trần Thị Thúy – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P1",
+      "matched_with": "NEW_C2_73",
+      "ratio": 1.0,
+      "stem": "Một loại phân bón cung cấp cho cây trồng nguyên tố nitrogen, có vai trò thúc đẩy quá ",
+      "source": "[GKÌ1-Trường THPY Yên Khánh A-Trần Thị Thúy – GK1 2025-2026]"
+    }
+  ]
+}

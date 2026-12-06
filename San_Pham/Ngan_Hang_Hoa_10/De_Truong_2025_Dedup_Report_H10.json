@@ -1,0 +1,1027 @@
+{
+  "grade": 10,
+  "raw_extracted": 2741,
+  "dup_with_bank": 449,
+  "dup_internal": 943,
+  "total_added": 1349,
+  "chapters": {
+    "C1": {
+      "before": 287,
+      "added": 504,
+      "added_P1": 349,
+      "added_P2": 53,
+      "added_P3": 102,
+      "after": 791
+    },
+    "C2": {
+      "before": 221,
+      "added": 335,
+      "added_P1": 224,
+      "added_P2": 47,
+      "added_P3": 64,
+      "after": 556
+    },
+    "C3": {
+      "before": 261,
+      "added": 183,
+      "added_P1": 124,
+      "added_P2": 21,
+      "added_P3": 38,
+      "after": 444
+    },
+    "C4": {
+      "before": 158,
+      "added": 87,
+      "added_P1": 61,
+      "added_P2": 5,
+      "added_P3": 21,
+      "after": 245
+    },
+    "C5": {
+      "before": 176,
+      "added": 94,
+      "added_P1": 71,
+      "added_P2": 5,
+      "added_P3": 18,
+      "after": 270
+    },
+    "C6": {
+      "before": 162,
+      "added": 62,
+      "added_P1": 44,
+      "added_P2": 5,
+      "added_P3": 13,
+      "after": 224
+    },
+    "C7": {
+      "before": 280,
+      "added": 84,
+      "added_P1": 54,
+      "added_P2": 10,
+      "added_P3": 20,
+      "after": 364
+    }
+  },
+  "sample_duplicates": [
+    {
+      "type": "BANK",
+      "part": "P1",
+      "matched_with": "H10-C2-P1-TH-096",
+      "ratio": 0.864,
+      "stem": "Cho cấu hình electron nguyên tử của các nguyên tố sau:",
+      "source": "[Trường THPT Trần Phú A -R – GK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P1",
+      "matched_with": "H10-C3-P1-NB-117",
+      "ratio": 1.0,
+      "stem": "Chất nào sau đây không thể tạo được liên kết hydrogen?",
+      "source": "[Trường THPT HUỲNH THÚC KHÁNG - VINH - – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C4_2",
+      "ratio": 1.0,
+      "stem": "Cho phản ứng:",
+      "source": "[THPT Lê Quý Đôn - Minh- Hải Phòng – CK2 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P1",
+      "matched_with": "H10-C3-P1-VD-067",
+      "ratio": 0.99,
+      "stem": "Tính chất nào sau đây là tính chất của hợp chất ion?",
+      "source": "[Trường THPT HUỲNH THÚC KHÁNG - VINH - – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C1_10",
+      "ratio": 0.984,
+      "stem": "Magnesium (Mg) là một trong những nguyên tố vi lượng đóng vai trò quan trọng của cơ t",
+      "source": "[THPT Đức Hòa- D.T. Phươ – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C6_1",
+      "ratio": 1.0,
+      "stem": "Hãy ghép các tình huống ở cột bên trái với các yếu tố ảnh hưởng ở cột bên phải để có ",
+      "source": "[THPT Đức Hòa-Dương Thanh Phương-TN – CK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C7_1",
+      "ratio": 0.998,
+      "stem": "Bromine là nguyên liệu điều chế các hợp chất chứa bromide trong y dược, nhiếp ảnh, ch",
+      "source": "[THPT Đức Hòa-Dương Thanh Phương-TN – CK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C1_14",
+      "ratio": 0.893,
+      "stem": "Hình ảnh dưới đây là mô hình cấu tạo của nguyên tử nguyên tố X:",
+      "source": "[THPT Đức Hòa- D.T. Phươ – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C1_18",
+      "ratio": 0.951,
+      "stem": "Nguyên tử F có số khối là 19, số hạt mang điện trong hạt nhân là 9. Số hạt mang điện ",
+      "source": "[THPT Triệu Quang Phục-Trần Thị Hợp – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C1_21",
+      "ratio": 0.964,
+      "stem": "Ở trạng thái cơ bản, nguyên tử Si (Z = 14) có tổng số hạt electron trong các phân lớp",
+      "source": "[THPT Đức Hòa- D.T. Phươ – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C2_3",
+      "ratio": 0.936,
+      "stem": "Cho số 6 nguyên tố có số hiệu lần lượt là 3, 10, 13, 15, 18, 20.",
+      "source": "[THPT Đức Hòa- D.T. Phươ – GK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P3",
+      "matched_with": "H10-C3-P3-TH-254",
+      "ratio": 0.856,
+      "stem": "(B-HH.1.2) Cho các chất sau: NH3, CO2, CH4, C2H5OH và HF. Có bao nhiêu chất tạo được ",
+      "source": "[THPT chuyên Lương Văn Chánh-Nguyễn Ngọc – CK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P3",
+      "matched_with": "H10-C3-P3-TH-250",
+      "ratio": 0.88,
+      "stem": "Cho các chất sau: H2O, H2S, NH3, HF, C2H5OH. Có bao nhiêu chất tạo liên kết hydrogen?",
+      "source": "[LÊ QUÝ ĐÔN- ĐÀO THỊ HẠNH – CK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P1",
+      "matched_with": "H10-C3-P1-NB-115",
+      "ratio": 1.0,
+      "stem": "Tương tác van der Waals được hình thành do",
+      "source": "[Trường THPT HUỲNH THÚC KHÁNG - VINH - – CK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P1",
+      "matched_with": "H10-C3-P1-TH-102",
+      "ratio": 0.929,
+      "stem": "Liên kết trong phân tử nào sau đây được hình thành nhờ sự xen phủ orbital p – p?",
+      "source": "[Trường THPT HUỲNH THÚC KHÁNG - VINH - – CK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P1",
+      "matched_with": "H10-C3-P1-NB-068",
+      "ratio": 0.942,
+      "stem": "Liên kết tạo thành do sự góp chung electron thuộc loại liên kết",
+      "source": "[Trường THPT HUỲNH THÚC KHÁNG - VINH - – CK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P1",
+      "matched_with": "H10-C2-P1-TH-051",
+      "ratio": 1.0,
+      "stem": "Trong một chu kì, theo chiều tăng của điện tích hạt nhân nguyên tử,",
+      "source": "[Trường THPT HUỲNH THÚC KHÁNG - VINH - – CK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P1",
+      "matched_with": "H10-C3-P1-TH-101",
+      "ratio": 0.988,
+      "stem": "Liên kết σ là liên kết được hình thành do",
+      "source": "[Trường THPT HUỲNH THÚC KHÁNG - VINH - – CK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P1",
+      "matched_with": "H10-C2-P1-TH-068",
+      "ratio": 0.885,
+      "stem": "X là nguyên tố thuộc nhóm IIIA. Công thức oxide ứng với hóa trị cao nhất của X là",
+      "source": "[Trường THPT HUỲNH THÚC KHÁNG - VINH - – CK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P1",
+      "matched_with": "H10-C3-P1-NB-005",
+      "ratio": 1.0,
+      "stem": "Để lớp vỏ thỏa mãn quy tắc octet, nguyên tử oxygen (Z = 8) có xu hướng",
+      "source": "[Trường THPT HUỲNH THÚC KHÁNG - VINH - – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C2_5",
+      "ratio": 0.949,
+      "stem": "Cho 5 nguyên tố có số hiệu nguyên tử lần lượt là 2, 6, 11, 17 và 20. Trong số các ngu",
+      "source": "[THPT Đức Hòa-Dương Thanh Phương – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C2_6",
+      "ratio": 0.952,
+      "stem": "Hai nguyên tố A và B đều thuộc chu kì 2. Tính phi kim của A mạnh hơn tính phi kim của",
+      "source": "[THPT Đức Hòa-Dương Thanh Phương – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C2_5",
+      "ratio": 0.938,
+      "stem": "Cho 5 nguyên tố có số hiệu nguyên tử lần lượt là 3, 7, 9, 15 và 19. Trong số các nguy",
+      "source": "[THPT Đức Hòa-Dương Thanh Phương – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C1_20",
+      "ratio": 0.962,
+      "stem": "Cho các cấu hình electron của một số nguyên tử nguyên tố như sau:",
+      "source": "[THPT Triệu Quang Phục-Trần Thị Hợp – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C1_12",
+      "ratio": 0.997,
+      "stem": "Trong tự nhiên, carbon có hai đồng vị bền là ^12^C và ^13^C; oxygen có ba đồng vị bền",
+      "source": "[THPT Triệu Quang Phục-Trần Thị Hợp – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C3_17",
+      "ratio": 1.0,
+      "stem": "Cho bảng thông tin sau:",
+      "source": "[THPT LÊ VĂN HƯU - TỐNG THỊ HIỀN- THANH HÓA – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C3_17",
+      "ratio": 1.0,
+      "stem": "Cho bảng thông tin sau:",
+      "source": "[THPT LÊ VĂN HƯU - TỐNG THỊ HIỀN- THANH HÓA – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C3_17",
+      "ratio": 1.0,
+      "stem": "Cho bảng thông tin sau:",
+      "source": "[THPT LÊ VĂN HƯU - TỐNG THỊ HIỀN- THANH HÓA – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_8",
+      "ratio": 0.75,
+      "stem": "Sulfur (S) là nguyên tố thuộc nhóm VIA, chu kì 3 của bảng tuần hoàn. Cho các phát biể",
+      "source": "[THPT LÊ VĂN HƯU - TỐNG THỊ HIỀN- THANH HÓA – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_8",
+      "ratio": 0.75,
+      "stem": "Sulfur (S) là nguyên tố thuộc nhóm VIA, chu kì 3 của bảng tuần hoàn. Cho các phát biể",
+      "source": "[THPT LÊ VĂN HƯU - TỐNG THỊ HIỀN- THANH HÓA – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_8",
+      "ratio": 0.75,
+      "stem": "Sulfur (S) là nguyên tố thuộc nhóm VIA, chu kì 3 của bảng tuần hoàn. Cho các phát biể",
+      "source": "[THPT LÊ VĂN HƯU - TỐNG THỊ HIỀN- THANH HÓA – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_8",
+      "ratio": 0.75,
+      "stem": "Sulfur (S) là nguyên tố thuộc nhóm VIA, chu kì 3 của bảng tuần hoàn. Cho các phát biể",
+      "source": "[THPT LÊ VĂN HƯU - TỐNG THỊ HIỀN- THANH HÓA – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C1_25",
+      "ratio": 1.0,
+      "stem": "Đồng vị là những nguyên tử của cùng một nguyên tố có cùng số proton, khác số neutron.",
+      "source": "[Trường THPT Ân Thi-Hưng Yên - Lê Thị Dung – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_11",
+      "ratio": 1.0,
+      "stem": "Nguyên tố Sulfur (S) có Z = 16, là nguyên tố phổ biến thứ 17 trên vỏ trái đất",
+      "source": "[Trường THPT Ân Thi-Hưng Yên - Lê Thị Dung – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C1_29",
+      "ratio": 1.0,
+      "stem": "Trong lịch sử các thuyết về mô hình nguyên tử có mô hình hành tinh nguyên tử (mô hình",
+      "source": "[CUOI KI I-THPT LE HONG PHONG- NGUYEN THI – CK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P2",
+      "matched_with": "H10-C3-P2-TH-170",
+      "ratio": 0.888,
+      "stem": "Hydrogen chloride (HCl) là hóa chất quan trọng trong công nghiệp hóa chất, khoa học, ",
+      "source": "[Đoàn Thị Minh Trang- THPT Hoàng Văn Thụ- – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_17",
+      "ratio": 1.0,
+      "stem": "Sodium ( 11Na ) và magnesium  12Mg lần lượt thuộc nhóm IA và IIA và ở cùng chu kì 3 t",
+      "source": "[CUOI KI I-THPT LE HONG PHONG- NGUYEN THI – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C3_20",
+      "ratio": 1.0,
+      "stem": "Ammonia (NH₃) có rất nhiều ứng dụng, chủ yếu dùng để sản xuất phân bón (phân đạm) và ",
+      "source": "[CUOI KI I-THPT LE HONG PHONG- NGUYEN THI – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_18",
+      "ratio": 1.0,
+      "stem": "Các nguyên tố X, Y tạo hợp kim nhẹ, bền cho hàng không, ô tô; Y làm pháo sáng (do chá",
+      "source": "[CUOI KI I-THPT LE HONG PHONG- NGUYEN THI – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_18",
+      "ratio": 1.0,
+      "stem": "Các nguyên tố X, Y tạo hợp kim nhẹ, bền cho hàng không, ô tô; Y làm pháo sáng (do chá",
+      "source": "[CUOI KI I-THPT LE HONG PHONG- NGUYEN THI – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C3_20",
+      "ratio": 1.0,
+      "stem": "Ammonia (NH₃) có rất nhiều ứng dụng, chủ yếu dùng để sản xuất phân bón (phân đạm) và ",
+      "source": "[CUOI KI I-THPT LE HONG PHONG- NGUYEN THI – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C3_20",
+      "ratio": 1.0,
+      "stem": "Ammonia (NH₃) có rất nhiều ứng dụng, chủ yếu dùng để sản xuất phân bón (phân đạm) và ",
+      "source": "[CUOI KI I-THPT LE HONG PHONG- NGUYEN THI – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_18",
+      "ratio": 1.0,
+      "stem": "Các nguyên tố X, Y tạo hợp kim nhẹ, bền cho hàng không, ô tô; Y làm pháo sáng (do chá",
+      "source": "[CUOI KI I-THPT LE HONG PHONG- NGUYEN THI – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C1_28",
+      "ratio": 1.0,
+      "stem": "Trong lịch sử hóa học, khi nói về sự chuyển động của electron trong nguyên tử, người ",
+      "source": "[Trường THPT Lý Thường Kiệt-Vũ Hồng Quân – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_15",
+      "ratio": 0.972,
+      "stem": "Natri (sodium, Z = 11) và magnesium (Z = 12) thuộc chu kì 3 trong bảng tuần hoàn các ",
+      "source": "[Trường THPT Lý Thường Kiệt-Vũ Hồng Quân – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_16",
+      "ratio": 0.989,
+      "stem": "Cho các nguyên tố X, Y, Z với số hiệu nguyên tử lần lượt là 4, 12, 20.",
+      "source": "[Trường THPT Lý Thường Kiệt-Vũ Hồng Quân – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C5_3",
+      "ratio": 1.0,
+      "stem": "Cho biết phản ứng tạo thành 2 mol HCl(g) ở điều kiện chuẩn sau đây tỏa ra 184,6 kJ.",
+      "source": "[THPT Số 1 Ngô Gia Tự - Xuân Thiện - Đăk – GK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_22",
+      "ratio": 1.0,
+      "stem": "Magnesium (Z=12) là kim loại nhẹ, bền, thường được dùng để chế tạo các hợp kim làm vỏ",
+      "source": "[THPT TRẦN PHÚ - Phạm Chí Tâm - Đắk Lắk – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_24",
+      "ratio": 0.958,
+      "stem": "Hình vẽ sau mô tả cấu trúc các lớp electron trong nguyên tử ở trạng thái cơ bản của c",
+      "source": "[BÀI KIỂM TRA 8 TUẦN HỌC KÌ 1_THPT NAM – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C3_30",
+      "ratio": 1.0,
+      "stem": "Cho số hiệu nguyên tử của nguyên tố H, Cl lần lượt là 1 và 17. Phân tử HCl do nguyên ",
+      "source": "[THPT Nguyễn Hồng Đạo_Nguyễn Thị Minh – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C1_40",
+      "ratio": 1.0,
+      "stem": "Orbital nguyên tử:",
+      "source": "[THPT Nguyễn Hồng Đạo_Nguyễn Thị Minh – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C1_40",
+      "ratio": 1.0,
+      "stem": "Orbital nguyên tử:",
+      "source": "[THPT Nguyễn Hồng Đạo_Nguyễn Thị Minh – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C3_30",
+      "ratio": 1.0,
+      "stem": "Cho số hiệu nguyên tử của nguyên tố H, Cl lần lượt là 1 và 17. Phân tử HCl do nguyên ",
+      "source": "[THPT Nguyễn Hồng Đạo_Nguyễn Thị Minh – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C3_30",
+      "ratio": 1.0,
+      "stem": "Cho số hiệu nguyên tử của nguyên tố H, Cl lần lượt là 1 và 17. Phân tử HCl do nguyên ",
+      "source": "[THPT Nguyễn Hồng Đạo_Nguyễn Thị Minh – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C1_40",
+      "ratio": 1.0,
+      "stem": "Orbital nguyên tử:",
+      "source": "[THPT Nguyễn Hồng Đạo_Nguyễn Thị Minh – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C1_40",
+      "ratio": 1.0,
+      "stem": "Orbital nguyên tử:",
+      "source": "[THPT Nguyễn Hồng Đạo_Nguyễn Thị Minh – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C3_30",
+      "ratio": 1.0,
+      "stem": "Cho số hiệu nguyên tử của nguyên tố H, Cl lần lượt là 1 và 17. Phân tử HCl do nguyên ",
+      "source": "[THPT Nguyễn Hồng Đạo_Nguyễn Thị Minh – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_8",
+      "ratio": 0.75,
+      "stem": "Nitrogen (N) là nguyên tố thuộc nhóm VA, chu kì 2 của bảng tuần hoàn.",
+      "source": "[THPT Nghi Lộc 2 - Vân Anh - Nghệ An – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C1_48",
+      "ratio": 1.0,
+      "stem": "X là nguyên tố phổ biến thứ 4 trong vỏ trái đất, X có trong hemoglobin của máu làm nh",
+      "source": "[THPT Nghi Lộc 2 - Vân Anh - Nghệ An – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_8",
+      "ratio": 0.75,
+      "stem": "Nitrogen (N) là nguyên tố thuộc nhóm VA, chu kì 2 của bảng tuần hoàn.",
+      "source": "[THPT Nghi Lộc 2 - Vân Anh - Nghệ An – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C1_48",
+      "ratio": 1.0,
+      "stem": "X là nguyên tố phổ biến thứ 4 trong vỏ trái đất, X có trong hemoglobin của máu làm nh",
+      "source": "[THPT Nghi Lộc 2 - Vân Anh - Nghệ An – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_8",
+      "ratio": 0.75,
+      "stem": "Nitrogen (N) là nguyên tố thuộc nhóm VA, chu kì 2 của bảng tuần hoàn.",
+      "source": "[THPT Nghi Lộc 2 - Vân Anh - Nghệ An – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_8",
+      "ratio": 0.75,
+      "stem": "Nitrogen (N) là nguyên tố thuộc nhóm VA, chu kì 2 của bảng tuần hoàn.",
+      "source": "[THPT Nghi Lộc 2 - Vân Anh - Nghệ An – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C1_48",
+      "ratio": 1.0,
+      "stem": "X là nguyên tố phổ biến thứ 4 trong vỏ trái đất, X có trong hemoglobin của máu làm nh",
+      "source": "[THPT Nghi Lộc 2 - Vân Anh - Nghệ An – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_8",
+      "ratio": 0.75,
+      "stem": "Nitrogen (N) là nguyên tố thuộc nhóm VA, chu kì 2 của bảng tuần hoàn.",
+      "source": "[THPT Nghi Lộc 2 - Vân Anh - Nghệ An – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C1_48",
+      "ratio": 1.0,
+      "stem": "X là nguyên tố phổ biến thứ 4 trong vỏ trái đất, X có trong hemoglobin của máu làm nh",
+      "source": "[THPT Nghi Lộc 2 - Vân Anh - Nghệ An – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C1_48",
+      "ratio": 1.0,
+      "stem": "X là nguyên tố phổ biến thứ 4 trong vỏ trái đất, X có trong hemoglobin của máu làm nh",
+      "source": "[THPT Nghi Lộc 2 - Vân Anh - Nghệ An – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_8",
+      "ratio": 0.75,
+      "stem": "Nitrogen (N) là nguyên tố thuộc nhóm VA, chu kì 2 của bảng tuần hoàn.",
+      "source": "[THPT Nghi Lộc 2 - Vân Anh - Nghệ An – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_8",
+      "ratio": 0.75,
+      "stem": "Nitrogen (N) là nguyên tố thuộc nhóm VA, chu kì 2 của bảng tuần hoàn.",
+      "source": "[THPT Nghi Lộc 2 - Vân Anh - Nghệ An – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C1_48",
+      "ratio": 1.0,
+      "stem": "X là nguyên tố phổ biến thứ 4 trong vỏ trái đất, X có trong hemoglobin của máu làm nh",
+      "source": "[THPT Nghi Lộc 2 - Vân Anh - Nghệ An – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_8",
+      "ratio": 0.75,
+      "stem": "Nitrogen (N) là nguyên tố thuộc nhóm VA, chu kì 2 của bảng tuần hoàn.",
+      "source": "[THPT Nghi Lộc 2 - Vân Anh - Nghệ An – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C1_48",
+      "ratio": 1.0,
+      "stem": "X là nguyên tố phổ biến thứ 4 trong vỏ trái đất, X có trong hemoglobin của máu làm nh",
+      "source": "[THPT Nghi Lộc 2 - Vân Anh - Nghệ An – CK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P2",
+      "matched_with": "H10-C3-P2-VD-180",
+      "ratio": 0.75,
+      "stem": "Năng lượng liên kết và độ dài liên kết của C – C, C = C, và C ≡ C trong các phân tử C",
+      "source": "[THPT Buôn Đôn - Lương Nguyên Phước – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C7_10",
+      "ratio": 1.0,
+      "stem": "Thực hiện phản ứng: 2ICl + H2 → I2  + 2HCl. Nồng độ đầu của ICl và H2 được lấy đúng t",
+      "source": "[THPT Nguyễn Tất Thành-Cao Thị Thu – CK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C7_10",
+      "ratio": 1.0,
+      "stem": "Thực hiện phản ứng: 2ICl + H2 → I2  + 2HCl. Nồng độ đầu của ICl và H2 được lấy đúng t",
+      "source": "[THPT Nguyễn Tất Thành-Cao Thị Thu – CK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C7_11",
+      "ratio": 1.0,
+      "stem": "Tiến hành thí nghiệm giữa các đơn chất Halogen và dung dịch muối halide, ghi nhận lại",
+      "source": "[THPT Nguyễn Tất Thành-Cao Thị Thu – CK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C6_6",
+      "ratio": 1.0,
+      "stem": "Tiến hành thí nghiệm như sau:",
+      "source": "[THPT Nguyễn Tất Thành-Cao Thị Thu – CK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C7_12",
+      "ratio": 1.0,
+      "stem": "Các thông tin về phản ứng giữa halogen với hydrogen được liệt kê ở bảng bên dưới:",
+      "source": "[THPT Nguyễn Tất Thành-Cao Thị Thu – CK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C7_12",
+      "ratio": 1.0,
+      "stem": "Các thông tin về phản ứng giữa halogen với hydrogen được liệt kê ở bảng bên dưới:",
+      "source": "[THPT Nguyễn Tất Thành-Cao Thị Thu – CK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C7_11",
+      "ratio": 1.0,
+      "stem": "Tiến hành thí nghiệm giữa các đơn chất Halogen và dung dịch muối halide, ghi nhận lại",
+      "source": "[THPT Nguyễn Tất Thành-Cao Thị Thu – CK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C6_6",
+      "ratio": 1.0,
+      "stem": "Tiến hành thí nghiệm như sau:",
+      "source": "[THPT Nguyễn Tất Thành-Cao Thị Thu – CK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C7_12",
+      "ratio": 1.0,
+      "stem": "Các thông tin về phản ứng giữa halogen với hydrogen được liệt kê ở bảng bên dưới:",
+      "source": "[THPT Nguyễn Tất Thành-Cao Thị Thu – CK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C7_11",
+      "ratio": 1.0,
+      "stem": "Tiến hành thí nghiệm giữa các đơn chất Halogen và dung dịch muối halide, ghi nhận lại",
+      "source": "[THPT Nguyễn Tất Thành-Cao Thị Thu – CK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C6_6",
+      "ratio": 1.0,
+      "stem": "Tiến hành thí nghiệm như sau:",
+      "source": "[THPT Nguyễn Tất Thành-Cao Thị Thu – CK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C4_8",
+      "ratio": 1.0,
+      "stem": "Calcium chloride dùng trong điện phân để sản xuất calcium kim loại và điều chế các hợ",
+      "source": "[THPT Lê Quý Đôn - Minh- Hải Phòng – CK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C7_13",
+      "ratio": 1.0,
+      "stem": "Nước Gia – ven được điều chế bằng cách sục khí Cl2 vào dung dịch NaOH loãng, lạnh :",
+      "source": "[THPT Lê Hoàn Đỗ Văn Dục-Thanh Hóa – CK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C7_13",
+      "ratio": 1.0,
+      "stem": "Nước Gia – ven được điều chế bằng cách sục khí Cl2 vào dung dịch NaOH loãng, lạnh :",
+      "source": "[THPT Lê Hoàn Đỗ Văn Dục-Thanh Hóa – CK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C7_13",
+      "ratio": 1.0,
+      "stem": "Nước Gia – ven được điều chế bằng cách sục khí Cl2 vào dung dịch NaOH loãng, lạnh :",
+      "source": "[THPT Lê Hoàn Đỗ Văn Dục-Thanh Hóa – CK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C5_6",
+      "ratio": 1.0,
+      "stem": "Phản ứng nung vôi :",
+      "source": "[THPT Lê Hoàn Đỗ Văn Dục-Thanh Hóa – CK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C5_6",
+      "ratio": 0.999,
+      "stem": "Phản ứng nung vôi :",
+      "source": "[THPT Lê Hoàn Đỗ Văn Dục-Thanh Hóa – CK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C5_6",
+      "ratio": 1.0,
+      "stem": "Phản ứng nung vôi :",
+      "source": "[THPT Lê Hoàn Đỗ Văn Dục-Thanh Hóa – CK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C7_10",
+      "ratio": 1.0,
+      "stem": "Thực hiện phản ứng: 2ICl + H2 → I2  + 2HCl. Nồng độ đầu của ICl và H2 được lấy đúng t",
+      "source": "[THPT Nguyễn Tất Thành-Cao Thị Thu – CK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C1_55",
+      "ratio": 1.0,
+      "stem": "Helium là một khí hiếm được sử dụng rộng rãi trong nhiều ngành công nghiệp như hàng k",
+      "source": "[Đề 25-26 trường THPT Hà Huy Tập – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C1_55",
+      "ratio": 1.0,
+      "stem": "Helium là một khí hiếm được sử dụng rộng rãi trong nhiều ngành công nghiệp như hàng k",
+      "source": "[Đề 25-26 trường THPT Hà Huy Tập – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C1_55",
+      "ratio": 1.0,
+      "stem": "Helium là một khí hiếm được sử dụng rộng rãi trong nhiều ngành công nghiệp như hàng k",
+      "source": "[Đề 25-26 trường THPT Hà Huy Tập – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_41",
+      "ratio": 1.0,
+      "stem": "Iron (sắt) là khoáng chất chủ yếu tham gia vào quá trình hình thành hồng cầu, đồng th",
+      "source": "[THPT QUỐC OAI-HÀ NỘI- LÊ NHÀN – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_41",
+      "ratio": 1.0,
+      "stem": "Iron (sắt) là khoáng chất chủ yếu tham gia vào quá trình hình thành hồng cầu, đồng th",
+      "source": "[THPT QUỐC OAI-HÀ NỘI- LÊ NHÀN – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_41",
+      "ratio": 1.0,
+      "stem": "Iron (sắt) là khoáng chất chủ yếu tham gia vào quá trình hình thành hồng cầu, đồng th",
+      "source": "[THPT QUỐC OAI-HÀ NỘI- LÊ NHÀN – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_41",
+      "ratio": 1.0,
+      "stem": "Iron (sắt) là khoáng chất chủ yếu tham gia vào quá trình hình thành hồng cầu, đồng th",
+      "source": "[THPT QUỐC OAI-HÀ NỘI- LÊ NHÀN – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C1_54",
+      "ratio": 1.0,
+      "stem": "Năm 1911, Rơ-đơ-pho (E. Rutherford) và các cộng sự đã dùng các hạt α bắn phá lá vàng ",
+      "source": "[THPT Văn Lang - Lê Khắc Huynh – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_8",
+      "ratio": 0.75,
+      "stem": "Nitrogen (N) là nguyên tố thuộc nhóm VA, chu kì 2 của bảng tuần hoàn. Cho các phát bi",
+      "source": "[THPT QUỐC OAI-HÀ NỘI- LÊ NHÀN – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_8",
+      "ratio": 0.75,
+      "stem": "Nitrogen (N) là nguyên tố thuộc nhóm VA, chu kì 2 của bảng tuần hoàn. Cho các phát bi",
+      "source": "[THPT QUỐC OAI-HÀ NỘI- LÊ NHÀN – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C1_64",
+      "ratio": 1.0,
+      "stem": "Cho hợp chất sodium oxide (Na2O)?",
+      "source": "[THPT QUỐC OAI-HÀ NỘI- LÊ NHÀN – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C3_35",
+      "ratio": 1.0,
+      "stem": "Khí CO2 có trong khí quyển và sự gia tăng hàm lượng CO2 là nguyên nhân chính gây ra h",
+      "source": "[THPT QUỐC OAI-HÀ NỘI- LÊ NHÀN – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C3_35",
+      "ratio": 1.0,
+      "stem": "Khí CO2 có trong khí quyển và sự gia tăng hàm lượng CO2 là nguyên nhân chính gây ra h",
+      "source": "[THPT QUỐC OAI-HÀ NỘI- LÊ NHÀN – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C1_64",
+      "ratio": 1.0,
+      "stem": "Cho hợp chất sodium oxide (Na2O)?",
+      "source": "[THPT QUỐC OAI-HÀ NỘI- LÊ NHÀN – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_8",
+      "ratio": 0.75,
+      "stem": "Nitrogen (N) là nguyên tố thuộc nhóm VA, chu kì 2 của bảng tuần hoàn. Cho các phát bi",
+      "source": "[THPT QUỐC OAI-HÀ NỘI- LÊ NHÀN – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_8",
+      "ratio": 0.75,
+      "stem": "Nitrogen (N) là nguyên tố thuộc nhóm VA, chu kì 2 của bảng tuần hoàn. Cho các phát bi",
+      "source": "[THPT QUỐC OAI-HÀ NỘI- LÊ NHÀN – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C3_35",
+      "ratio": 1.0,
+      "stem": "Khí CO2 có trong khí quyển và sự gia tăng hàm lượng CO2 là nguyên nhân chính gây ra h",
+      "source": "[THPT QUỐC OAI-HÀ NỘI- LÊ NHÀN – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C1_64",
+      "ratio": 1.0,
+      "stem": "Cho hợp chất sodium oxide (Na2O)?",
+      "source": "[THPT QUỐC OAI-HÀ NỘI- LÊ NHÀN – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_8",
+      "ratio": 0.75,
+      "stem": "Nitrogen (N) là nguyên tố thuộc nhóm VA, chu kì 2 của bảng tuần hoàn. Cho các phát bi",
+      "source": "[THPT QUỐC OAI-HÀ NỘI- LÊ NHÀN – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C3_35",
+      "ratio": 1.0,
+      "stem": "Khí CO2 có trong khí quyển và sự gia tăng hàm lượng CO2 là nguyên nhân chính gây ra h",
+      "source": "[THPT QUỐC OAI-HÀ NỘI- LÊ NHÀN – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C1_64",
+      "ratio": 1.0,
+      "stem": "Cho hợp chất sodium oxide (Na2O)?",
+      "source": "[THPT QUỐC OAI-HÀ NỘI- LÊ NHÀN – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_34",
+      "ratio": 0.991,
+      "stem": "Học sinh⁡A tiến hành bơm đầy ba bong bóng giống nhau bằng ba loại khi khác nhau (mỗi ",
+      "source": "[THPT THSP_Can Tho_NTT NHUNG – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_35",
+      "ratio": 0.986,
+      "stem": "Bán kính nguyên tử của các nguyên tố nhóm A có xu hướng biến đổi tuần hoàn theo chiều",
+      "source": "[THPT THSP_Can Tho_NTT NHUNG – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C1_78",
+      "ratio": 1.0,
+      "stem": "Nguyên tử của nguyên tố R có tổng số hạt mang điện và không mang điện là 34. Trong đó",
+      "source": "[THPT LÊ VĂN HƯU - TỐNG THỊ HIỀN- THANH HÓA – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C2_50",
+      "ratio": 1.0,
+      "stem": "Nguyên tố X ở chu kì 3, nhóm VA của bảng tuần hoàn. Số hiệu nguyên tử của X là bao nh",
+      "source": "[THPT LÊ VĂN HƯU - TỐNG THỊ HIỀN- THANH HÓA – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C1_78",
+      "ratio": 1.0,
+      "stem": "Nguyên tử của nguyên tố R có tổng số hạt mang điện và không mang điện là 34. Trong đó",
+      "source": "[THPT LÊ VĂN HƯU - TỐNG THỊ HIỀN- THANH HÓA – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C2_50",
+      "ratio": 1.0,
+      "stem": "Nguyên tố X ở chu kì 3, nhóm VA của bảng tuần hoàn. Số hiệu nguyên tử của X là bao nh",
+      "source": "[THPT LÊ VĂN HƯU - TỐNG THỊ HIỀN- THANH HÓA – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C1_78",
+      "ratio": 1.0,
+      "stem": "Nguyên tử của nguyên tố R có tổng số hạt mang điện và không mang điện là 34. Trong đó",
+      "source": "[THPT LÊ VĂN HƯU - TỐNG THỊ HIỀN- THANH HÓA – CK1 2025-2026]"
+    }
+  ]
+}

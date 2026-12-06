@@ -1,0 +1,1035 @@
+{
+  "grade": 12,
+  "raw_extracted": 2673,
+  "dup_with_bank": 258,
+  "dup_internal": 908,
+  "total_added": 1507,
+  "chapters": {
+    "C1": {
+      "before": 426,
+      "added": 328,
+      "added_P1": 225,
+      "added_P2": 48,
+      "added_P3": 55,
+      "after": 754
+    },
+    "C2": {
+      "before": 319,
+      "added": 319,
+      "added_P1": 194,
+      "added_P2": 49,
+      "added_P3": 76,
+      "after": 638
+    },
+    "C3": {
+      "before": 441,
+      "added": 283,
+      "added_P1": 185,
+      "added_P2": 37,
+      "added_P3": 61,
+      "after": 724
+    },
+    "C4": {
+      "before": 299,
+      "added": 88,
+      "added_P1": 64,
+      "added_P2": 13,
+      "added_P3": 11,
+      "after": 387
+    },
+    "C5": {
+      "before": 403,
+      "added": 122,
+      "added_P1": 79,
+      "added_P2": 9,
+      "added_P3": 34,
+      "after": 525
+    },
+    "C6": {
+      "before": 274,
+      "added": 167,
+      "added_P1": 125,
+      "added_P2": 12,
+      "added_P3": 30,
+      "after": 441
+    },
+    "C7": {
+      "before": 217,
+      "added": 163,
+      "added_P1": 115,
+      "added_P2": 13,
+      "added_P3": 35,
+      "after": 380
+    },
+    "C8": {
+      "before": 214,
+      "added": 37,
+      "added_P1": 28,
+      "added_P2": 2,
+      "added_P3": 7,
+      "after": 251
+    }
+  },
+  "sample_duplicates": [
+    {
+      "type": "BANK",
+      "part": "P2",
+      "matched_with": "C7-P2-NB-182",
+      "ratio": 0.895,
+      "stem": "Quặng sylvinite là một khoáng chất phổ biến có thành phần chính là NaCl.KCl. Sự phụ t",
+      "source": "[THPT Liên Hà 25-26 - Đặng Nhật Tú - Hà Nội – CK2 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P2",
+      "matched_with": "C7-P2-NB-210",
+      "ratio": 0.75,
+      "stem": "Cho các loại nước được đánh dấu X, Y, Z, T có chứa các ion theo bảng sau:",
+      "source": "[THPT Liên Hà 25-26 - Đặng Nhật Tú - Hà Nội – CK2 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P2",
+      "matched_with": "C5-P2-TH-386",
+      "ratio": 0.987,
+      "stem": "Điện phân dung dịch NaCl bão hoà (với điện cực trơ, màng ngăn xốp) đến khi nồng độ Na",
+      "source": "[THPT Số 1 Ngô Gia Tự - Đỗ Thị Thơm - Đăk – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P1",
+      "matched_with": "NEW_C1_15",
+      "ratio": 1.0,
+      "stem": "Xà phòng hoá hoàn toàn 17,24 gam chất béo cần vừa đủ 0,06 mol NaOH. Cô cạn dung dịch ",
+      "source": "[THPT NAM ĐÔNG QUAN - NGUYỄN THUỶ – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C3_2",
+      "ratio": 1.0,
+      "stem": "Một hemoglobin (hồng cầu của máu) chứa 0,4% Fe về khối lượng (mỗi phân tử hemoglobin ",
+      "source": "[THPT SẦM SƠN - ĐẶNG HƯƠNG -THANH HOÁ – CK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P2",
+      "matched_with": "C2-P2-NB-279",
+      "ratio": 1.0,
+      "stem": "Tinh thể chất rắn X không màu, vị ngọt, dễ tan trong nước. X có nhiều trong quả nho c",
+      "source": "[GKÌ1-Trường THPY Yên Khánh A-Trần Thị Thúy – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C2_10",
+      "ratio": 1.0,
+      "stem": "Cho 6 carbohydrate: glucose, fructose, maltose, saccharose, tinh bột và cellulose. Có",
+      "source": "[THPT SẦM SƠN - ĐẶNG HƯƠNG -THANH HOÁ – CK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P1",
+      "matched_with": "C1-P1-VD-331",
+      "ratio": 0.936,
+      "stem": "HH2.1 – vận dụng",
+      "source": "[Trường THPT Tứ Kỳ TP Hải Phòng- R – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C3_5",
+      "ratio": 1.0,
+      "stem": "Cho 1,66 gam hỗn hợp X gồm methylamine, dimethylamine phản ứng vừa đủ với 0,04 mol HC",
+      "source": "[THPT SẦM SƠN - ĐẶNG HƯƠNG -THANH HOÁ – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C4_2",
+      "ratio": 1.0,
+      "stem": "Poly(ethylene terephthalate) (viết tắt là PET) là một polymer được điều chế từ tereph",
+      "source": "[THPT SẦM SƠN - ĐẶNG HƯƠNG -THANH HOÁ – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_15",
+      "ratio": 1.0,
+      "stem": "Tiến hành thí nghiệm theo các bước sau:",
+      "source": "[THPT SẦM SƠN - ĐẶNG HƯƠNG -THANH HOÁ – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C7_3",
+      "ratio": 0.929,
+      "stem": "Cho các kim loại sau: Na, Mg, K, Ca, Cs. Có bao nhiêu kim loại thuộc nhóm IA?",
+      "source": "[THPT Đức Hòa- Dương Thanh Phương-T – GK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C3_8",
+      "ratio": 1.0,
+      "stem": "Có bao nhiêu phát biểu đúng trong các phát biểu sau?",
+      "source": "[THPT SẦM SƠN - ĐẶNG HƯƠNG -THANH HOÁ – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C2_16",
+      "ratio": 0.939,
+      "stem": "Ethanol có thể được sản xuất từ cellulose hoặc tinh bột. Loại ethanol này được dùng đ",
+      "source": "[THCS THPT Phú Thành A - Hà Loan – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C2_17",
+      "ratio": 0.989,
+      "stem": "Người ta dùng 4,5 gam glucose tác dụng với dung dịch AgNO3 trong NH3 để tráng ruột ph",
+      "source": "[Trường THPT Văn Lang - Lê Khắc Huynh – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C2_16",
+      "ratio": 0.947,
+      "stem": "Ethanol có thể được sản xuất từ cellulose hoặc tinh bột. Loại ethanol này được dùng đ",
+      "source": "[– Trường THPT Đức Hòa – Dương Thanh Phương – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C5_6",
+      "ratio": 0.861,
+      "stem": "Tiến hành các thí nghiệm sau:",
+      "source": "[THPT Đức Hòa- Dương Thanh Phương-T – GK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C1_22",
+      "ratio": 1.0,
+      "stem": "Cho công thức cấu tạo của phân tử chất giặt rửa tổng hợp sau đây:",
+      "source": "[– Trường THPT Đức Hòa – Dương Thanh Phương – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C6_2",
+      "ratio": 0.902,
+      "stem": "Trong tự nhiên chỉ có một số ít kim loại tồn tại ở dạng đơn chất, các kim loại khác t",
+      "source": "[THPT Đức Hòa-Dương Thanh Phương-TN – CK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C3_16",
+      "ratio": 0.982,
+      "stem": "Cho các amine có công thức cấu tạo dưới đây:",
+      "source": "[Trường THPT Văn Lang - Lê Khắc Huynh – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C1_24",
+      "ratio": 0.987,
+      "stem": "Cho dãy các chất sau:",
+      "source": "[Trường THPT Văn Lang - Lê Khắc Huynh – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C3_16",
+      "ratio": 1.0,
+      "stem": "Cho các amine có công thức cấu tạo dưới đây:",
+      "source": "[Trường THPT Văn Lang - Lê Khắc Huynh – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C1_24",
+      "ratio": 0.987,
+      "stem": "Cho dãy các chất sau:",
+      "source": "[Trường THPT Văn Lang - Lê Khắc Huynh – GK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P3",
+      "matched_with": "C1-P3-TH-211",
+      "ratio": 0.959,
+      "stem": "Số đồng phân ester có cùng công thức phân tử C3H6O2 là bao nhiêu?",
+      "source": "[Trường THPT Văn Lang - Lê Khắc Huynh – GK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P3",
+      "matched_with": "C1-P3-NB-343",
+      "ratio": 0.852,
+      "stem": "Cho các chất: CH3[CH2]14COONa, CH3[CH2]10CH2OSO3Na, CH3[CH2]16COOK, CH3[CH2]7CH=CH[CH",
+      "source": "[Trường THPT Văn Lang - Lê Khắc Huynh – GK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P3",
+      "matched_with": "C1-P3-TH-211",
+      "ratio": 0.894,
+      "stem": "Số đồng phân ester ứng với công thức phân tử C4H8O2 là bao nhiêu?",
+      "source": "[Trường THPT Văn Lang - Lê Khắc Huynh – GK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P3",
+      "matched_with": "C1-P3-TH-211",
+      "ratio": 0.87,
+      "stem": "Số đồng phân ester mạch hở ứng với công thức phân tử C4H6O2 là bao nhiêu?",
+      "source": "[Trường THPT Văn Lang - Lê Khắc Huynh – GK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P3",
+      "matched_with": "C1-P3-TH-211",
+      "ratio": 0.959,
+      "stem": "Số đồng phân ester có cùng công thức phân tử C3H6O2 là bao nhiêu?",
+      "source": "[Trường THPT Văn Lang - Lê Khắc Huynh – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C2_32",
+      "ratio": 1.0,
+      "stem": "Trong dung dịch, phân tử glucose tồn tại chủ yếu ở dạng mạch vòng có mấy cạnh?",
+      "source": "[Trường THPT Văn Lang - Lê Khắc Huynh – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C2_31",
+      "ratio": 1.0,
+      "stem": "Cho các chất: ethanol, glycerol, glucose, methanal và formic acid. Có bao nhiêu chất ",
+      "source": "[Trường THPT Văn Lang - Lê Khắc Huynh – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C3_19",
+      "ratio": 1.0,
+      "stem": "Cho các chất sau: saccharose, lysine, triolein, albumin, firoin và insulin. Có bao nh",
+      "source": "[Trường THPT Văn Lang - Lê Khắc Huynh – GK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P3",
+      "matched_with": "C2-P3-NB-173",
+      "ratio": 1.0,
+      "stem": "Glucose có công thức phân tử C6H12O6. Cấu tạo glucose có một dạng mạch hở và 2 dạng m",
+      "source": "[– Trường THPT Đức Hòa – Dương Thanh Phương – GK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P3",
+      "matched_with": "C2-P3-NB-174",
+      "ratio": 1.0,
+      "stem": "Glucose có công thức phân tử C6H12O6. Cấu tạo glucose có một dạng mạch hở và 2 dạng m",
+      "source": "[– Trường THPT Đức Hòa – Dương Thanh Phương – GK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P3",
+      "matched_with": "C2-P3-NB-173",
+      "ratio": 1.0,
+      "stem": "Glucose có công thức phân tử C6H12O6. Cấu tạo glucose có một dạng mạch hở và 2 dạng m",
+      "source": "[GKÌ1-Trường THPY Yên Khánh A-Trần Thị Thúy – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C3_17",
+      "ratio": 1.0,
+      "stem": "Cho các amine có công thức cấu tạo dưới đây:",
+      "source": "[B NGUYỄN KHUYẾN- 2025-2026 – GK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P3",
+      "matched_with": "C1-P3-NB-209",
+      "ratio": 0.948,
+      "stem": "Một học sinh gọi tên các ester như sau:",
+      "source": "[B NGUYỄN KHUYẾN- 2025-2026 – GK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P3",
+      "matched_with": "C3-P3-TH-177",
+      "ratio": 0.902,
+      "stem": "Cho các chất: cellulose (1), saccharose (2), aniline (3), albumin (4), tristearin (5)",
+      "source": "[B NGUYỄN KHUYẾN- 2025-2026 – GK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P3",
+      "matched_with": "C1-P3-NB-344",
+      "ratio": 0.895,
+      "stem": "Trong số các vật phẩm tiêu dùng sau: xà phòng bánh, dầu gội đầu, nước bồ kết và bakin",
+      "source": "[THPT Nguyễn Văn Trỗi- Võ Thị Hà – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C2_11",
+      "ratio": 0.965,
+      "stem": "Cho dãy các chất sau: glucose, fructose, saccharose và cellulose. Có bao nhiêu chất p",
+      "source": "[THPT Nguyễn Văn Trỗi- Võ Thị Hà – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C1_4",
+      "ratio": 1.0,
+      "stem": "Ethyl propionate là một hợp chất hữu cơ có mùi như mùi quả dứa, một số quả như quả ki",
+      "source": "[KIỂM TRA THPT YÊN KHÁNH B- HOÀNG ÁNH HỒNG – GK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P2",
+      "matched_with": "C5-P2-NB-364",
+      "ratio": 0.75,
+      "stem": "THẾ ĐIỆN CỰC VÀ NGUỒN ĐIỆN HÓA HỌC",
+      "source": "[CUOI KI I- THPT LE HONG PHONG- NGUYEN THI – CK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P2",
+      "matched_with": "C6-P2-NB-264",
+      "ratio": 0.908,
+      "stem": "Tiến hành thí nghiệm như sau: Rót dung dịch NaCl bão hoà vào cốc 1, cốc 2, cốc 3; cho",
+      "source": "[KTGK_2 - Lê Thị Mùi- THPT Đồng Phú- Đồng – GK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_45",
+      "ratio": 1.0,
+      "stem": "Có bốn dung dịch không màu gồm glucose, fructose, saccharose và hồ tinh bột được đánh",
+      "source": "[TRƯỜNG THPT CHUYÊN BẠC LIÊU-NGUYỄN THANH – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C1_46",
+      "ratio": 1.0,
+      "stem": "Chất béo là nguồn cung cấp năng lượng đáng kể cho cơ thể người. Theo Nhu cầu dinh dưỡ",
+      "source": "[TRƯỜNG THPT CHUYÊN BẠC LIÊU-NGUYỄN THANH – GK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P2",
+      "matched_with": "C6-P2-TH-267",
+      "ratio": 1.0,
+      "stem": "Tiến hành thí nghiệm theo các bước sau:",
+      "source": "[KTGK_2 - Lê Thị Mùi- THPT Đồng Phú- Đồng – GK2 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P2",
+      "matched_with": "C6-P2-NB-266",
+      "ratio": 0.998,
+      "stem": "Chuẩn bị hai dây thép sạch cùng loại có kích thước như nhau, hai cốc chứa cùng thể tí",
+      "source": "[KTGK_2 - Lê Thị Mùi- THPT Đồng Phú- Đồng – GK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C1_50",
+      "ratio": 1.0,
+      "stem": "Isoamyl acetate được điều chế từ phản ứng giữa Isoamyl alcohol và Acetic acid theo ti",
+      "source": "[NĂM 2025-2026 TRƯỜNG TAM DƯƠNG-PHÚ THỌ- – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_49",
+      "ratio": 1.0,
+      "stem": "Cellulose là polymer thiên nhiên, có cấu tạo như dưới:",
+      "source": "[NĂM 2025-2026 TRƯỜNG TAM DƯƠNG-PHÚ THỌ- – GK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P2",
+      "matched_with": "C3-P2-TH-417",
+      "ratio": 0.94,
+      "stem": "Hình dưới đây biểu thị công thức của một peptide X.",
+      "source": "[THPTVINHBINH-PHẠM THỊ MỸ HIỀN-ĐỒNG THÁP – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C6_4",
+      "ratio": 1.0,
+      "stem": "Mỗi phát biểu sau đây là đúng hay sai?",
+      "source": "[THPT Số 1 Ngô Gia Tự - Xuân Thiện - Đăk – GK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C6_5",
+      "ratio": 1.0,
+      "stem": "Tiến hành thí nghiệm nghiên cứu về bảo vệ kim loại bằng phương pháp điện hóa như sau:",
+      "source": "[THPT Số 1 Ngô Gia Tự - Xuân Thiện - Đăk – GK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C6_4",
+      "ratio": 1.0,
+      "stem": "Mỗi phát biểu sau đây là đúng hay sai?",
+      "source": "[THPT Số 1 Ngô Gia Tự - Xuân Thiện - Đăk – GK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C6_5",
+      "ratio": 1.0,
+      "stem": "Tiến hành thí nghiệm nghiên cứu về bảo vệ kim loại bằng phương pháp điện hóa như sau:",
+      "source": "[THPT Số 1 Ngô Gia Tự - Xuân Thiện - Đăk – GK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C7_8",
+      "ratio": 1.0,
+      "stem": "Mỗi phát biểu nào sau đây là đúng hay sai?",
+      "source": "[THPT Số 1 Ngô Gia Tự - Xuân Thiện - Đăk – GK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C6_4",
+      "ratio": 1.0,
+      "stem": "Mỗi phát biểu sau đây là đúng hay sai?",
+      "source": "[THPT Số 1 Ngô Gia Tự - Xuân Thiện - Đăk – GK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C6_5",
+      "ratio": 1.0,
+      "stem": "Tiến hành thí nghiệm nghiên cứu về bảo vệ kim loại bằng phương pháp điện hóa như sau:",
+      "source": "[THPT Số 1 Ngô Gia Tự - Xuân Thiện - Đăk – GK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C6_4",
+      "ratio": 1.0,
+      "stem": "Mỗi phát biểu sau đây là đúng hay sai?",
+      "source": "[THPT Số 1 Ngô Gia Tự - Xuân Thiện - Đăk – GK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C7_8",
+      "ratio": 1.0,
+      "stem": "Mỗi phát biểu nào sau đây là đúng hay sai?",
+      "source": "[THPT Số 1 Ngô Gia Tự - Xuân Thiện - Đăk – GK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C6_5",
+      "ratio": 1.0,
+      "stem": "Tiến hành thí nghiệm nghiên cứu về bảo vệ kim loại bằng phương pháp điện hóa như sau:",
+      "source": "[THPT Số 1 Ngô Gia Tự - Xuân Thiện - Đăk – GK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C6_4",
+      "ratio": 1.0,
+      "stem": "Mỗi phát biểu sau đây là đúng hay sai?",
+      "source": "[THPT Số 1 Ngô Gia Tự - Xuân Thiện - Đăk – GK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C6_5",
+      "ratio": 1.0,
+      "stem": "Tiến hành thí nghiệm nghiên cứu về bảo vệ kim loại bằng phương pháp điện hóa như sau:",
+      "source": "[THPT Số 1 Ngô Gia Tự - Xuân Thiện - Đăk – GK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C1_53",
+      "ratio": 0.937,
+      "stem": "Hình dưới đây mô tả hàm lượng % về khối lượng các gốc acid béo trong một số loại dầu ",
+      "source": "[Trường THPT Văn Lang - Lê Khắc Huynh – GK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P2",
+      "matched_with": "C7-P2-NB-179",
+      "ratio": 0.977,
+      "stem": "Phương pháp Solvay để sản xuất Na2CO3 trong công nghiệp được minh họa ở sơ đồ sau:",
+      "source": "[THPT Chu Văn An- Gia Nghĩa- Phạm Thị – GK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C5_10",
+      "ratio": 1.0,
+      "stem": "Giá trị thế điện cực chuẩn của một số cặp oxi hóa – khử như sau :",
+      "source": "[THPT Gia Lộc II. Hải Phòng. Lê Ngoạn – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C7_14",
+      "ratio": 0.894,
+      "stem": "Độ tan (g/100 g nước) của một số hợp chất của kim loại nhóm IIA trong nước ở 20°C:",
+      "source": "[THPT Đức Hòa-Dương Thanh Phương-TN – CK2 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P2",
+      "matched_with": "C3-P2-NB-413",
+      "ratio": 0.962,
+      "stem": "Cho một số hợp chất chứa nguyên tố nitrogen như sau:",
+      "source": "[Trường THPT Tứ Kỳ TP Hải Phòng- R – GK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P2",
+      "matched_with": "C4-P2-TH-237",
+      "ratio": 0.93,
+      "stem": "Tơ capron là loại tơ có tính dai, độ đàn hồi và độ bóng cao, ít thấm nước và được sử ",
+      "source": "[THPT GOCONGDONG- DANG THANH PHONG – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C1_10",
+      "ratio": 1.0,
+      "stem": "Ester X là một hóa chất được sử dụng rộng rãi trong sản xuất công nghiệp và đời sống ",
+      "source": "[THPT NAM ĐÔNG QUAN - NGUYỄN THUỶ – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C1_12",
+      "ratio": 1.0,
+      "stem": "Eicosapentanoic acid (EPA) còn gọi là “chất có tính lọc máu” giúp sản xuất prostaglan",
+      "source": "[THPT NAM ĐÔNG QUAN - NGUYỄN THUỶ – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C1_56",
+      "ratio": 1.0,
+      "stem": "Sodium dodecylbenzenesulfonate (SDBS), hay còn gọi là dodecylbenzene sulfonic acid, s",
+      "source": "[THPT CHAU VAN LIEM-PHAN THI HIEN – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_63",
+      "ratio": 1.0,
+      "stem": "Cho công thức cấu tạo của maltose như hình vẽ bên dưới:",
+      "source": "[THPT CHAU VAN LIEM-PHAN THI HIEN – GK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P2",
+      "matched_with": "C5-P2-NB-363",
+      "ratio": 0.974,
+      "stem": "Một pin điện hoá Zn − H2 được thiết lập ở các điều kiện như hình vẽ sau (vôn kế có đi",
+      "source": "[H12-THPT Phạm Ngũ Lão-Nguyễn Như – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_2",
+      "ratio": 1.0,
+      "stem": "Tiến hành thí nghiệm theo các bước sau:",
+      "source": "[THPT NAM ĐÔNG QUAN - NGUYỄN THUỶ – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_9",
+      "ratio": 1.0,
+      "stem": "Cellulose là thành phần chính tạo nên màng tế bào thực vật, tạo nên bộ khung của cây ",
+      "source": "[THPT NAM ĐÔNG QUAN - NGUYỄN THUỶ – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_64",
+      "ratio": 1.0,
+      "stem": "Tiến hành thí nghiệm phản ứng tráng bạc của glucose theo các bước sau đây:",
+      "source": "[THPT CHAU VAN LIEM-PHAN THI HIEN – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C1_58",
+      "ratio": 1.0,
+      "stem": "Aspirin (acetylsalicylic acid) được sử dụng làm thuốc giảm đau, hạ sốt. Sau khi uống,",
+      "source": "[THPT Nguyễn Văn Trỗi- Võ Thị Hà – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C3_46",
+      "ratio": 1.0,
+      "stem": "Thủy phân hoàn toàn tripeptide X (xúc tác enzyme) thu được dung dịch Y chứa các amino",
+      "source": "[THPT Nguyễn Văn Trỗi- Võ Thị Hà – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_66",
+      "ratio": 1.0,
+      "stem": "Tinh bột (C6H10O5)n cũng bị thủy phân nhờ các enzyme trong nước bọt (amylase) thành d",
+      "source": "[THPT Nguyễn Văn Trỗi- Võ Thị Hà – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C3_49",
+      "ratio": 1.0,
+      "stem": "Tiến hành thí nghiệm sau: Cho vào ống nghiệm 1 mL dung dịch aniline. Thêm tiếp từ từ ",
+      "source": "[THPT Nguyễn Văn Trỗi- Võ Thị Hà – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C3_50",
+      "ratio": 0.887,
+      "stem": "Cho hai chất có công thức cấu tạo như sau:",
+      "source": "[THPT Đức Hòa-Dương Thanh Phương – CK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P2",
+      "matched_with": "C6-P2-NB-272",
+      "ratio": 0.75,
+      "stem": "Nhúng thanh kẽm và thanh đổng (không tiếp xúc với nhau) vào cốc đựng dung dịch H2SO4 ",
+      "source": "[THPT Trần Đại Nghĩa - Đồng Nai – GK2 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P2",
+      "matched_with": "C5-P2-TH-301",
+      "ratio": 1.0,
+      "stem": "Một nhà máy sản xuất sodium hydroxide (NaOH) và chlorine (Cl2) bằng phương pháp điện ",
+      "source": "[THPT Trần Đại Nghĩa - Đồng Nai – GK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C8_4",
+      "ratio": 0.988,
+      "stem": "Cho các nguyên tố kim loại sau: Ca (Z = 20) ; Ti(Z=22) ; Cr (Z = 24); Cu (Z=29),",
+      "source": "[THPT Trần Quốc Tuấn, Đắk Lắk – CK2 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C6_14",
+      "ratio": 0.991,
+      "stem": "Cho một đinh sắt (được đánh sạch bề mặt) vào ống nghiệm chứa 2 mL dung dịch CuSO4 1M,",
+      "source": "[THPT Trần Quốc Tuấn, Đắk Lắk – CK2 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P2",
+      "matched_with": "C2-P2-TH-202",
+      "ratio": 0.994,
+      "stem": "Saccharose được cấu tạo từ một đơn vị α-glucose và một đơn vị β-fructose. Công thức c",
+      "source": "[TRƯỜNG THPT PRÓ-ĐÀO XUÂN AN – GK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P2",
+      "matched_with": "C1-P2-NB-355",
+      "ratio": 1.0,
+      "stem": "Tiến hành các thí nghiệm theo các bước sau:",
+      "source": "[TRƯỜNG THPT PRÓ-ĐÀO XUÂN AN – GK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P2",
+      "matched_with": "C3-P2-NB-378",
+      "ratio": 1.0,
+      "stem": "Amino acid là hợp chất hữu cơ tạp chức, trong phân tử chứa đồng thời nhóm amino",
+      "source": "[TRƯỜNG THPT PRÓ-ĐÀO XUÂN AN – GK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P2",
+      "matched_with": "C3-P2-NB-363",
+      "ratio": 0.998,
+      "stem": "Mùi tanh của cá chủ yếu do amine gây ra như trimethylamine.",
+      "source": "[TRƯỜNG THPT PRÓ-ĐÀO XUÂN AN – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C2_69",
+      "ratio": 1.0,
+      "stem": "Tiến hành thí nghiệm thủy phân cellulose (bông) bằng dung dịch acid (H2SO4 70%) như h",
+      "source": "[B NGUYỄN KHUYẾN- 2025-2026 – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C1_61",
+      "ratio": 1.0,
+      "stem": "Acid béo là thành phần quan trọng trong một chế độ ăn uống lành mạnh. Cho acid béo ol",
+      "source": "[B NGUYỄN KHUYẾN- 2025-2026 – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P2",
+      "matched_with": "NEW_C1_62",
+      "ratio": 1.0,
+      "stem": "Một nhóm học sinh đã thực hiện phản ứng điều chế ethyl acetate từ nguyên liệu ban đầu",
+      "source": "[B NGUYỄN KHUYẾN- 2025-2026 – GK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P3",
+      "matched_with": "C3-P3-NB-288",
+      "ratio": 0.882,
+      "stem": "Glutamic acid có các dạng tồn tại và giá trị pH mà dạng tồn tại đó là chủ yếu (≈ 100%",
+      "source": "[Trường THPT Đoàn Kết-Nguyễn Thị Ngọc Quyên – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C3_60",
+      "ratio": 0.948,
+      "stem": "Cho phương trình hóa học của các phản ứng được đánh số thứ tự từ (1) đến (4) dưới đây",
+      "source": "[Trường THPT Gia Lộc II - Nguyễn Mạnh Việt – CK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P1",
+      "matched_with": "NEW_C1_5",
+      "ratio": 1.0,
+      "stem": "Triglyceride đóng vai trò là nguồn cung cấp năng lượng và chuyên chở các chất béo tro",
+      "source": "[GKÌ1-Trường THPY Yên Khánh A-Trần Thị Thúy – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P1",
+      "matched_with": "NEW_C1_5",
+      "ratio": 1.0,
+      "stem": "Triglyceride đóng vai trò là nguồn cung cấp năng lượng và chuyên chở các chất béo tro",
+      "source": "[GKÌ1-Trường THPY Yên Khánh A-Trần Thị Thúy – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P1",
+      "matched_with": "NEW_C1_5",
+      "ratio": 1.0,
+      "stem": "Triglyceride đóng vai trò là nguồn cung cấp năng lượng và chuyên chở các chất béo tro",
+      "source": "[GKÌ1-Trường THPY Yên Khánh A-Trần Thị Thúy – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P1",
+      "matched_with": "NEW_C1_5",
+      "ratio": 1.0,
+      "stem": "Triglyceride đóng vai trò là nguồn cung cấp năng lượng và chuyên chở các chất béo tro",
+      "source": "[GKÌ1-Trường THPY Yên Khánh A-Trần Thị Thúy – GK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P1",
+      "matched_with": "C1-P1-NB-274",
+      "ratio": 0.842,
+      "stem": "Chất béo là triester của các acid béo với",
+      "source": "[– Trường THPT Đức Hòa – Dương Thanh Phương – GK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P1",
+      "matched_with": "C1-P1-NB-048",
+      "ratio": 0.89,
+      "stem": "Hợp chất nào sau đây được sử dụng làm chất giặt rửa tổng hợp?",
+      "source": "[Trường THPT Đào Duy Từ - Hoàng Thị Kim Hoa – GK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P1",
+      "matched_with": "C2-P1-NB-190",
+      "ratio": 0.881,
+      "stem": "Saccharose là một loại disaccharide có nhiều trong cây mía, hoa thốt nốt, củ cải đườn",
+      "source": "[Trường THPT Đào Duy Từ - Hoàng Thị Kim Hoa – GK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P1",
+      "matched_with": "C1-P1-NB-027",
+      "ratio": 0.867,
+      "stem": "Từ phổ khối lượng, phân tử khối của ester X được xác định là 74. Công thức phù hợp vớ",
+      "source": "[Trường THPT Đào Duy Từ - Hoàng Thị Kim Hoa – GK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P1",
+      "matched_with": "C2-P1-NB-214",
+      "ratio": 0.884,
+      "stem": "Cellulose có cấu tạo mạch không phân nhánh, mỗi đơn vị C6H10O5 có 3 nhóm OH, nên có t",
+      "source": "[Trường THPT Đào Duy Từ - Hoàng Thị Kim Hoa – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P3",
+      "matched_with": "NEW_C1_83",
+      "ratio": 1.0,
+      "stem": "Trong đời sống, người ta dùng chất béo sản xuất xà phòng, chế biến thực phẩm. Thành p",
+      "source": "[Trường THPT số 2 Bắc Hà - Tô Thị Phương – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P1",
+      "matched_with": "NEW_C2_86",
+      "ratio": 0.779,
+      "stem": "Chất nào sau đây thuộc loại disaccharide?",
+      "source": "[GKÌ1-Trường THPY Yên Khánh A-Trần Thị Thúy – GK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P1",
+      "matched_with": "C2-P1-NB-199",
+      "ratio": 0.909,
+      "stem": "Trong công nghiệp sản xuất đường saccharose, người ta đã sử dụng phương pháp nào để t",
+      "source": "[GKÌ1-Trường THPY Yên Khánh A-Trần Thị Thúy – GK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P1",
+      "matched_with": "C3-P1-NB-327",
+      "ratio": 0.851,
+      "stem": "Chất cơ sở để hình thành nên các phân tử protein đơn giản là",
+      "source": "[GKÌ1-Trường THPY Yên Khánh A-Trần Thị Thúy – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P1",
+      "matched_with": "NEW_C1_85",
+      "ratio": 1.0,
+      "stem": "Công thức của methyl acetate là",
+      "source": "[GKÌ1-Trường THPY Yên Khánh A-Trần Thị Thúy – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P1",
+      "matched_with": "NEW_C1_86",
+      "ratio": 1.0,
+      "stem": "Xà phòng là muối sodium hoặc potassium của",
+      "source": "[GKÌ1-Trường THPY Yên Khánh A-Trần Thị Thúy – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P1",
+      "matched_with": "NEW_C3_4",
+      "ratio": 1.0,
+      "stem": "Ion Na^+^ là một trong những chất điện giải quan trọng trong cơ thể con người và lượn",
+      "source": "[GKÌ1-Trường THPY Yên Khánh A-Trần Thị Thúy – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P1",
+      "matched_with": "NEW_C2_96",
+      "ratio": 1.0,
+      "stem": "Để tráng một lớp bạc lên ruột phích, người ta cho chất X phản ứng với lượng dư dung d",
+      "source": "[GKÌ1-Trường THPY Yên Khánh A-Trần Thị Thúy – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P1",
+      "matched_with": "NEW_C3_77",
+      "ratio": 1.0,
+      "stem": "Nhỏ dung dịch methylamine vào dung dịch nào sau đây thấy xuất hiện kết tủa?",
+      "source": "[GKÌ1-Trường THPY Yên Khánh A-Trần Thị Thúy – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P1",
+      "matched_with": "NEW_C2_95",
+      "ratio": 1.0,
+      "stem": "Trong thành phần của quả bông có 90% cellulose về khối lượng. Trong phân tử cellulose",
+      "source": "[GKÌ1-Trường THPY Yên Khánh A-Trần Thị Thúy – GK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P1",
+      "matched_with": "C3-P1-NB-327",
+      "ratio": 0.851,
+      "stem": "Chất cơ sở để hình thành nên các phân tử protein đơn giản là",
+      "source": "[GKÌ1-Trường THPY Yên Khánh A-Trần Thị Thúy – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P1",
+      "matched_with": "NEW_C3_78",
+      "ratio": 1.0,
+      "stem": "Phát biểu nào sau đây không đúng về peptide?",
+      "source": "[GKÌ1-Trường THPY Yên Khánh A-Trần Thị Thúy – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P1",
+      "matched_with": "NEW_C1_16",
+      "ratio": 0.987,
+      "stem": "Xà phòng hóa hoàn toàn 0,1 mol tristearin (C17H35COO)3C3H5 bằng dung dịch NaOH dư, đu",
+      "source": "[GKÌ1-Trường THPY Yên Khánh A-Trần Thị Thúy – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P1",
+      "matched_with": "NEW_C2_97",
+      "ratio": 0.997,
+      "stem": "Trong công nghiệp thực phẩm, saccharose được sử dụng phổ biến làm nguyên liệu để sản ",
+      "source": "[GKÌ1-Trường THPY Yên Khánh A-Trần Thị Thúy – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P1",
+      "matched_with": "NEW_C3_75",
+      "ratio": 1.0,
+      "stem": "Amino acid đầu C của phân tử tetrapeptide Val-Ala-Lys-Gly là?",
+      "source": "[GKÌ1-Trường THPY Yên Khánh A-Trần Thị Thúy – GK1 2025-2026]"
+    },
+    {
+      "type": "BANK",
+      "part": "P1",
+      "matched_with": "C2-P1-NB-199",
+      "ratio": 0.909,
+      "stem": "Trong công nghiệp sản xuất đường saccharose, người ta đã sử dụng phương pháp nào để t",
+      "source": "[GKÌ1-Trường THPY Yên Khánh A-Trần Thị Thúy – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P1",
+      "matched_with": "NEW_C2_86",
+      "ratio": 0.779,
+      "stem": "Chất nào sau đây thuộc loại disaccharide?",
+      "source": "[GKÌ1-Trường THPY Yên Khánh A-Trần Thị Thúy – GK1 2025-2026]"
+    },
+    {
+      "type": "SELF",
+      "part": "P1",
+      "matched_with": "NEW_C3_76",
+      "ratio": 1.0,
+      "stem": "Trong dung dịch, dạng tồn tại của mỗi amino acid tùy thuộc vào giá trị pH của dung dị",
+      "source": "[GKÌ1-Trường THPY Yên Khánh A-Trần Thị Thúy – GK1 2025-2026]"
+    }
+  ]
+}
