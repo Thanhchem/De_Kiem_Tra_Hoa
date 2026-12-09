@@ -1,0 +1,367 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[vietnamese]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[version=4]{mhchem}
+\usepackage{geometry}
+\geometry{top=1.5cm,bottom=1.2cm,left=1.4cm,right=1.4cm,headheight=28pt,headsep=12pt,footskip=18pt}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{colortbl}
+\usepackage{tikz}
+\usepackage{chemfig}
+\usepackage{fancyhdr}
+\usepackage{enumitem}
+\usepackage{multido}
+\usepackage{tcolorbox}
+
+\definecolor{hfRed}{HTML}{D32F2F}
+\definecolor{hfGreen}{HTML}{8BC390}
+\definecolor{mainGreen}{HTML}{2E7D32}
+\definecolor{solBlue}{HTML}{1565C0}
+\definecolor{tableGreen}{HTML}{E8F5E9}
+
+\usepackage{ex_test}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0.75pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{hfGreen}\leaders\hrule height \headrulewidth\hfill}}
+\renewcommand{\footrulewidth}{0.75pt}
+\renewcommand{\footrule}{\hbox to\headwidth{\color{hfGreen}\leaders\hrule height \footrulewidth\hfill}}
+
+\fancyhead[L]{\small\itshape\color{hfRed}Tài liệu lưu hành nội bộ}
+\fancyhead[R]{\small\color{hfRed}Thầy \textbf{TRẦN VĂN THẠNH} - 0777.470.803}
+
+\fancyfoot[L]{\footnotesize\itshape\color{hfRed}CS1: 6/15 Nguyễn Hoàng, P. Kim Long, TP Huế \quad|\quad CS2: 24 Đặng Thái Thân, TP Huế}
+\fancyfoot[R]{\small\textbf{\color{hfRed}Trang \thepage}}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+
+\begin{document}
+\begin{minipage}[t]{0.45\textwidth}
+\textbf{SỞ GD\&ĐT THÀNH PHỐ HUẾ}\\
+\textbf{TRƯỜNG THPT NGUYỄN TRƯỜNG TỘ}\\
+\textit{ĐỀ CHÍNH THỨC}\\
+\textit{(Đề thi có 03 trang)}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.53\textwidth}
+\raggedleft
+\textbf{\color{hfRed}KIỂM TRA CUỐI HỌC KỲ II}\\
+\textbf{NĂM HỌC 2025 -- 2026}\\
+\textbf{MÔN: HÓA HỌC 11}\\
+{\small\textit{Thời gian làm bài: 45 phút (không kể thời gian phát đề)}}\\
+\textbf{MÃ ĐỀ: 114}
+\end{minipage}
+
+\vspace{4pt}
+\noindent
+\textit{Họ, tên thí sinh:} \dotfill \textit{Lớp:} \dotfill \textit{Số báo danh:} \dotfill
+
+\vspace{3pt}
+\noindent
+\textit{\footnotesize (Cho nguyên tử khối: $\ce{C}=12;\ \ce{O}=16;\ \ce{H}=1;\ \ce{Ca}=40;\ \ce{Ag}=108;\ \ce{Cu}=64;\ \ce{Na}=23;\ \ce{S}=32;\ \ce{N}=14$)}
+
+\vspace{3pt}
+{\color{hfGreen}\hrule height 0.6pt}
+
+\vspace{5pt}
+\noindent
+{\color{mainGreen}\textbf{\large A. TRẮC NGHIỆM KHÁCH QUAN (7,0 điểm)}}
+
+\vspace{3pt}
+\noindent
+{\color{mainGreen}\textbf{PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn (4,0 điểm).}}\\
+\textit{\small Học sinh trả lời từ câu 1 đến câu 16. Mỗi câu hỏi Học sinh chỉ chọn một phương án.}
+\vspace{2pt}
+
+\begin{ex}
+Cho phản ứng hóa học sau:
+\[\ce{CH3-CH(OH)-CH2-CH3 ->[\ce{H2SO4}\text{ đặc, } 170^\circ\text{C}]}\]
+Sản phẩm chính theo quy tắc Zaisev trong phản ứng trên là
+\choice
+{but-2-yne}
+{but-1-ene}
+{but-1-yne}
+{but-2-ene}
+
+
+\end{ex}
+
+\begin{ex}
+Chất nào sau đây là alcohol bậc II?
+\choice
+{propan-1-ol}
+{propan-2-ol}
+{2-methylpropan-2-ol}
+{2-methylpropan-1-ol}
+
+
+\end{ex}
+
+\begin{ex}
+Hợp chất nào sau đây \textbf{không} phải là phenol?
+\begin{center}
+\includegraphics[width=15.5cm]{C:/Antigravity_Thanh/San_Pham/images_hoa11_ntt_114/cau3_abcd_hs.png}
+\end{center}
+
+
+\end{ex}
+
+\begin{ex}
+Alkene nào sau đây có đồng phân hình học?
+\choice
+{\ce{CH3-C(CH3)=CH-CH3}}
+{\ce{(CH3)2CH-CH=CH2}}
+{\ce{CH2=CH-CH2-CH2-CH3}}
+{\ce{CH3-CH2-CH=CH-CH3}}
+
+
+\end{ex}
+
+\begin{ex}
+Phát biểu nào sau đây \textbf{không} phù hợp với tính chất vật lí của dẫn xuất halogen?
+\choice
+{Nhiệt độ sôi của các dẫn xuất halogen tăng dần theo chiều tăng khối lượng phân tử}
+{Các dẫn xuất halogen có khối lượng phân tử nhỏ thường là chất khí ở điều kiện thường}
+{Dẫn xuất halogen không tan trong nước và các dung môi hữu cơ}
+{Trong điều kiện thường, dẫn xuất halogen tồn tại ở 3 thể rắn, lỏng hoặc khí}
+
+
+\end{ex}
+
+\begin{ex}
+Cho các chất: \ce{CH3CH2CHO}, \ce{CH3COCH3}, \ce{CH3CH2OH}, \ce{CH3CHO}, \ce{HCHO}, \ce{CH3COCH2CH3}. Có bao nhiêu hợp chất tác dụng được với \ce{I2/NaOH} tạo hợp chất iodoform?
+\choice
+{2}
+{3}
+{4}
+{5}
+
+
+\end{ex}
+
+\begin{ex}
+Cho các alcohol: \ce{C2H5OH}, \ce{HOCH2-CH2OH}, \ce{HOCH2-CH2-CH2OH}, \ce{CH3-CH(OH)-CH2OH},\\ \ce{CH2OH-CHOH-CH2OH}, \ce{CH3OH}. Số alcohol phản ứng được với \ce{Cu(OH)2} ở nhiệt độ thường là
+\choice
+{5}
+{3}
+{2}
+{4}
+
+
+\end{ex}
+
+\begin{ex}
+Alkyne là những hydrocarbon có đặc điểm
+\choice
+{không no, mạch hở, có một liên kết ba \ce{C#C}}
+{không no, mạch vòng, có một liên kết ba \ce{C#C}}
+{không no, mạch hở, có một liên kết đôi \ce{C=C}}
+{no, mạch hở, chỉ chứa liên kết đơn}
+
+
+\end{ex}
+
+\begin{ex}
+Trong những cặp chất sau đây, cặp chất nào thuộc loại hợp chất carbonyl?
+\choice
+{\ce{CH3OH}, \ce{C2H5OH}}
+{\ce{C6H5OH}, \ce{C6H5CH2OH}}
+{\ce{CH3CHO}, \ce{CH3COCH3}}
+{\ce{CH3CHO}, \ce{CH3OCH3}}
+
+
+\end{ex}
+
+\begin{ex}
+Hợp chất thuộc loại dẫn xuất halogen của hydrocarbon là
+\choice
+{\ce{CH2BrCl}}
+{\ce{C3H3N}}
+{\ce{HIO4}}
+{\ce{C6H6O}}
+
+
+\end{ex}
+
+\begin{ex}
+Hợp chất carbonyl nào sau đây ở trạng thái khí trong điều kiện thường?
+\choice
+{Butanal}
+{Acetone}
+{Methanal}
+{Propanal}
+
+
+\end{ex}
+
+\begin{ex}
+Alcohol no, đơn chức, mạch hở có công thức tổng quát là
+\choice
+{\ce{C_nH_{2n}O2} ($n \ge 2$)}
+{\ce{C_nH_{2n-1}OH} ($n \ge 2$)}
+{\ce{C_nH_{2n}O} ($n \ge 1$)}
+{\ce{C_nH_{2n+1}OH} ($n \ge 1$)}
+
+
+\end{ex}
+
+\begin{ex}
+Phát biểu nào sau đây là \textbf{không} đúng?
+\choice
+{Các chất trong phân tử có vòng benzene được gọi là hydrocarbon thơm}
+{Hydrocarbon thơm là những hydrocarbon trong phân tử có vòng benzene}
+{Những hydrocarbon trong phân tử có vòng benzene được gọi là hydrocarbon thơm}
+{Dãy đồng đẳng của benzene có công thức tổng quát \ce{C_nH_{2n-6}} ($n \ge 6$)}
+
+
+\end{ex}
+
+\begin{ex}
+Cho các chất có công thức sau:
+\begin{center}
+\includegraphics[width=13.5cm]{C:/Antigravity_Thanh/San_Pham/images_hoa11_ntt_114/cau14_1234.png}
+\end{center}
+Trong các chất trên, những chất là sản phẩm chính khi cho toluene tác dụng với chlorine trong điều kiện đun nóng và có mặt \ce{FeCl3} là
+\choice
+{(1) và (4)}
+{(1) và (2)}
+{(3)}
+{(2) và (4)}
+
+
+\end{ex}
+
+\begin{ex}
+Phát biểu nào sau đây \textbf{không} đúng khi nói về phenol?
+\choice
+{Phenol có tính acid mạnh hơn ethanol}
+{Phenol gây bỏng khi tiếp xúc với da, gây ngộ độc qua đường miệng}
+{Phenol không tan trong nước nhưng tan trong ethanol}
+{Phenol là chất rắn không màu hoặc màu hồng nhạt}
+
+
+\end{ex}
+
+\begin{ex}
+Trong số các phát biểu sau về phenol (\ce{C6H5OH}):
+\begin{enumerate}[label=(\alph*),leftmargin=22pt,itemsep=1pt]
+\item Phenol tan ít trong nước nhưng tan nhiều trong dung dịch \ce{HCl}.
+\item Phenol có tính acid, làm quỳ tím hoá đỏ.
+\item Phenol dùng để sản xuất keo dán, chất diệt nấm mốc.
+\item Phenol tham gia phản ứng thế bromine và thế nitro dễ hơn benzene.
+\end{enumerate}
+Số phát biểu đúng là
+\choice
+{2}
+{3}
+{4}
+{1}
+
+
+\end{ex}
+
+\vspace{6pt}
+\setcounter{ex}{0}
+\noindent
+{\color{mainGreen}\textbf{PHẦN II. Câu trắc nghiệm đúng sai (2,0 điểm).}}\\
+\textit{\small Học sinh trả lời từ câu 1 đến câu 2. Trong mỗi ý a), b), c), d) ở mỗi câu, học sinh chọn đúng hoặc sai.}
+\vspace{2pt}
+
+\begin{ex}
+Carveol được chiết xuất từ lá ngải cứu tự nhiên có cấu trúc như sau:
+\begin{center}
+\includegraphics[width=4.6cm]{C:/Antigravity_Thanh/San_Pham/images_hoa11_ntt_114/p2_cau1_carveol.png}
+\end{center}
+\choiceTF
+{Carveol là một alcohol thơm}
+{1 mol carveol phản ứng vừa đủ với 2 mol sodium}
+{Công thức phân tử của carveol là \ce{C10H16O}}
+{Carveol làm mất màu nước bromine}
+
+
+\end{ex}
+
+\begin{ex}
+Cho các phát biểu về hợp chất carbonyl:
+\choiceTF
+{Ketone có phản ứng tạo iodoform còn aldehyde thì không}
+{Aldehyde và ketone đều bị oxi hóa bởi \ce{LiAlH4}}
+{Aldehyde và ketone đều có phản ứng cộng với \ce{HCN}}
+{Aldehyde và ketone đều làm mất màu nước bromine}
+
+
+\end{ex}
+
+\vspace{6pt}
+\setcounter{ex}{0}
+\noindent
+{\color{mainGreen}\textbf{PHẦN III. Câu hỏi trắc nghiệm yêu cầu trả lời ngắn (1,0 điểm).}}\\
+\textit{\small Học sinh trả lời từ câu 1 đến câu 4.}
+\vspace{2pt}
+
+\begin{ex}
+Cho các chất: \ce{CH3CHO}, \ce{C2H6}, \ce{C2H5OH} và các giá trị nhiệt độ sôi (không theo thứ tự) là $-88^\circ\text{C}$; $78,3^\circ\text{C}$; $20,2^\circ\text{C}$. Nhiệt độ sôi của ethanol (\ce{C2H5OH}) có giá trị là bao nhiêu?
+\hfill \textbf{Trả lời:} \underline{\hspace{2.5cm}}
+
+
+\end{ex}
+
+\begin{ex}
+Nghiên cứu phản ứng của acetaldehyde với \ce{Cu(OH)2/OH^-} trong phòng thí nghiệm tiến hành theo các bước sau:\\
+\textit{Bước 1:} Cho vào ống nghiệm khoảng 2 đến 3 giọt dung dịch \ce{CuSO4} 5\%.\\
+\textit{Bước 2:} Thêm tiếp 5 mL dung dịch \ce{NaOH} loãng 10\% vào và lắc đều cho đến khi lượng kết tủa không tăng thêm.\\
+\textit{Bước 3:} Cho khoảng 3 mL dung dịch acetaldehyde 10\% lắc đều, sau đó đun nóng hỗn hợp.
+\begin{enumerate}[label=(\arabic*),leftmargin=22pt,itemsep=1pt]
+\item Sau bước 2, trong ống nghiệm thu được kết tủa màu xanh.
+\item Sau bước 3, trong ống nghiệm có kết tủa màu vàng.
+\item Phản ứng xảy ra trong ống nghiệm ở bước 3, chứng tỏ acetaldehyde có nhóm chức \ce{-CHO}.
+\item Phản ứng xảy ra trong ống nghiệm ở bước 3, chứng tỏ acetaldehyde có tính oxi hóa.
+\item Nếu thay acetaldehyde bằng glycerol thì hiện tượng xảy ra tương tự.
+\item Nếu thay acetaldehyde bằng acetone thì không có hiện tượng xảy ra.
+\end{enumerate}
+Hãy liệt kê theo thứ tự tăng dần các phát biểu đúng? \textit{(ví dụ 123, 234,...)}
+\hfill \textbf{Trả lời:} \underline{\hspace{2.5cm}}
+
+
+\end{ex}
+
+\begin{ex}
+Một trong những ứng dụng quan trọng của acetylene là để hàn, cắt kim loại. Muốn điều chế $37,185$ lít khí acetylene (đkc) để hàn cắt kim loại, cần $m$ gam đất đèn (chứa 80\% \ce{CaC2}). Giả sử các phản ứng xảy ra hoàn toàn. Tính giá trị của $m$? \textit{(Làm tròn kết quả cuối cùng đến hàng đơn vị)}
+\hfill \textbf{Trả lời:} \underline{\hspace{2.5cm}}
+
+
+\end{ex}
+
+\begin{ex}
+Cho hỗn hợp X gồm $0,01\text{ mol}$ ethanol và $0,03\text{ mol}$ phenol phản ứng vừa đủ với $V\text{ mL}$ dung dịch \ce{NaOH} $0,2\text{M}$. Tìm giá trị của $V$? \textit{(Làm tròn kết quả cuối cùng đến hàng đơn vị)}
+\hfill \textbf{Trả lời:} \underline{\hspace{2.5cm}}
+
+
+\end{ex}
+
+\vspace{6pt}
+\noindent
+{\color{mainGreen}\textbf{\large B. TỰ LUẬN (3,0 điểm)}}
+\vspace{3pt}
+
+\textbf{Câu 1 (1,0 điểm).} \ce{C3H7Cl} là các dẫn xuất halogen được ứng dụng rộng rãi làm chất trung gian trong tổng hợp hữu cơ, đặc biệt để sản xuất dược phẩm, hóa chất nông nghiệp và là dung môi trong phòng thí nghiệm. Viết công thức cấu tạo của các chất có công thức phân tử \ce{C3H7Cl} và gọi tên chúng theo danh pháp thay thế.
+
+\vspace{2pt}
+\textbf{Câu 2 (1,0 điểm).} Nêu hiện tượng và viết phương trình hóa học của phản ứng xảy ra trong mỗi thí nghiệm sau:\\
+a) Nhỏ dung dịch acetaldehyde (\ce{CH3CHO}) vào ống nghiệm chứa nước bromine.\\
+b) Cho dung dịch acetaldehyde (\ce{CH3CHO}) vào ống nghiệm chứa dung dịch \ce{[Ag(NH3)2]OH}, đun nóng.
+
+\vspace{2pt}
+\textbf{Câu 3 (1,0 điểm).} Từ $1$ tấn tinh bột ngô có thể sản xuất được bao nhiêu lít xăng E5 (chứa 5\% ethanol về thể tích), biết tinh bột ngô chứa 75\% tinh bột, hiệu suất chung của cả quá trình điều chế ethanol là 70\%, khối lượng riêng của ethanol là $0,789\text{ g/mL}$.
+
+\vspace{8pt}
+\begin{center}
+\textbf{---------- HẾT ----------}
+\end{center}
+\end{document}
