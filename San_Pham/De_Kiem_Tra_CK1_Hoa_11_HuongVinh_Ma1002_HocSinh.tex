@@ -1,0 +1,313 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[vietnamese]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[version=4]{mhchem}
+\usepackage{geometry}
+\geometry{top=1.5cm,bottom=1.2cm,left=1.4cm,right=1.4cm,headheight=28pt,headsep=12pt,footskip=18pt}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{colortbl}
+\usepackage{tikz}
+\usepackage{chemfig}
+\usepackage{fancyhdr}
+\usepackage{enumitem}
+\usepackage{multido}
+\usepackage{tcolorbox}
+
+\definecolor{hfRed}{HTML}{D32F2F}
+\definecolor{hfGreen}{HTML}{8BC390}
+\definecolor{mainGreen}{HTML}{2E7D32}
+\definecolor{solBlue}{HTML}{1565C0}
+\definecolor{tableGreen}{HTML}{E8F5E9}
+
+\usepackage{ex_test}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0.75pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{hfGreen}\leaders\hrule height \headrulewidth\hfill}}
+\renewcommand{\footrulewidth}{0.75pt}
+\renewcommand{\footrule}{\hbox to\headwidth{\color{hfGreen}\leaders\hrule height \footrulewidth\hfill}}
+
+\fancyhead[L]{\small\itshape\color{hfRed}Tài liệu lưu hành nội bộ}
+\fancyhead[R]{\small\color{hfRed}Thầy \textbf{TRẦN VĂN THẠNH} - 0777.470.803}
+
+\fancyfoot[L]{\footnotesize\itshape\color{hfRed}CS1: 6/15 Nguyễn Hoàng, P. Kim Long, TP Huế \quad|\quad CS2: 24 Đặng Thái Thân, TP Huế}
+\fancyfoot[R]{\small\textbf{\color{hfRed}Trang \thepage}}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+
+\begin{document}
+\begin{minipage}[t]{0.45\textwidth}
+\textbf{SỞ GD\&ĐT THÀNH PHỐ HUẾ}\\
+\textbf{TRƯỜNG THPT HƯƠNG VINH}\\
+\textit{ĐỀ CHÍNH THỨC}\\
+\textit{(Đề thi có 03 trang)}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.53\textwidth}
+\raggedleft
+\textbf{\color{hfRed}KIỂM TRA CUỐI HỌC KỲ I}\\
+\textbf{NĂM HỌC 2025 -- 2026}\\
+\textbf{MÔN: HÓA HỌC 11}\\
+{\small\textit{Thời gian làm bài: 45 phút (không kể thời gian phát đề)}}\\
+\textbf{MÃ ĐỀ: 1002}
+\end{minipage}
+
+\vspace{4pt}
+\noindent
+\textit{Họ, tên thí sinh:} \dotfill \textit{Lớp:} \dotfill \textit{Số báo danh:} \dotfill
+
+\vspace{3pt}
+\noindent
+\textit{\footnotesize (Cho biết nguyên tử khối của các nguyên tố: $\ce{H}=1;\ \ce{C}=12;\ \ce{N}=14;\ \ce{O}=16;\ \ce{S}=32$)}
+
+\vspace{3pt}
+{\color{hfGreen}\hrule height 0.6pt}
+
+\vspace{5pt}
+\noindent
+{\color{mainGreen}\textbf{PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn (3,0 điểm).}}\\
+\textit{\small Thí sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi thí sinh chỉ chọn một phương án.}
+\vspace{2pt}
+
+\begin{ex}
+Chất lỏng cần tách được chuyển sang pha hơi, rồi làm lạnh cho hơi ngưng tụ, thu lấy chất lỏng ở khoảng nhiệt độ thích hợp. Đây là cách tiến hành của phương pháp nào sau đây?
+\choice
+{Sắc kí cột}
+{Phương pháp chưng cất}
+{Phương pháp chiết}
+{Phương pháp kết tinh}
+
+
+\end{ex}
+
+\begin{ex}
+Chất nào sau đây khi nhiệt phân tạo ra khí \ce{N2}?
+\choice
+{\ce{NH4Cl}}
+{\ce{NH4HCO3}}
+{\ce{NH4NO2}}
+{\ce{NaHCO3}}
+
+
+\end{ex}
+
+\begin{ex}
+Phát biểu nào sau đây \textbf{sai}?
+\choice
+{Sulfur tác dụng với thủy ngân (mercury) ngay ở nhiệt độ thường}
+{Ở điều kiện thường, sulfur ở thể rắn}
+{Sulfur vừa có tính oxi hóa, vừa có tính khử}
+{Sulfur dễ tan trong nước}
+
+
+\end{ex}
+
+\begin{ex}
+Phú dưỡng là hiện tượng xảy ra do sự gia tăng hàm lượng của nguyên tố nào trong nước?
+\choice
+{N, P}
+{Ca, Mg}
+{Fe, Mn}
+{Cl, F}
+
+
+\end{ex}
+
+\begin{ex}
+Ở nhiệt độ thường, nitrogen khá trơ về mặt hoạt động hóa học là do
+\choice
+{nitrogen có bán kính nguyên tử nhỏ}
+{nitrogen có độ âm điện lớn nhất}
+{phân tử nitrogen có liên kết ba bền vững}
+{phân tử nitrogen không phân cực}
+
+
+\end{ex}
+
+\begin{ex}
+Phát biểu nào sau đây đúng khi nói về sự điện li?
+\choice
+{Sự điện li là quá trình phân li một chất trong nước thành ion}
+{Sự điện li thực chất là quá trình oxi hóa -- khử}
+{Sự điện li là quá trình phân li một chất dưới tác dụng của dòng điện}
+{Sự điện li là quá trình hòa tan một chất vào nước tạo thành dung dịch}
+
+
+\end{ex}
+
+\begin{ex}
+Cặp chất nào dưới đây là đồng đẳng của nhau?
+\choice
+{\ce{CH3COOH} và \ce{CH3COOCH3}}
+{\ce{CH3OH} và \ce{CH3CH2CH2CH2OH}}
+{\ce{CH3CH2OH} và \ce{HOCH2CH2OH}}
+{\ce{CH3CH2CHO} và \ce{CH3COCH2CH3}}
+
+
+\end{ex}
+
+\begin{ex}
+Chọn phát biểu \textbf{đúng} về 4 chất đều có phân tử khối là 60 sau đây:
+\begin{center}
+\includegraphics[width=14.8cm]{C:/Antigravity_Thanh/San_Pham/images_hoa11_hv_1002/p1_cau8_1234.png}
+\end{center}
+\choice
+{Chất (1), (2) và (4) là đồng phân của nhau}
+{Chất (1) và (2) là đồng phân của nhau}
+{Chất (1) và (4) là đồng phân của nhau}
+{Cả 4 chất là đồng phân của nhau}
+
+
+\end{ex}
+
+\begin{ex}
+Kim loại iron \textbf{không} phản ứng được với dung dịch nào sau đây?
+\choice
+{\ce{H2SO4} loãng}
+{\ce{HNO3} loãng}
+{\ce{HNO3} đặc, nguội}
+{\ce{H2SO4} đặc, nóng}
+
+
+\end{ex}
+
+\begin{ex}
+Từ phổ MS của benzene, người ta xác định được ion phân tử $[\ce{M^+}]$ có giá trị $m/z$ bằng 78. Vậy, phân tử khối của benzene là
+\choice
+{76}
+{77}
+{79}
+{78}
+
+
+\end{ex}
+
+\begin{ex}
+Cho các hợp chất sau: \ce{CH3OH}, \ce{C2H5O2N}, \ce{CH4}, \ce{CCl4}, \ce{C2H4}, \ce{C6H5Br}, \ce{C2H2}. Số hợp chất thuộc loại hydrocarbon là
+\choice
+{3}
+{2}
+{1}
+{4}
+
+
+\end{ex}
+
+\begin{ex}
+Xét cân bằng: $\ce{N2(g) + 3H2(g) <=> 2NH3(g)}$. Biểu thức tính hằng số cân bằng của phản ứng là
+\choice
+{$K_C = \dfrac{[\ce{NH3}]^2}{[\ce{N2}][\ce{H2}]^3}$}
+{$K_C = \dfrac{[\ce{NH3}]}{[\ce{N2}][\ce{H2}]}$}
+{$K_C = \dfrac{[\ce{N2}][\ce{H2}]}{[\ce{NH3}]}$}
+{$K_C = \dfrac{[\ce{N2}][\ce{H2}]^3}{[\ce{NH3}]^2}$}
+
+
+\end{ex}
+
+\vspace{6pt}
+\setcounter{ex}{0}
+\noindent
+{\color{mainGreen}\textbf{PHẦN II. Câu trắc nghiệm đúng sai (2,0 điểm).}}\\
+\textit{\small Thí sinh trả lời từ câu 1 đến câu 2. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai.}
+\vspace{2pt}
+
+\begin{ex}
+Xét tính chất hóa học của \ce{H2SO4} đặc.
+\choiceTF
+{Tất cả các kim loại đều có thể tan được trong dung dịch \ce{H2SO4} đặc nóng}
+{\ce{H2SO4} đặc ngoài có tính chất của acid mạnh còn có tính oxi hóa mạnh}
+{Al, Fe, Cr không tan trong dung dịch \ce{H2SO4} đặc, nguội do bị thụ động hóa}
+{Khi cho \ce{H2SO4} đặc vào cốc saccharose thì thấy chất rắn chuyển dần sang màu đen và trào lên khỏi miệng cốc}
+
+
+\end{ex}
+
+\begin{ex}
+Xét các phát biểu về phương pháp tách và tinh chế các chất:
+\choiceTF
+{Sử dụng phương pháp kết tinh để làm đường cát, đường phèn từ nước mía}
+{Mật ong để lâu thường có những hạt rắn xuất hiện ở đáy chai do có sự kết tinh đường}
+{Nấu rượu uống thuộc phương pháp kết tinh}
+{Để thu được tinh dầu sả người ta dùng phương pháp chưng cất lôi cuốn hơi nước}
+
+
+\end{ex}
+
+\vspace{6pt}
+\setcounter{ex}{0}
+\noindent
+{\color{mainGreen}\textbf{PHẦN III. Câu trắc nghiệm yêu cầu trả lời ngắn (2,0 điểm).}}\\
+\textit{\small Thí sinh trả lời từ câu 1 đến câu 4.}
+\vspace{2pt}
+
+\begin{ex}
+Cho \ce{SO2} tác dụng với các chất: (1) \ce{H2O}, (2) \ce{CaO}, (3) \ce{H2S}, (4) \ce{Mg}, (5) \ce{NaOH}, (6) \ce{O2}, (7) \ce{NO2}. Hãy sắp xếp các phản ứng chứng tỏ \ce{SO2} là một acidic oxide thành bộ số theo số thứ tự tăng dần \textit{(ví dụ 12, 134, ...)}
+\hfill \textbf{Trả lời:} \underline{\hspace{2.5cm}}
+
+
+\end{ex}
+
+\begin{ex}
+Cho \ce{Ag}, \ce{Pt}, \ce{CuO}, \ce{Fe(OH)3}, \ce{CaCO3}, \ce{NaCl} lần lượt tác dụng với \ce{HNO3} loãng.
+\begin{enumerate}[label=\alph*),leftmargin=20pt,itemsep=1pt]
+\item Có một chất tan ra và xuất hiện khí không màu.
+\item Có hai chất tan ra tạo dung dịch màu xanh lam.
+\item Có một chất tan ra tạo dung dịch màu vàng nâu.
+\item Có hai chất không tan.
+\end{enumerate}
+Có bao nhiêu phát biểu đúng?
+\hfill \textbf{Trả lời:} \underline{\hspace{2.5cm}}
+
+
+\end{ex}
+
+\begin{ex}
+Cho các chất (phân tử và ion): (1) \ce{NaOH}, (2) \ce{H2S}, (3) \ce{NH3}, (4) \ce{CO3^{2-}}, (5) \ce{S^{2-}}, (6) \ce{NH4^+}, (7) \ce{HSO4^-}. Hãy sắp xếp các chất là base theo quan điểm của Bronsted -- Lowry theo số thứ tự tăng dần \textit{(ví dụ 12, 123, ...)}
+\hfill \textbf{Trả lời:} \underline{\hspace{2.5cm}}
+
+
+\end{ex}
+
+\begin{ex}
+Số đồng phân cấu tạo mạch hở có cùng công thức \ce{C5H12} là bao nhiêu?
+\hfill \textbf{Trả lời:} \underline{\hspace{2.5cm}}
+
+
+\end{ex}
+
+\vspace{6pt}
+\noindent
+{\color{mainGreen}\textbf{PHẦN IV. Tự luận (3,0 điểm).}}
+\vspace{3pt}
+
+\textbf{Câu 1 (1,0 điểm).} Viết công thức cấu tạo thu gọn của những hợp chất sau:
+\begin{center}
+\includegraphics[width=11.0cm]{C:/Antigravity_Thanh/San_Pham/images_hoa11_hv_1002/p4_cau1_abcd.png}
+\end{center}
+
+\vspace{2pt}
+\textbf{Câu 2 (1,0 điểm).} Tại nhiều làng nghề thủ công mĩ nghệ, sulfur dioxide được dùng là chất chống mốc cho các sản phẩm mây tre đan. Trong một ngày, một làng nghề đốt cháy $20\text{ kg}$ sulfur (lưu huỳnh) để tạo thành sulfur dioxide.\\
+a) Tính thể tích khí \ce{SO2} (đkc) tối đa tạo ra?\\
+b) Giả thiết có 20\% lượng khí \ce{SO2} trên bay vào khí quyển và chuyển hóa hết thành \ce{H2SO4} trong nước mưa theo sơ đồ:
+\[\ce{SO2 ->[+\ce{O2}][\text{xt}] SO3 ->[+\ce{H2O}] H2SO4}\]
+Tính thể tích nước mưa bị nhiễm acid nếu nồng độ \ce{H2SO4} trong nước mưa là $1,25\cdot 10^{-5}\text{ M}$.
+
+\vspace{2pt}
+\textbf{Câu 3 (1,0 điểm).} Chưng cất lôi cuốn hơi nước cây Hương nhu thu được hỗn hợp tinh dầu với nước. Cho hỗn hợp này tác dụng với dung dịch \ce{NaOH} dư, loại bỏ phần không tan, sau đó acid hóa dung dịch bằng acid \ce{HCl} thu được hỗn hợp chứa chất lỏng X nặng hơn nước. Loại bỏ nước để lấy X là chất có mùi thơm dịu, được sử dụng nhiều trong y học. Kết quả phân tích nguyên tố trong phân tử X như sau: $\%\text{C} = 73,17\%$; $\%\text{H} = 7,32\%$ và $\%\text{O} = 19,51\%$ về khối lượng.\\
+Dưới đây là phổ khối lượng (MS) của chất X:
+\begin{center}
+\includegraphics[width=10.8cm]{C:/Antigravity_Thanh/San_Pham/images_hoa11_hv_1002/p4_cau3_ms.png}
+\end{center}
+Xác định công thức phân tử của X.
+
+\vspace{3pt}
+\begin{center}
+\textbf{---------- HẾT ----------}
+\end{center}
+\end{document}
