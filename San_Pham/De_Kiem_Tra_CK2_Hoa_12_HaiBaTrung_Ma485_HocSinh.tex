@@ -1,0 +1,317 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[vietnamese]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[version=4]{mhchem}
+\usepackage{geometry}
+\geometry{top=1.5cm,bottom=1.2cm,left=1.4cm,right=1.4cm,headheight=28pt,headsep=12pt,footskip=18pt}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{colortbl}
+\usepackage{tikz}
+\usepackage{fancyhdr}
+\usepackage{enumitem}
+\usepackage{multido}
+\usepackage{tcolorbox}
+
+\definecolor{hfRed}{HTML}{D32F2F}
+\definecolor{hfGreen}{HTML}{8BC390}
+\definecolor{mainGreen}{HTML}{2E7D32}
+\definecolor{solBlue}{HTML}{1565C0}
+\definecolor{tableGreen}{HTML}{E8F5E9}
+
+\usepackage{ex_test}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0.75pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{hfGreen}\leaders\hrule height \headrulewidth\hfill}}
+\renewcommand{\footrulewidth}{0.75pt}
+\renewcommand{\footrule}{\hbox to\headwidth{\color{hfGreen}\leaders\hrule height \footrulewidth\hfill}}
+
+\fancyhead[L]{\small\itshape\color{hfRed}Tài liệu lưu hành nội bộ}
+\fancyhead[R]{\small\color{hfRed}Thầy \textbf{TRẦN VĂN THẠNH} - 0777.470.803}
+
+\fancyfoot[L]{\footnotesize\itshape\color{hfRed}CS1: 6/15 Nguyễn Hoàng, P. Kim Long, TP Huế \quad|\quad CS2: 24 Đặng Thái Thân, TP Huế}
+\fancyfoot[R]{\small\textbf{\color{hfRed}Trang \thepage}}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+
+\begin{document}
+\begin{minipage}[t]{0.45\textwidth}
+\textbf{SỞ GIÁO DỤC \& ĐÀO TẠO TP HUẾ}\\
+\textbf{TRƯỜNG THPT HAI BÀ TRƯNG}\\
+\textit{ĐỀ CHÍNH THỨC}\\
+\textit{(Đề thi có 03 trang)}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.53\textwidth}
+\raggedleft
+\textbf{\color{hfRed}ĐỀ KIỂM TRA CUỐI KÌ II}\\
+\textbf{NĂM HỌC 2025 -- 2026}\\
+\textbf{MÔN: HÓA HỌC -- LỚP 12}\\
+{\small\textit{Thời gian làm bài: 45 phút (không kể thời gian phát đề)}}\\
+\textbf{MÃ ĐỀ THI: 485}
+\end{minipage}
+
+\vspace{4pt}
+\noindent
+\textit{Họ, tên học sinh:} \dotfill \textit{Lớp:} \dotfill \textit{Số báo danh:} \dotfill
+
+\vspace{3pt}
+\noindent
+\textit{\footnotesize (Cho NTK: $\ce{Na}=23;\ \ce{Mg}=24;\ \ce{Ca}=40;\ \ce{Ba}=137;\ \ce{Cu}=64;\ \ce{Fe}=56;\ \ce{H}=1;\ \ce{O}=16;\ \ce{C}=12;\ \ce{S}=32$)}
+
+\vspace{3pt}
+{\color{hfGreen}\hrule height 0.6pt}
+
+\vspace{5pt}
+\noindent
+{\color{mainGreen}\textbf{\large A. PHẦN TRẮC NGHIỆM (7,0 điểm)}}
+
+\vspace{3pt}
+\noindent
+{\color{mainGreen}\textbf{PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn (3,0 điểm).}}\\
+\textit{\small Thí sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi thí sinh chỉ chọn một đáp án.}
+\vspace{2pt}
+
+\begin{ex}
+Thép ``304'' là một loại thép không gỉ được dùng phổ biến trong đời sống. Các kim loại chủ yếu tạo nên loại thép này bao gồm:
+\choice
+{Fe, Ag, Cr}
+{Fe, Cu, Cr}
+{Fe, Cr, Ni}
+{Fe, C, Cr}
+
+
+\end{ex}
+
+\begin{ex}
+Nguyên tử Manganese có số oxi hóa $+4$ trong hợp chất nào sau đây?
+\choice
+{\ce{MnO2}}
+{\ce{KMnO4}}
+{\ce{K2MnO4}}
+{\ce{MnSO4}}
+
+
+\end{ex}
+
+\begin{ex}
+Liên kết trong mạng tinh thể kim loại là loại liên kết
+\choice
+{cộng hóa trị}
+{ion}
+{Van der Waals}
+{kim loại}
+
+
+\end{ex}
+
+\begin{ex}
+Có thể nhận biết dung dịch \ce{CaCl2} bằng dung dịch chất nào sau đây?
+\choice
+{\ce{Na2CO3}}
+{\ce{NaCl}}
+{\ce{NaOH}}
+{\ce{NaNO3}}
+
+
+\end{ex}
+
+\begin{ex}
+Kim loại nào sau đây tan hết trong nước dư ở nhiệt độ thường?
+\choice
+{Na}
+{Al}
+{Mg}
+{Ag}
+
+
+\end{ex}
+
+\begin{ex}
+Nước cứng gây nhiều tác hại trong đời sống và sản xuất như đóng cặn đường ống dẫn nước, làm cho xà phòng có ít bọt khi giặt quần áo, làm giảm mùi vị thực phẩm khi nấu ăn. Nước có chứa các ion nào sau đây với hàm lượng vượt mức cho phép thì được gọi là nước cứng?
+\choice
+{\ce{Na^+} và \ce{K^+}}
+{\ce{Ca^{2+}} và \ce{Mg^{2+}}}
+{\ce{Cl^-} và \ce{SO4^{2-}}}
+{\ce{HCO3^-} và \ce{Cl^-}}
+
+
+\end{ex}
+
+\begin{ex}
+Trong tự nhiên, quặng bauxite là nguyên liệu chính để sản xuất nhôm trong công nghiệp. Thành phần chính của quặng bauxite là
+\choice
+{\ce{Na3AlF6}}
+{\ce{KAl(SO4)2.12H2O}}
+{\ce{Al2O3.2H2O}}
+{\ce{K2O.Al2O3.6SiO2}}
+
+
+\end{ex}
+
+\begin{ex}
+Khử hoàn toàn $4,8\text{ gam}$ \ce{Fe2O3} bằng \ce{CO} dư ở nhiệt độ cao. Khối lượng \ce{Fe} thu được sau phản ứng là
+\choice
+{$1,44$ gam}
+{$2,52$ gam}
+{$1,68$ gam}
+{$3,36$ gam}
+
+
+\end{ex}
+
+\begin{ex}
+Nguyên tử Cr có cấu hình electron ở trạng thái cơ bản là $[\text{Ar}]3\text{d}^5 4\text{s}^1$. Trong phản ứng hóa học, khi nguyên tử Cr nhường đi 3 electron để tạo thành ion \ce{Cr^{3+}}, số electron còn lại trên phân lớp $3\text{d}$ của ion \ce{Cr^{3+}} là
+\choice
+{5}
+{4}
+{2}
+{3}
+
+
+\end{ex}
+
+\begin{ex}
+Có thể dát mỏng, kéo sợi kim loại vàng (Au) là do kim loại vàng có
+\choice
+{độ cứng cao}
+{tính dẻo cao}
+{tính dẫn điện tốt}
+{nhiệt độ nóng chảy cao}
+
+
+\end{ex}
+
+\begin{ex}
+Đồ thị khối lượng riêng của các nguyên tố kim loại chu kì 4 (từ nhóm IA đến IB):
+\begin{center}
+\includegraphics[width=14.4cm]{C:/Antigravity_Thanh/San_Pham/images_hoa12_hbt_485/p1_cau11_density.png}
+\end{center}
+Dựa vào đồ thị, nhận định nào \textbf{đúng} trong các nhận định sau:
+\choice
+{Khối lượng riêng tăng dần theo chiều tăng của bán kính nguyên tử}
+{Kim loại họ s có khối lượng riêng bé hơn kim loại chuyển tiếp}
+{Kim loại họ s có khối lượng riêng lớn hơn kim loại chuyển tiếp}
+{Kim loại họ s có khối lượng riêng gần bằng kim loại chuyển tiếp}
+
+
+\end{ex}
+
+\begin{ex}
+Cho dãy các kim loại: Cs, Cr, Rb, K. Ở điều kiện thường, kim loại cứng nhất trong dãy là
+\choice
+{Rb}
+{K}
+{Cr}
+{Cs}
+
+
+\end{ex}
+
+\vspace{6pt}
+\setcounter{ex}{0}
+\noindent
+{\color{mainGreen}\textbf{PHẦN II. Câu trắc nghiệm đúng sai (2,0 điểm).}}\\
+\textit{\small Thí sinh trả lời từ câu 1 đến câu 2. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng (Đ) hoặc sai (S).}
+\vspace{2pt}
+
+\begin{ex}
+Sắt là kim loại phổ biến trong vỏ Trái Đất, là thành phần chính tạo nên gang và thép có ứng dụng rộng rãi trong xây dựng, chế tạo máy và đời sống.
+\choiceTF
+{Trong quá trình luyện gang từ quặng chứa 80\% \ce{Fe2O3}, ban đầu không khí nóng được nén vào lò cao, đốt cháy hoàn toàn than cốc kèm theo tỏa nhiệt mạnh: $\ce{C + O2 ->[t^\circ] CO2}$ (1). Khí \ce{CO2} đi lên phía trên, gặp các lớp than cốc và bị khử thành \ce{CO}: $\ce{CO2 + C ->[t^\circ] 2CO}$ (2). Tiếp đó, khí \ce{CO} khử \ce{Fe2O3} thành \ce{Fe} theo sơ đồ phản ứng tổng quát: $\ce{Fe2O3 + 3CO ->[t^\circ] 2Fe + 3CO2}$ (3). Để sản xuất được $56$ tấn gang (chứa 95\% \ce{Fe}) với hiệu suất quá trình điều chế là 90\% thì cần dùng $100$ tấn quặng trên}
+{Sắt tinh khiết thường có độ dẫn điện, dẫn nhiệt kém hơn gang và thép}
+{Trong tự nhiên, sắt tồn tại chủ yếu dưới dạng hợp chất. Một trong số các quặng có thành phần chính \ce{Fe2O3} là quặng hematite}
+{Hàm lượng C trong gang chiếm khoảng từ 2\% -- 5\%, trong thép dưới 2\% về khối lượng}
+
+
+\end{ex}
+
+\begin{ex}
+Nguyên tố nhóm IA và IIA trong bảng tuần hoàn là những kim loại có tính khử mạnh. Hợp chất của các kim loại này có nhiều ứng dụng trong thực tiễn.
+\choiceTF
+{Kim loại nhóm IA có bán kính nguyên tử lớn, cấu trúc mạng tinh thể kém đặc khít nên khối lượng riêng nhỏ}
+{Nhiệt độ nóng chảy, khối lượng riêng và độ cứng của kim loại nhóm IIA cao hơn so với kim loại nhóm IA cùng chu kì}
+{Hợp chất sodium hydrogencarbonate (\ce{NaHCO3}) được sử dụng làm bột nở do dễ phân hủy thành khí và hơi tạo ra các lỗ xốp trong bánh}
+{Ion \ce{Ba^{2+}} trong dung dịch thường được nhận biết bằng ion \ce{SO4^{2-}}. Dung dịch X chứa $0,25\text{ mol}$ \ce{BaCl2} tác dụng hoàn toàn với $200\text{ mL}$ dung dịch \ce{H2SO4} $1\text{M}$ tạo ra $58,25\text{g}$ kết tủa}
+
+
+\end{ex}
+
+\vspace{6pt}
+\setcounter{ex}{0}
+\noindent
+{\color{mainGreen}\textbf{PHẦN III. Câu trắc nghiệm yêu cầu trả lời ngắn (2,0 điểm).}}\\
+\textit{\small Thí sinh trả lời từ câu 1 đến câu 4.}
+\vspace{2pt}
+
+\begin{ex}
+Kim loại chuyển tiếp dãy thứ nhất gồm các nguyên tố từ Sc (Scandium) đến Cu (Copper) có đặc điểm:
+\begin{enumerate}[label=(\arabic*),leftmargin=22pt,itemsep=1pt]
+\item Cấu hình electron nguyên tử có dạng $[\text{Ar}]3\text{d}^{1\to 5}4\text{s}^{1\to 2}$.
+\item Đa số các kim loại dãy này có nhiều trạng thái oxi hóa khác nhau.
+\item Các kim loại chuyển tiếp dãy thứ nhất có nhiệt độ nóng chảy, khối lượng riêng, độ cứng cao hơn kim loại nhóm IA và nhóm IIA trong cùng chu kì.
+\item Trong dung dịch, ion kim loại chuyển tiếp dãy thứ nhất thường có màu.
+\end{enumerate}
+Có bao nhiêu phát biểu đúng?
+\hfill \textbf{Trả lời:} \underline{\hspace{2.5cm}}
+
+
+\end{ex}
+
+\begin{ex}
+Nhỏ từ từ $V$ lít dung dịch \ce{NaOH} $0,01\text{M}$ vào dung dịch A chứa $0,02\text{ mol}$ \ce{CuCl2} và $0,015\text{ mol}$ \ce{FeCl3}. Khi phản ứng kết thúc thu được kết tủa B gồm \ce{Cu(OH)2} và \ce{Fe(OH)3}. Tính giá trị của $V$ cần dùng để thu được lượng kết tủa B lớn nhất?
+\hfill \textbf{Trả lời:} \underline{\hspace{2.5cm}}
+
+
+\end{ex}
+
+\begin{ex}
+Cho giá trị thế điện cực chuẩn của một số cặp oxi hóa -- khử:
+$E^\circ_{\ce{Fe^{2+}/Fe}} = -0,44\text{V}$;\quad $E^\circ_{\ce{Zn^{2+}/Zn}} = -0,76\text{V}$;\quad $E^\circ_{\ce{Cu^{2+}/Cu}} = 0,34\text{V}$;\quad $E^\circ_{\ce{Ag^+/Ag}} = 0,80\text{V}$.
+Dung dịch X chứa các ion sau: \ce{Zn^{2+}}; \ce{Cu^{2+}}; \ce{Ag^+}; \ce{NO3^-}. Có bao nhiêu ion có thể oxi hóa được kim loại \ce{Fe}?
+\hfill \textbf{Trả lời:} \underline{\hspace{2.5cm}}
+
+
+\end{ex}
+
+\begin{ex}
+Lượng muối \ce{NaCl} tiêu thụ hàng năm trong công nghiệp chiếm hơn 80\% sản lượng muối trên toàn thế giới, tương đương lên đến khoảng 200 triệu tấn. Trong công nghiệp, \ce{NaCl} là nguyên liệu ban đầu để sản xuất chlorine và xút, sử dụng trong nhiều ngành công nghiệp bằng cách điện phân dung dịch \ce{NaCl} bão hòa có màng ngăn với hiệu điện thế khoảng $3,5\text{ V}$. Có các phát biểu sau:
+\begin{enumerate}[label=(\arabic*),leftmargin=22pt,itemsep=1pt]
+\item Ở cathode xảy ra quá trình oxi hóa: $\ce{2Cl^- -> Cl2 + 2e}$.
+\item Ở anode xảy ra quá trình khử: $\ce{2H2O + 2e -> H2 + 2OH^-}$.
+\item Phương trình điện phân: $\ce{2NaCl + 2H2O ->[\text{đpdd(mn)}] 2NaOH + H2 + Cl2}$.
+\item Màng ngăn có tác dụng ngăn cực âm và cực dương, do vậy không xảy ra phản ứng giữa \ce{Cl2} và \ce{NaOH}.
+\end{enumerate}
+Có bao nhiêu phát biểu đúng trong số các phát biểu trên?
+\hfill \textbf{Trả lời:} \underline{\hspace{2.5cm}}
+
+
+\end{ex}
+
+\vspace{6pt}
+\noindent
+{\color{mainGreen}\textbf{\large B. PHẦN TỰ LUẬN (3,0 điểm)}}
+\vspace{3pt}
+
+\textbf{Câu 1 (1,0 điểm).} Có ba dung dịch \ce{NaCl}, \ce{LiCl}, \ce{KCl} đựng trong các lọ bị mất nhãn. Hãy trình bày phương pháp nhận biết các dung dịch trên.
+
+\vspace{2pt}
+\textbf{Câu 2 (1,0 điểm).} Nung $13,4\text{ gam}$ hỗn hợp 2 muối carbonate của 2 kim loại thuộc nhóm IIA thu được $6,8\text{ gam}$ chất rắn và một chất khí X. Cho toàn bộ X hấp thụ hết vào $200\text{ mL}$ dung dịch \ce{NaOH} $1,0\text{ M}$ thu được dung dịch Y. Tính khối lượng muối trong dung dịch Y?
+
+\vspace{2pt}
+\textbf{Câu 3 (1,0 điểm).} Tiến hành thí nghiệm theo các bước sau:\\
+\textit{Bước 1:} Dùng pipette hút chính xác $5\text{ mL}$ dung dịch \ce{FeSO4} nồng độ $a\text{ mol/L}$ cho vào bình định mức loại $50\text{ mL}$. Thêm tiếp nước cất và định mức đến vạch, thu được $50\text{ mL}$ dung dịch Y.\\
+\textit{Bước 2:} Chuẩn độ $10\text{ mL}$ dung dịch Y trong môi trường \ce{H2SO4} loãng cần vừa đủ $8,8\text{ mL}$ dung dịch \ce{KMnO4} $0,02\text{M}$. Tính giá trị của $a$?
+
+\vspace{4pt}
+\begin{center}
+\textbf{---------- HẾT ----------}
+\end{center}
+\noindent{\small\textit{-- Thí sinh không được sử dụng tài liệu. \qquad -- Cán bộ coi kiểm tra không giải thích gì thêm.}}
+\end{document}
