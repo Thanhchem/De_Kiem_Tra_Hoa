@@ -1,0 +1,37 @@
+{
+  "title": "De_Kiem_Tra_CK1_Hoa_11_BuiThiXuan_Ma1102",
+  "part1": [
+    "C",
+    "A",
+    "D",
+    "B",
+    "D",
+    "B",
+    "C",
+    "A",
+    "B",
+    "B",
+    "B",
+    "C"
+  ],
+  "part2": [
+    {
+      "a": true,
+      "b": false,
+      "c": true,
+      "d": true
+    },
+    {
+      "a": true,
+      "b": false,
+      "c": true,
+      "d": false
+    }
+  ],
+  "part3": [
+    "3",
+    "3",
+    "3214",
+    "18"
+  ]
+}

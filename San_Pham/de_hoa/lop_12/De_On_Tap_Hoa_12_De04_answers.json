@@ -1,0 +1,57 @@
+{
+  "title": "De_On_Tap_Hoa_12_De04",
+  "part1": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+  ],
+  "part2": [
+    {
+      "a": true,
+      "b": false,
+      "c": true,
+      "d": true
+    },
+    {
+      "a": false,
+      "b": true,
+      "c": true,
+      "d": true
+    },
+    {
+      "a": true,
+      "b": true,
+      "c": true,
+      "d": true
+    },
+    {
+      "a": true,
+      "b": true,
+      "c": true,
+      "d": true
+    }
+  ],
+  "part3": [
+    "3",
+    "46,9",
+    "27,6",
+    "368",
+    "200",
+    "245"
+  ]
+}

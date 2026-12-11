@@ -1,0 +1,41 @@
+{
+  "title": "De_Kiem_Tra_GK1_Hoa_12_THPT_So2_QuangTrung_Ma2102",
+  "part1": [
+    "A",
+    "B",
+    "A",
+    "C",
+    "A",
+    "C",
+    "B",
+    "C",
+    "A",
+    "A",
+    "D",
+    "A",
+    "A",
+    "D",
+    "C",
+    "B"
+  ],
+  "part2": [
+    {
+      "a": false,
+      "b": true,
+      "c": false,
+      "d": false
+    },
+    {
+      "a": false,
+      "b": true,
+      "c": true,
+      "d": true
+    }
+  ],
+  "part3": [
+    "2",
+    "4",
+    "3",
+    "3"
+  ]
+}

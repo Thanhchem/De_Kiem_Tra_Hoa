@@ -1,0 +1,41 @@
+{
+  "title": "De_Kiem_Tra_CK2_Hoa_11_NguyenTruongTo_Ma114",
+  "part1": [
+    "D",
+    "B",
+    "B",
+    "D",
+    "C",
+    "C",
+    "B",
+    "A",
+    "C",
+    "A",
+    "C",
+    "D",
+    "A",
+    "D",
+    "C",
+    "A"
+  ],
+  "part2": [
+    {
+      "a": false,
+      "b": false,
+      "c": true,
+      "d": true
+    },
+    {
+      "a": false,
+      "b": false,
+      "c": true,
+      "d": false
+    }
+  ],
+  "part3": [
+    "78,3",
+    "136",
+    "120",
+    "150"
+  ]
+}

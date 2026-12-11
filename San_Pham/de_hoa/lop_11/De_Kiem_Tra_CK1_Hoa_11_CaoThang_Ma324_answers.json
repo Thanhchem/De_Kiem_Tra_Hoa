@@ -1,0 +1,47 @@
+{
+  "title": "De_Kiem_Tra_CK1_Hoa_11_CaoThang_Ma324",
+  "part1": [
+    "B",
+    "A",
+    "B",
+    "A",
+    "D",
+    "B",
+    "D",
+    "D",
+    "B",
+    "A",
+    "A",
+    "C",
+    "C",
+    "B"
+  ],
+  "part2": [
+    {
+      "a": true,
+      "b": true,
+      "c": false,
+      "d": false
+    },
+    {
+      "a": false,
+      "b": false,
+      "c": false,
+      "d": true
+    },
+    {
+      "a": true,
+      "b": true,
+      "c": true,
+      "d": true
+    }
+  ],
+  "part3": [
+    "0,87",
+    "31",
+    "3",
+    "6",
+    "2",
+    "3"
+  ]
+}

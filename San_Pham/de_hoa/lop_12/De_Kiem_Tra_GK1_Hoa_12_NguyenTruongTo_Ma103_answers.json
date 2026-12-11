@@ -1,0 +1,41 @@
+{
+  "title": "De_Kiem_Tra_GK1_Hoa_12_NguyenTruongTo_Ma103",
+  "part1": [
+    "B",
+    "B",
+    "C",
+    "C",
+    "D",
+    "C",
+    "A",
+    "C",
+    "D",
+    "A",
+    "D",
+    "C",
+    "C",
+    "B",
+    "C",
+    "C"
+  ],
+  "part2": [
+    {
+      "a": true,
+      "b": false,
+      "c": true,
+      "d": false
+    },
+    {
+      "a": true,
+      "b": false,
+      "c": true,
+      "d": false
+    }
+  ],
+  "part3": [
+    "5",
+    "4",
+    "4402",
+    "8"
+  ]
+}

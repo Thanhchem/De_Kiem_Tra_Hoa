@@ -1,0 +1,41 @@
+{
+  "title": "De_Kiem_Tra_CK1_Hoa_12_HuongTra_Ma001",
+  "part1": [
+    "A",
+    "B",
+    "C",
+    "C",
+    "B",
+    "D",
+    "C",
+    "A",
+    "D",
+    "D",
+    "C",
+    "D",
+    "A",
+    "B",
+    "B",
+    "C"
+  ],
+  "part2": [
+    {
+      "a": true,
+      "b": true,
+      "c": false,
+      "d": true
+    },
+    {
+      "a": false,
+      "b": true,
+      "c": true,
+      "d": false
+    }
+  ],
+  "part3": [
+    "2",
+    "4",
+    "100",
+    "6,4"
+  ]
+}

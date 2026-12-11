@@ -1,0 +1,41 @@
+{
+  "title": "De_Kiem_Tra_CK1_Hoa_10_DangHuyTru_Ma104",
+  "part1": [
+    "C",
+    "D",
+    "A",
+    "D",
+    "C",
+    "C",
+    "B",
+    "A",
+    "A",
+    "B",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "C"
+  ],
+  "part2": [
+    {
+      "a": true,
+      "b": false,
+      "c": false,
+      "d": true
+    },
+    {
+      "a": true,
+      "b": false,
+      "c": true,
+      "d": false
+    }
+  ],
+  "part3": [
+    "8",
+    "3",
+    "5",
+    "4"
+  ]
+}

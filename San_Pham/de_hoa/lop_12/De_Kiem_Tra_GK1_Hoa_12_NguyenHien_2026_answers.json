@@ -1,0 +1,57 @@
+{
+  "title": "De_Kiem_Tra_GK1_Hoa_12_NguyenHien_2026",
+  "part1": [
+    "B",
+    "B",
+    "C",
+    "A",
+    "D",
+    "C",
+    "A",
+    "C",
+    "A",
+    "D",
+    "C",
+    "D",
+    "B",
+    "C",
+    "B",
+    "A",
+    "A",
+    "A"
+  ],
+  "part2": [
+    {
+      "a": false,
+      "b": true,
+      "c": false,
+      "d": false
+    },
+    {
+      "a": false,
+      "b": true,
+      "c": false,
+      "d": true
+    },
+    {
+      "a": true,
+      "b": true,
+      "c": true,
+      "d": true
+    },
+    {
+      "a": true,
+      "b": false,
+      "c": false,
+      "d": true
+    }
+  ],
+  "part3": [
+    "4",
+    "93",
+    "5126",
+    "53,7",
+    "94,3",
+    "53,9"
+  ]
+}

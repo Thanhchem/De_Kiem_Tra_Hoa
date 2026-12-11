@@ -1,0 +1,43 @@
+{
+  "title": "De_Kiem_Tra_Hoa_12_Ma1011",
+  "part1": [
+    "D",
+    "B",
+    "C",
+    "A",
+    "A",
+    "B",
+    "D",
+    "C",
+    "B",
+    "B",
+    "D",
+    "B"
+  ],
+  "part2": [
+    {
+      "a": false,
+      "b": true,
+      "c": false,
+      "d": false
+    },
+    {
+      "a": true,
+      "b": false,
+      "c": true,
+      "d": true
+    },
+    {
+      "a": true,
+      "b": false,
+      "c": false,
+      "d": false
+    }
+  ],
+  "part3": [
+    "230",
+    "40,5",
+    "1",
+    "100"
+  ]
+}

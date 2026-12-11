@@ -1,0 +1,57 @@
+{
+  "title": "De_Kiem_Tra_Hoa_12_BacNinh_Ma013",
+  "part1": [
+    "B",
+    "C",
+    "D",
+    "C",
+    "A",
+    "B",
+    "A",
+    "C",
+    "B",
+    "D",
+    "A",
+    "B",
+    "B",
+    "A",
+    "A",
+    "D",
+    "D",
+    "B"
+  ],
+  "part2": [
+    {
+      "a": true,
+      "b": false,
+      "c": false,
+      "d": true
+    },
+    {
+      "a": true,
+      "b": false,
+      "c": true,
+      "d": true
+    },
+    {
+      "a": true,
+      "b": false,
+      "c": true,
+      "d": false
+    },
+    {
+      "a": false,
+      "b": true,
+      "c": false,
+      "d": true
+    }
+  ],
+  "part3": [
+    "1256",
+    "3241",
+    "42",
+    "1686",
+    "29,9",
+    "3"
+  ]
+}

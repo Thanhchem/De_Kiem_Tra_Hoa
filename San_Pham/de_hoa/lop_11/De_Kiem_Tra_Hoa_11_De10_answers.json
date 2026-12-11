@@ -1,0 +1,50 @@
+{
+  "title": "De_Kiem_Tra_Hoa_11_De10",
+  "part1": [
+    "B",
+    "D",
+    "A",
+    "C",
+    "C",
+    "D",
+    "B",
+    "C",
+    "D",
+    "B",
+    "D",
+    "C"
+  ],
+  "part2": [
+    {
+      "a": true,
+      "b": false,
+      "c": true,
+      "d": false
+    },
+    {
+      "a": true,
+      "b": true,
+      "c": true,
+      "d": true
+    },
+    {
+      "a": true,
+      "b": true,
+      "c": false,
+      "d": false
+    },
+    {
+      "a": false,
+      "b": true,
+      "c": false,
+      "d": false
+    }
+  ],
+  "part3": [
+    "3",
+    "3",
+    "3",
+    "-169",
+    "18,91"
+  ]
+}

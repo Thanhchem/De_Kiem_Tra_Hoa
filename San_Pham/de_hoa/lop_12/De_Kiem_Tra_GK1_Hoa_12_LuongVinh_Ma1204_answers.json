@@ -1,0 +1,37 @@
+{
+  "title": "De_Kiem_Tra_GK1_Hoa_12_LuongVinh_Ma1204",
+  "part1": [
+    "C",
+    "A",
+    "D",
+    "C",
+    "D",
+    "B",
+    "C",
+    "B",
+    "D",
+    "C",
+    "B",
+    "D"
+  ],
+  "part2": [
+    {
+      "a": true,
+      "b": true,
+      "c": true,
+      "d": true
+    },
+    {
+      "a": true,
+      "b": false,
+      "c": true,
+      "d": false
+    }
+  ],
+  "part3": [
+    "25",
+    "4",
+    "2",
+    "200"
+  ]
+}

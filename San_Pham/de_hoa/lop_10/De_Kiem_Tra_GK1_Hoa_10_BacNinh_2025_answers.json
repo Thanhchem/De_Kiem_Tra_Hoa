@@ -1,0 +1,53 @@
+{
+  "title": "De_Kiem_Tra_GK1_Hoa_10_BacNinh_2025",
+  "part1": [
+    "A",
+    "D",
+    "B",
+    "B",
+    "A",
+    "A",
+    "D",
+    "C",
+    "B",
+    "A",
+    "C",
+    "B",
+    "B",
+    "A",
+    "A",
+    "C",
+    "D",
+    "C"
+  ],
+  "part2": [
+    {
+      "a": true,
+      "b": false,
+      "c": false,
+      "d": false
+    },
+    {
+      "a": true,
+      "b": true,
+      "c": false,
+      "d": false
+    },
+    {
+      "a": false,
+      "b": false,
+      "c": false,
+      "d": true
+    },
+    {
+      "a": true,
+      "b": true,
+      "c": true,
+      "d": false
+    }
+  ],
+  "part3": [
+    "2",
+    "2"
+  ]
+}

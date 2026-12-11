@@ -1,0 +1,37 @@
+{
+  "title": "De_Kiem_Tra_GK2_Hoa_11_GiaHoi_Ma2608",
+  "part1": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "C",
+    "B",
+    "D",
+    "B",
+    "A",
+    "C",
+    "A",
+    "D"
+  ],
+  "part2": [
+    {
+      "a": true,
+      "b": false,
+      "c": true,
+      "d": true
+    },
+    {
+      "a": false,
+      "b": false,
+      "c": true,
+      "d": false
+    }
+  ],
+  "part3": [
+    "3",
+    "90,6",
+    "4",
+    "4958"
+  ]
+}

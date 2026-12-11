@@ -1,0 +1,57 @@
+{
+  "title": "De_Kiem_Tra_Hoa_12_BacNinh_2025",
+  "part1": [
+    "C",
+    "B",
+    "D",
+    "A",
+    "C",
+    "B",
+    "B",
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "D",
+    "D",
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "part2": [
+    {
+      "a": false,
+      "b": false,
+      "c": true,
+      "d": false
+    },
+    {
+      "a": true,
+      "b": false,
+      "c": false,
+      "d": true
+    },
+    {
+      "a": true,
+      "b": false,
+      "c": false,
+      "d": true
+    },
+    {
+      "a": false,
+      "b": true,
+      "c": true,
+      "d": true
+    }
+  ],
+  "part3": [
+    "4",
+    "2,37",
+    "5146",
+    "32,6",
+    "5",
+    "12,8"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "title": "De_Kiem_Tra_GK1_Hoa_11_Ma1202",
+  "part1": [
+    "B",
+    "A",
+    "A",
+    "D",
+    "B",
+    "B",
+    "A",
+    "C",
+    "B",
+    "C",
+    "C",
+    "B",
+    "D",
+    "D",
+    "A",
+    "D"
+  ],
+  "part2": [
+    {
+      "a": true,
+      "b": false,
+      "c": false,
+      "d": true
+    },
+    {
+      "a": true,
+      "b": true,
+      "c": true,
+      "d": false
+    }
+  ],
+  "part3": [
+    "4",
+    "2",
+    "-3",
+    "3"
+  ]
+}

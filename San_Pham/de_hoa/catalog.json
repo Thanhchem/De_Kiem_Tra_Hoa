@@ -1,0 +1,1370 @@
+{
+  "updatedAt": "2026-12-11 17:29:56",
+  "grades": {
+    "10": [
+      {
+        "title": "De Kiem Tra CK1 Hoa 10 CaoThang Ma1010",
+        "fileName": "De_Kiem_Tra_CK1_Hoa_10_CaoThang_Ma1010_De.pdf",
+        "topic": "Cuối HK1",
+        "sizeKb": 168,
+        "url": "./de_hoa/lop_10/De_Kiem_Tra_CK1_Hoa_10_CaoThang_Ma1010_De.pdf",
+        "hdgUrl": "./de_hoa/lop_10/De_Kiem_Tra_CK1_Hoa_10_CaoThang_Ma1010_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_10/De_Kiem_Tra_CK1_Hoa_10_CaoThang_Ma1010_answers.json"
+      },
+      {
+        "title": "De Kiem Tra CK1 Hoa 10 DangHuyTru Ma104",
+        "fileName": "De_Kiem_Tra_CK1_Hoa_10_DangHuyTru_Ma104_De.pdf",
+        "topic": "Cuối HK1",
+        "sizeKb": 235,
+        "url": "./de_hoa/lop_10/De_Kiem_Tra_CK1_Hoa_10_DangHuyTru_Ma104_De.pdf",
+        "hdgUrl": "./de_hoa/lop_10/De_Kiem_Tra_CK1_Hoa_10_DangHuyTru_Ma104_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_10/De_Kiem_Tra_CK1_Hoa_10_DangHuyTru_Ma104_answers.json"
+      },
+      {
+        "title": "De Kiem Tra CK1 Hoa 10 HoaChau Ma132",
+        "fileName": "De_Kiem_Tra_CK1_Hoa_10_HoaChau_Ma132_De.pdf",
+        "topic": "Cuối HK1",
+        "sizeKb": 222,
+        "url": "./de_hoa/lop_10/De_Kiem_Tra_CK1_Hoa_10_HoaChau_Ma132_De.pdf",
+        "hdgUrl": "./de_hoa/lop_10/De_Kiem_Tra_CK1_Hoa_10_HoaChau_Ma132_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_10/De_Kiem_Tra_CK1_Hoa_10_HoaChau_Ma132_answers.json"
+      },
+      {
+        "title": "De Kiem Tra CK1 Hoa 10 NguyenChiThanh Ma1104",
+        "fileName": "De_Kiem_Tra_CK1_Hoa_10_NguyenChiThanh_Ma1104_De.pdf",
+        "topic": "Cuối HK1",
+        "sizeKb": 229,
+        "url": "./de_hoa/lop_10/De_Kiem_Tra_CK1_Hoa_10_NguyenChiThanh_Ma1104_De.pdf",
+        "hdgUrl": "./de_hoa/lop_10/De_Kiem_Tra_CK1_Hoa_10_NguyenChiThanh_Ma1104_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_10/De_Kiem_Tra_CK1_Hoa_10_NguyenChiThanh_Ma1104_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 10 BacNinh 2025",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_10_BacNinh_2025_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 271,
+        "url": "./de_hoa/lop_10/De_Kiem_Tra_GK1_Hoa_10_BacNinh_2025_De.pdf",
+        "hdgUrl": "./de_hoa/lop_10/De_Kiem_Tra_GK1_Hoa_10_BacNinh_2025_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_10/De_Kiem_Tra_GK1_Hoa_10_BacNinh_2025_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 10 ChuyenKhoaHocHue Ma235",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_10_ChuyenKhoaHocHue_Ma235_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 318,
+        "url": "./de_hoa/lop_10/De_Kiem_Tra_GK1_Hoa_10_ChuyenKhoaHocHue_Ma235_De.pdf",
+        "hdgUrl": "./de_hoa/lop_10/De_Kiem_Tra_GK1_Hoa_10_ChuyenKhoaHocHue_Ma235_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_10/De_Kiem_Tra_GK1_Hoa_10_ChuyenKhoaHocHue_Ma235_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 10 GiaHoi Ma2101",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_10_GiaHoi_Ma2101_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 280,
+        "url": "./de_hoa/lop_10/De_Kiem_Tra_GK1_Hoa_10_GiaHoi_Ma2101_De.pdf",
+        "hdgUrl": "./de_hoa/lop_10/De_Kiem_Tra_GK1_Hoa_10_GiaHoi_Ma2101_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_10/De_Kiem_Tra_GK1_Hoa_10_GiaHoi_Ma2101_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 10 HaiBaTrung",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_10_HaiBaTrung_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 226,
+        "url": "./de_hoa/lop_10/De_Kiem_Tra_GK1_Hoa_10_HaiBaTrung_De.pdf",
+        "hdgUrl": "./de_hoa/lop_10/De_Kiem_Tra_GK1_Hoa_10_HaiBaTrung_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_10/De_Kiem_Tra_GK1_Hoa_10_HaiBaTrung_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 10 LeThanhTong 2025",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_10_LeThanhTong_2025_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 282,
+        "url": "./de_hoa/lop_10/De_Kiem_Tra_GK1_Hoa_10_LeThanhTong_2025_De.pdf",
+        "hdgUrl": "./de_hoa/lop_10/De_Kiem_Tra_GK1_Hoa_10_LeThanhTong_2025_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_10/De_Kiem_Tra_GK1_Hoa_10_LeThanhTong_2025_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 10 Ma1201",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_10_Ma1201_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 228,
+        "url": "./de_hoa/lop_10/De_Kiem_Tra_GK1_Hoa_10_Ma1201_De.pdf",
+        "hdgUrl": "./de_hoa/lop_10/De_Kiem_Tra_GK1_Hoa_10_Ma1201_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_10/De_Kiem_Tra_GK1_Hoa_10_Ma1201_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 10 NguyenChiThanh Ma1104",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_10_NguyenChiThanh_Ma1104_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 248,
+        "url": "./de_hoa/lop_10/De_Kiem_Tra_GK1_Hoa_10_NguyenChiThanh_Ma1104_De.pdf",
+        "hdgUrl": "./de_hoa/lop_10/De_Kiem_Tra_GK1_Hoa_10_NguyenChiThanh_Ma1104_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_10/De_Kiem_Tra_GK1_Hoa_10_NguyenChiThanh_Ma1104_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 10 NguyenDinhChieu",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_10_NguyenDinhChieu_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 223,
+        "url": "./de_hoa/lop_10/De_Kiem_Tra_GK1_Hoa_10_NguyenDinhChieu_De.pdf",
+        "hdgUrl": "./de_hoa/lop_10/De_Kiem_Tra_GK1_Hoa_10_NguyenDinhChieu_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_10/De_Kiem_Tra_GK1_Hoa_10_NguyenDinhChieu_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 10 NguyenHue Ma1203",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_10_NguyenHue_Ma1203_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 231,
+        "url": "./de_hoa/lop_10/De_Kiem_Tra_GK1_Hoa_10_NguyenHue_Ma1203_De.pdf",
+        "hdgUrl": "./de_hoa/lop_10/De_Kiem_Tra_GK1_Hoa_10_NguyenHue_Ma1203_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_10/De_Kiem_Tra_GK1_Hoa_10_NguyenHue_Ma1203_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 10 NguyenTruongTo Ma104",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_10_NguyenTruongTo_Ma104_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 260,
+        "url": "./de_hoa/lop_10/De_Kiem_Tra_GK1_Hoa_10_NguyenTruongTo_Ma104_De.pdf",
+        "hdgUrl": "./de_hoa/lop_10/De_Kiem_Tra_GK1_Hoa_10_NguyenTruongTo_Ma104_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_10/De_Kiem_Tra_GK1_Hoa_10_NguyenTruongTo_Ma104_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 10 THPT So2 QuangTrung Ma1343",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_10_THPT_So2_QuangTrung_Ma1343_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 425,
+        "url": "./de_hoa/lop_10/De_Kiem_Tra_GK1_Hoa_10_THPT_So2_QuangTrung_Ma1343_De.pdf",
+        "hdgUrl": "./de_hoa/lop_10/De_Kiem_Tra_GK1_Hoa_10_THPT_So2_QuangTrung_Ma1343_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_10/De_Kiem_Tra_GK1_Hoa_10_THPT_So2_QuangTrung_Ma1343_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 10 Giua HK1 DeThem01",
+        "fileName": "De_Kiem_Tra_Hoa_10_Giua_HK1_DeThem01_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 350,
+        "url": "./de_hoa/lop_10/De_Kiem_Tra_Hoa_10_Giua_HK1_DeThem01_De.pdf",
+        "hdgUrl": "./de_hoa/lop_10/De_Kiem_Tra_Hoa_10_Giua_HK1_DeThem01_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_10/De_Kiem_Tra_Hoa_10_Giua_HK1_DeThem01_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 10 Ma1004",
+        "fileName": "De_Kiem_Tra_Hoa_10_Ma1004_De.pdf",
+        "topic": "",
+        "sizeKb": 158,
+        "url": "./de_hoa/lop_10/De_Kiem_Tra_Hoa_10_Ma1004_De.pdf",
+        "hdgUrl": "./de_hoa/lop_10/De_Kiem_Tra_Hoa_10_Ma1004_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_10/De_Kiem_Tra_Hoa_10_Ma1004_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 10 Ma101",
+        "fileName": "De_Kiem_Tra_Hoa_10_Ma101_De.pdf",
+        "topic": "",
+        "sizeKb": 341,
+        "url": "./de_hoa/lop_10/De_Kiem_Tra_Hoa_10_Ma101_De.pdf",
+        "hdgUrl": "./de_hoa/lop_10/De_Kiem_Tra_Hoa_10_Ma101_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_10/De_Kiem_Tra_Hoa_10_Ma101_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 10 Ma103",
+        "fileName": "De_Kiem_Tra_Hoa_10_Ma103_De.pdf",
+        "topic": "",
+        "sizeKb": 236,
+        "url": "./de_hoa/lop_10/De_Kiem_Tra_Hoa_10_Ma103_De.pdf",
+        "hdgUrl": "./de_hoa/lop_10/De_Kiem_Tra_Hoa_10_Ma103_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_10/De_Kiem_Tra_Hoa_10_Ma103_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 10 Ma132",
+        "fileName": "De_Kiem_Tra_Hoa_10_Ma132_De.pdf",
+        "topic": "",
+        "sizeKb": 177,
+        "url": "./de_hoa/lop_10/De_Kiem_Tra_Hoa_10_Ma132_De.pdf",
+        "hdgUrl": "./de_hoa/lop_10/De_Kiem_Tra_Hoa_10_Ma132_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_10/De_Kiem_Tra_Hoa_10_Ma132_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 10 Ma485",
+        "fileName": "De_Kiem_Tra_Hoa_10_Ma485_De.pdf",
+        "topic": "",
+        "sizeKb": 176,
+        "url": "./de_hoa/lop_10/De_Kiem_Tra_Hoa_10_Ma485_De.pdf",
+        "hdgUrl": "./de_hoa/lop_10/De_Kiem_Tra_Hoa_10_Ma485_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_10/De_Kiem_Tra_Hoa_10_Ma485_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 10 Ma5001",
+        "fileName": "De_Kiem_Tra_Hoa_10_Ma5001_De.pdf",
+        "topic": "",
+        "sizeKb": 552,
+        "url": "./de_hoa/lop_10/De_Kiem_Tra_Hoa_10_Ma5001_De.pdf",
+        "hdgUrl": "./de_hoa/lop_10/De_Kiem_Tra_Hoa_10_Ma5001_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_10/De_Kiem_Tra_Hoa_10_Ma5001_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 10 THPT Nguyen Dinh Chieu Ma1002",
+        "fileName": "De_Kiem_Tra_Hoa_10_THPT_Nguyen_Dinh_Chieu_Ma1002_De.pdf",
+        "topic": "",
+        "sizeKb": 215,
+        "url": "./de_hoa/lop_10/De_Kiem_Tra_Hoa_10_THPT_Nguyen_Dinh_Chieu_Ma1002_De.pdf",
+        "hdgUrl": "./de_hoa/lop_10/De_Kiem_Tra_Hoa_10_THPT_Nguyen_Dinh_Chieu_Ma1002_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_10/De_Kiem_Tra_Hoa_10_THPT_Nguyen_Dinh_Chieu_Ma1002_answers.json"
+      }
+    ],
+    "11": [
+      {
+        "title": "De Kiem Tra CK1 Hoa 11 BuiThiXuan Ma1102",
+        "fileName": "De_Kiem_Tra_CK1_Hoa_11_BuiThiXuan_Ma1102_De.pdf",
+        "topic": "Cuối HK1",
+        "sizeKb": 400,
+        "url": "./de_hoa/lop_11/De_Kiem_Tra_CK1_Hoa_11_BuiThiXuan_Ma1102_De.pdf",
+        "hdgUrl": "./de_hoa/lop_11/De_Kiem_Tra_CK1_Hoa_11_BuiThiXuan_Ma1102_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_11/De_Kiem_Tra_CK1_Hoa_11_BuiThiXuan_Ma1102_answers.json"
+      },
+      {
+        "title": "De Kiem Tra CK1 Hoa 11 CaoThang Ma324",
+        "fileName": "De_Kiem_Tra_CK1_Hoa_11_CaoThang_Ma324_De.pdf",
+        "topic": "Cuối HK1",
+        "sizeKb": 231,
+        "url": "./de_hoa/lop_11/De_Kiem_Tra_CK1_Hoa_11_CaoThang_Ma324_De.pdf",
+        "hdgUrl": "./de_hoa/lop_11/De_Kiem_Tra_CK1_Hoa_11_CaoThang_Ma324_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_11/De_Kiem_Tra_CK1_Hoa_11_CaoThang_Ma324_answers.json"
+      },
+      {
+        "title": "De Kiem Tra CK1 Hoa 11 DangHuyTru Ma102",
+        "fileName": "De_Kiem_Tra_CK1_Hoa_11_DangHuyTru_Ma102_De.pdf",
+        "topic": "Cuối HK1",
+        "sizeKb": 316,
+        "url": "./de_hoa/lop_11/De_Kiem_Tra_CK1_Hoa_11_DangHuyTru_Ma102_De.pdf",
+        "hdgUrl": "./de_hoa/lop_11/De_Kiem_Tra_CK1_Hoa_11_DangHuyTru_Ma102_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_11/De_Kiem_Tra_CK1_Hoa_11_DangHuyTru_Ma102_answers.json"
+      },
+      {
+        "title": "De Kiem Tra CK1 Hoa 11 HuongVinh Ma1002",
+        "fileName": "De_Kiem_Tra_CK1_Hoa_11_HuongVinh_Ma1002_De.pdf",
+        "topic": "Cuối HK1",
+        "sizeKb": 287,
+        "url": "./de_hoa/lop_11/De_Kiem_Tra_CK1_Hoa_11_HuongVinh_Ma1002_De.pdf",
+        "hdgUrl": "./de_hoa/lop_11/De_Kiem_Tra_CK1_Hoa_11_HuongVinh_Ma1002_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_11/De_Kiem_Tra_CK1_Hoa_11_HuongVinh_Ma1002_answers.json"
+      },
+      {
+        "title": "De Kiem Tra CK1 Hoa 11 NguyenChiThanh Ma1101",
+        "fileName": "De_Kiem_Tra_CK1_Hoa_11_NguyenChiThanh_Ma1101_De.pdf",
+        "topic": "Cuối HK1",
+        "sizeKb": 266,
+        "url": "./de_hoa/lop_11/De_Kiem_Tra_CK1_Hoa_11_NguyenChiThanh_Ma1101_De.pdf",
+        "hdgUrl": "./de_hoa/lop_11/De_Kiem_Tra_CK1_Hoa_11_NguyenChiThanh_Ma1101_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_11/De_Kiem_Tra_CK1_Hoa_11_NguyenChiThanh_Ma1101_answers.json"
+      },
+      {
+        "title": "De Kiem Tra CK1 Hoa 11 NguyenDinhChieu Ma1103",
+        "fileName": "De_Kiem_Tra_CK1_Hoa_11_NguyenDinhChieu_Ma1103_De.pdf",
+        "topic": "Cuối HK1",
+        "sizeKb": 248,
+        "url": "./de_hoa/lop_11/De_Kiem_Tra_CK1_Hoa_11_NguyenDinhChieu_Ma1103_De.pdf",
+        "hdgUrl": "./de_hoa/lop_11/De_Kiem_Tra_CK1_Hoa_11_NguyenDinhChieu_Ma1103_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_11/De_Kiem_Tra_CK1_Hoa_11_NguyenDinhChieu_Ma1103_answers.json"
+      },
+      {
+        "title": "De Kiem Tra CK1 Hoa 11 PhongDien Ma1020",
+        "fileName": "De_Kiem_Tra_CK1_Hoa_11_PhongDien_Ma1020_De.pdf",
+        "topic": "Cuối HK1",
+        "sizeKb": 326,
+        "url": "./de_hoa/lop_11/De_Kiem_Tra_CK1_Hoa_11_PhongDien_Ma1020_De.pdf",
+        "hdgUrl": "./de_hoa/lop_11/De_Kiem_Tra_CK1_Hoa_11_PhongDien_Ma1020_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_11/De_Kiem_Tra_CK1_Hoa_11_PhongDien_Ma1020_answers.json"
+      },
+      {
+        "title": "De Kiem Tra CK1 Hoa 11 Thuan Hoa",
+        "fileName": "De_Kiem_Tra_CK1_Hoa_11_Thuan_Hoa_De.pdf",
+        "topic": "Cuối HK1",
+        "sizeKb": 268,
+        "url": "./de_hoa/lop_11/De_Kiem_Tra_CK1_Hoa_11_Thuan_Hoa_De.pdf",
+        "hdgUrl": "./de_hoa/lop_11/De_Kiem_Tra_CK1_Hoa_11_Thuan_Hoa_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_11/De_Kiem_Tra_CK1_Hoa_11_Thuan_Hoa_answers.json"
+      },
+      {
+        "title": "De Kiem Tra CK2 Hoa 11 NguyenTruongTo Ma114",
+        "fileName": "De_Kiem_Tra_CK2_Hoa_11_NguyenTruongTo_Ma114_De.pdf",
+        "topic": "Cuối HK2",
+        "sizeKb": 287,
+        "url": "./de_hoa/lop_11/De_Kiem_Tra_CK2_Hoa_11_NguyenTruongTo_Ma114_De.pdf",
+        "hdgUrl": "./de_hoa/lop_11/De_Kiem_Tra_CK2_Hoa_11_NguyenTruongTo_Ma114_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_11/De_Kiem_Tra_CK2_Hoa_11_NguyenTruongTo_Ma114_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 11 ChuyenKhoaHocHue Ma135",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_11_ChuyenKhoaHocHue_Ma135_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 219,
+        "url": "./de_hoa/lop_11/De_Kiem_Tra_GK1_Hoa_11_ChuyenKhoaHocHue_Ma135_De.pdf",
+        "hdgUrl": "./de_hoa/lop_11/De_Kiem_Tra_GK1_Hoa_11_ChuyenKhoaHocHue_Ma135_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_11/De_Kiem_Tra_GK1_Hoa_11_ChuyenKhoaHocHue_Ma135_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 11 De01 Ma101",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_11_De01_Ma101_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 246,
+        "url": "./de_hoa/lop_11/De_Kiem_Tra_GK1_Hoa_11_De01_Ma101_De.pdf",
+        "hdgUrl": "./de_hoa/lop_11/De_Kiem_Tra_GK1_Hoa_11_De01_Ma101_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_11/De_Kiem_Tra_GK1_Hoa_11_De01_Ma101_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 11 De01 Ma201",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_11_De01_Ma201_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 249,
+        "url": "./de_hoa/lop_11/De_Kiem_Tra_GK1_Hoa_11_De01_Ma201_De.pdf",
+        "hdgUrl": "./de_hoa/lop_11/De_Kiem_Tra_GK1_Hoa_11_De01_Ma201_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_11/De_Kiem_Tra_GK1_Hoa_11_De01_Ma201_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 11 De02 Ma102",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_11_De02_Ma102_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 244,
+        "url": "./de_hoa/lop_11/De_Kiem_Tra_GK1_Hoa_11_De02_Ma102_De.pdf",
+        "hdgUrl": "./de_hoa/lop_11/De_Kiem_Tra_GK1_Hoa_11_De02_Ma102_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_11/De_Kiem_Tra_GK1_Hoa_11_De02_Ma102_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 11 De02 Ma202",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_11_De02_Ma202_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 248,
+        "url": "./de_hoa/lop_11/De_Kiem_Tra_GK1_Hoa_11_De02_Ma202_De.pdf",
+        "hdgUrl": "./de_hoa/lop_11/De_Kiem_Tra_GK1_Hoa_11_De02_Ma202_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_11/De_Kiem_Tra_GK1_Hoa_11_De02_Ma202_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 11 De03 Ma103",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_11_De03_Ma103_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 250,
+        "url": "./de_hoa/lop_11/De_Kiem_Tra_GK1_Hoa_11_De03_Ma103_De.pdf",
+        "hdgUrl": "./de_hoa/lop_11/De_Kiem_Tra_GK1_Hoa_11_De03_Ma103_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_11/De_Kiem_Tra_GK1_Hoa_11_De03_Ma103_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 11 Ma101",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_11_Ma101_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 224,
+        "url": "./de_hoa/lop_11/De_Kiem_Tra_GK1_Hoa_11_Ma101_De.pdf",
+        "hdgUrl": "./de_hoa/lop_11/De_Kiem_Tra_GK1_Hoa_11_Ma101_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_11/De_Kiem_Tra_GK1_Hoa_11_Ma101_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 11 Ma102",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_11_Ma102_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 198,
+        "url": "./de_hoa/lop_11/De_Kiem_Tra_GK1_Hoa_11_Ma102_De.pdf",
+        "hdgUrl": "./de_hoa/lop_11/De_Kiem_Tra_GK1_Hoa_11_Ma102_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_11/De_Kiem_Tra_GK1_Hoa_11_Ma102_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 11 Ma1202",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_11_Ma1202_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 283,
+        "url": "./de_hoa/lop_11/De_Kiem_Tra_GK1_Hoa_11_Ma1202_De.pdf",
+        "hdgUrl": "./de_hoa/lop_11/De_Kiem_Tra_GK1_Hoa_11_Ma1202_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_11/De_Kiem_Tra_GK1_Hoa_11_Ma1202_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 11 NguyenChiThanh Ma1002",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_11_NguyenChiThanh_Ma1002_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 221,
+        "url": "./de_hoa/lop_11/De_Kiem_Tra_GK1_Hoa_11_NguyenChiThanh_Ma1002_De.pdf",
+        "hdgUrl": "./de_hoa/lop_11/De_Kiem_Tra_GK1_Hoa_11_NguyenChiThanh_Ma1002_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_11/De_Kiem_Tra_GK1_Hoa_11_NguyenChiThanh_Ma1002_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 11 NguyenHue Ma1204",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_11_NguyenHue_Ma1204_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 226,
+        "url": "./de_hoa/lop_11/De_Kiem_Tra_GK1_Hoa_11_NguyenHue_Ma1204_De.pdf",
+        "hdgUrl": "./de_hoa/lop_11/De_Kiem_Tra_GK1_Hoa_11_NguyenHue_Ma1204_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_11/De_Kiem_Tra_GK1_Hoa_11_NguyenHue_Ma1204_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK2 Hoa 11 GiaHoi Ma2608",
+        "fileName": "De_Kiem_Tra_GK2_Hoa_11_GiaHoi_Ma2608_De.pdf",
+        "topic": "Giữa HK2",
+        "sizeKb": 213,
+        "url": "./de_hoa/lop_11/De_Kiem_Tra_GK2_Hoa_11_GiaHoi_Ma2608_De.pdf",
+        "hdgUrl": "./de_hoa/lop_11/De_Kiem_Tra_GK2_Hoa_11_GiaHoi_Ma2608_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_11/De_Kiem_Tra_GK2_Hoa_11_GiaHoi_Ma2608_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 11 De01",
+        "fileName": "De_Kiem_Tra_Hoa_11_De01_De.pdf",
+        "topic": "",
+        "sizeKb": 840,
+        "url": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De01_De.pdf",
+        "hdgUrl": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De01_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De01_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 11 De02",
+        "fileName": "De_Kiem_Tra_Hoa_11_De02_De.pdf",
+        "topic": "",
+        "sizeKb": 1784,
+        "url": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De02_De.pdf",
+        "hdgUrl": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De02_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De02_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 11 De03",
+        "fileName": "De_Kiem_Tra_Hoa_11_De03_De.pdf",
+        "topic": "",
+        "sizeKb": 1032,
+        "url": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De03_De.pdf",
+        "hdgUrl": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De03_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De03_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 11 De04",
+        "fileName": "De_Kiem_Tra_Hoa_11_De04_De.pdf",
+        "topic": "",
+        "sizeKb": 655,
+        "url": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De04_De.pdf",
+        "hdgUrl": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De04_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De04_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 11 De05",
+        "fileName": "De_Kiem_Tra_Hoa_11_De05_De.pdf",
+        "topic": "",
+        "sizeKb": 1064,
+        "url": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De05_De.pdf",
+        "hdgUrl": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De05_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De05_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 11 De06",
+        "fileName": "De_Kiem_Tra_Hoa_11_De06_De.pdf",
+        "topic": "",
+        "sizeKb": 1146,
+        "url": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De06_De.pdf",
+        "hdgUrl": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De06_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De06_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 11 De07",
+        "fileName": "De_Kiem_Tra_Hoa_11_De07_De.pdf",
+        "topic": "",
+        "sizeKb": 1150,
+        "url": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De07_De.pdf",
+        "hdgUrl": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De07_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De07_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 11 De08",
+        "fileName": "De_Kiem_Tra_Hoa_11_De08_De.pdf",
+        "topic": "",
+        "sizeKb": 1552,
+        "url": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De08_De.pdf",
+        "hdgUrl": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De08_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De08_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 11 De09",
+        "fileName": "De_Kiem_Tra_Hoa_11_De09_De.pdf",
+        "topic": "",
+        "sizeKb": 1893,
+        "url": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De09_De.pdf",
+        "hdgUrl": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De09_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De09_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 11 De10",
+        "fileName": "De_Kiem_Tra_Hoa_11_De10_De.pdf",
+        "topic": "",
+        "sizeKb": 1834,
+        "url": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De10_De.pdf",
+        "hdgUrl": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De10_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De10_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 11 De11",
+        "fileName": "De_Kiem_Tra_Hoa_11_De11_De.pdf",
+        "topic": "",
+        "sizeKb": 2039,
+        "url": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De11_De.pdf",
+        "hdgUrl": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De11_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De11_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 11 De12",
+        "fileName": "De_Kiem_Tra_Hoa_11_De12_De.pdf",
+        "topic": "",
+        "sizeKb": 374,
+        "url": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De12_De.pdf",
+        "hdgUrl": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De12_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De12_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 11 De13",
+        "fileName": "De_Kiem_Tra_Hoa_11_De13_De.pdf",
+        "topic": "",
+        "sizeKb": 334,
+        "url": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De13_De.pdf",
+        "hdgUrl": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De13_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De13_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 11 De14",
+        "fileName": "De_Kiem_Tra_Hoa_11_De14_De.pdf",
+        "topic": "",
+        "sizeKb": 622,
+        "url": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De14_De.pdf",
+        "hdgUrl": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De14_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De14_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 11 De15",
+        "fileName": "De_Kiem_Tra_Hoa_11_De15_De.pdf",
+        "topic": "",
+        "sizeKb": 755,
+        "url": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De15_De.pdf",
+        "hdgUrl": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De15_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De15_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 11 De16",
+        "fileName": "De_Kiem_Tra_Hoa_11_De16_De.pdf",
+        "topic": "",
+        "sizeKb": 604,
+        "url": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De16_De.pdf",
+        "hdgUrl": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De16_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De16_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 11 De17",
+        "fileName": "De_Kiem_Tra_Hoa_11_De17_De.pdf",
+        "topic": "",
+        "sizeKb": 335,
+        "url": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De17_De.pdf",
+        "hdgUrl": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De17_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De17_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 11 De18",
+        "fileName": "De_Kiem_Tra_Hoa_11_De18_De.pdf",
+        "topic": "",
+        "sizeKb": 421,
+        "url": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De18_De.pdf",
+        "hdgUrl": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De18_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_De18_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 11 Ma102",
+        "fileName": "De_Kiem_Tra_Hoa_11_Ma102_De.pdf",
+        "topic": "",
+        "sizeKb": 221,
+        "url": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_Ma102_De.pdf",
+        "hdgUrl": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_Ma102_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_Ma102_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 11 Ma104",
+        "fileName": "De_Kiem_Tra_Hoa_11_Ma104_De.pdf",
+        "topic": "",
+        "sizeKb": 253,
+        "url": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_Ma104_De.pdf",
+        "hdgUrl": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_Ma104_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_Ma104_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 11 Ma209",
+        "fileName": "De_Kiem_Tra_Hoa_11_Ma209_De.pdf",
+        "topic": "",
+        "sizeKb": 246,
+        "url": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_Ma209_De.pdf",
+        "hdgUrl": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_Ma209_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_Ma209_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 11 Ma504",
+        "fileName": "De_Kiem_Tra_Hoa_11_Ma504_De.pdf",
+        "topic": "",
+        "sizeKb": 234,
+        "url": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_Ma504_De.pdf",
+        "hdgUrl": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_Ma504_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_11/De_Kiem_Tra_Hoa_11_Ma504_answers.json"
+      },
+      {
+        "title": "De Thi Thu Hoa 11 Giua HK1 De04",
+        "fileName": "De_Thi_Thu_Hoa_11_Giua_HK1_De04_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 231,
+        "url": "./de_hoa/lop_11/De_Thi_Thu_Hoa_11_Giua_HK1_De04_De.pdf",
+        "hdgUrl": "./de_hoa/lop_11/De_Thi_Thu_Hoa_11_Giua_HK1_De04_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_11/De_Thi_Thu_Hoa_11_Giua_HK1_De04_answers.json"
+      }
+    ],
+    "12": [
+      {
+        "title": "De Kiem Tra CK1 Hoa 12 CaoThang Ma1203",
+        "fileName": "De_Kiem_Tra_CK1_Hoa_12_CaoThang_Ma1203_De.pdf",
+        "topic": "Cuối HK1",
+        "sizeKb": 197,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_CK1_Hoa_12_CaoThang_Ma1203_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_CK1_Hoa_12_CaoThang_Ma1203_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_CK1_Hoa_12_CaoThang_Ma1203_answers.json"
+      },
+      {
+        "title": "De Kiem Tra CK1 Hoa 12 DangHuyTru Ma104",
+        "fileName": "De_Kiem_Tra_CK1_Hoa_12_DangHuyTru_Ma104_De.pdf",
+        "topic": "Cuối HK1",
+        "sizeKb": 342,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_CK1_Hoa_12_DangHuyTru_Ma104_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_CK1_Hoa_12_DangHuyTru_Ma104_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_CK1_Hoa_12_DangHuyTru_Ma104_answers.json"
+      },
+      {
+        "title": "De Kiem Tra CK1 Hoa 12 De01 Ma101",
+        "fileName": "De_Kiem_Tra_CK1_Hoa_12_De01_Ma101_De.pdf",
+        "topic": "Cuối HK1",
+        "sizeKb": 232,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_CK1_Hoa_12_De01_Ma101_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_CK1_Hoa_12_De01_Ma101_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_CK1_Hoa_12_De01_Ma101_answers.json"
+      },
+      {
+        "title": "De Kiem Tra CK1 Hoa 12 De02 Ma102",
+        "fileName": "De_Kiem_Tra_CK1_Hoa_12_De02_Ma102_De.pdf",
+        "topic": "Cuối HK1",
+        "sizeKb": 233,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_CK1_Hoa_12_De02_Ma102_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_CK1_Hoa_12_De02_Ma102_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_CK1_Hoa_12_De02_Ma102_answers.json"
+      },
+      {
+        "title": "De Kiem Tra CK1 Hoa 12 De03 Ma103",
+        "fileName": "De_Kiem_Tra_CK1_Hoa_12_De03_Ma103_De.pdf",
+        "topic": "Cuối HK1",
+        "sizeKb": 234,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_CK1_Hoa_12_De03_Ma103_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_CK1_Hoa_12_De03_Ma103_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_CK1_Hoa_12_De03_Ma103_answers.json"
+      },
+      {
+        "title": "De Kiem Tra CK1 Hoa 12 HoaChau Ma357",
+        "fileName": "De_Kiem_Tra_CK1_Hoa_12_HoaChau_Ma357_De.pdf",
+        "topic": "Cuối HK1",
+        "sizeKb": 373,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_CK1_Hoa_12_HoaChau_Ma357_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_CK1_Hoa_12_HoaChau_Ma357_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_CK1_Hoa_12_HoaChau_Ma357_answers.json"
+      },
+      {
+        "title": "De Kiem Tra CK1 Hoa 12 HuongTra Ma001",
+        "fileName": "De_Kiem_Tra_CK1_Hoa_12_HuongTra_Ma001_De.pdf",
+        "topic": "Cuối HK1",
+        "sizeKb": 311,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_CK1_Hoa_12_HuongTra_Ma001_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_CK1_Hoa_12_HuongTra_Ma001_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_CK1_Hoa_12_HuongTra_Ma001_answers.json"
+      },
+      {
+        "title": "De Kiem Tra CK1 Hoa 12 NguyenChiThanh Ma1001",
+        "fileName": "De_Kiem_Tra_CK1_Hoa_12_NguyenChiThanh_Ma1001_De.pdf",
+        "topic": "Cuối HK1",
+        "sizeKb": 378,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_CK1_Hoa_12_NguyenChiThanh_Ma1001_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_CK1_Hoa_12_NguyenChiThanh_Ma1001_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_CK1_Hoa_12_NguyenChiThanh_Ma1001_answers.json"
+      },
+      {
+        "title": "De Kiem Tra CK1 Hoa 12 NguyenDinhChieu Ma1003",
+        "fileName": "De_Kiem_Tra_CK1_Hoa_12_NguyenDinhChieu_Ma1003_De.pdf",
+        "topic": "Cuối HK1",
+        "sizeKb": 232,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_CK1_Hoa_12_NguyenDinhChieu_Ma1003_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_CK1_Hoa_12_NguyenDinhChieu_Ma1003_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_CK1_Hoa_12_NguyenDinhChieu_Ma1003_answers.json"
+      },
+      {
+        "title": "De Kiem Tra CK2 Hoa 12 HaiBaTrung Ma485",
+        "fileName": "De_Kiem_Tra_CK2_Hoa_12_HaiBaTrung_Ma485_De.pdf",
+        "topic": "Cuối HK2",
+        "sizeKb": 289,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_CK2_Hoa_12_HaiBaTrung_Ma485_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_CK2_Hoa_12_HaiBaTrung_Ma485_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_CK2_Hoa_12_HaiBaTrung_Ma485_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 12 ChuyenKHHue Ma102",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_12_ChuyenKHHue_Ma102_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 326,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_ChuyenKHHue_Ma102_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_ChuyenKHHue_Ma102_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_ChuyenKHHue_Ma102_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 12 De01",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_12_De01_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 291,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De01_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De01_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De01_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 12 De01 Ma101",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_12_De01_Ma101_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 225,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De01_Ma101_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De01_Ma101_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De01_Ma101_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 12 De02",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_12_De02_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 283,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De02_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De02_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De02_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 12 De02 Ma102",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_12_De02_Ma102_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 224,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De02_Ma102_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De02_Ma102_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De02_Ma102_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 12 De03",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_12_De03_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 309,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De03_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De03_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De03_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 12 De04",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_12_De04_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 341,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De04_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De04_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De04_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 12 De05",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_12_De05_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 262,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De05_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De05_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De05_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 12 De06",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_12_De06_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 237,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De06_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De06_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De06_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 12 De07",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_12_De07_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 294,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De07_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De07_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De07_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 12 De08",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_12_De08_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 301,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De08_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De08_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De08_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 12 De09",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_12_De09_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 320,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De09_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De09_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De09_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 12 De10",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_12_De10_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 279,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De10_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De10_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De10_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 12 De11",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_12_De11_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 277,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De11_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De11_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De11_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 12 De12",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_12_De12_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 393,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De12_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De12_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De12_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 12 De13",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_12_De13_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 299,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De13_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De13_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De13_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 12 De14",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_12_De14_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 291,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De14_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De14_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De14_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 12 De15",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_12_De15_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 237,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De15_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De15_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De15_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 12 De16",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_12_De16_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 294,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De16_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De16_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De16_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 12 De17",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_12_De17_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 354,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De17_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De17_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De17_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 12 De18",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_12_De18_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 344,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De18_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De18_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De18_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 12 De19",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_12_De19_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 267,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De19_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De19_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De19_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 12 De20",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_12_De20_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 246,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De20_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De20_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_De20_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 12 HaiBaTrung Hue",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_12_HaiBaTrung_Hue_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 143,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_HaiBaTrung_Hue_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_HaiBaTrung_Hue_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_HaiBaTrung_Hue_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 12 HaiBaTrung Ma121",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_12_HaiBaTrung_Ma121_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 122,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_HaiBaTrung_Ma121_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_HaiBaTrung_Ma121_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_HaiBaTrung_Ma121_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 12 LuongVinh Ma1204",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_12_LuongVinh_Ma1204_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 161,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_LuongVinh_Ma1204_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_LuongVinh_Ma1204_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_LuongVinh_Ma1204_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 12 Ma112",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_12_Ma112_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 158,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_Ma112_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_Ma112_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_Ma112_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 12 NguyenHien 2026",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_12_NguyenHien_2026_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 231,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_NguyenHien_2026_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_NguyenHien_2026_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_NguyenHien_2026_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 12 NguyenHue Ma1202",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_12_NguyenHue_Ma1202_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 272,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_NguyenHue_Ma1202_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_NguyenHue_Ma1202_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_NguyenHue_Ma1202_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 12 NguyenTruongTo Ma103",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_12_NguyenTruongTo_Ma103_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 202,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_NguyenTruongTo_Ma103_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_NguyenTruongTo_Ma103_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_NguyenTruongTo_Ma103_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 12 NguyenTruongTo Ma106",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_12_NguyenTruongTo_Ma106_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 271,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_NguyenTruongTo_Ma106_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_NguyenTruongTo_Ma106_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_NguyenTruongTo_Ma106_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 12 THPT NguyenHue Ma101",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_12_THPT_NguyenHue_Ma101_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 204,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_THPT_NguyenHue_Ma101_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_THPT_NguyenHue_Ma101_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_THPT_NguyenHue_Ma101_answers.json"
+      },
+      {
+        "title": "De Kiem Tra GK1 Hoa 12 THPT So2 QuangTrung Ma2102",
+        "fileName": "De_Kiem_Tra_GK1_Hoa_12_THPT_So2_QuangTrung_Ma2102_De.pdf",
+        "topic": "Giữa HK1",
+        "sizeKb": 404,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_THPT_So2_QuangTrung_Ma2102_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_THPT_So2_QuangTrung_Ma2102_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_GK1_Hoa_12_THPT_So2_QuangTrung_Ma2102_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 12 BacNinh 2025",
+        "fileName": "De_Kiem_Tra_Hoa_12_BacNinh_2025_De.pdf",
+        "topic": "",
+        "sizeKb": 319,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_BacNinh_2025_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_BacNinh_2025_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_BacNinh_2025_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 12 BacNinh Ma013",
+        "fileName": "De_Kiem_Tra_Hoa_12_BacNinh_Ma013_De.pdf",
+        "topic": "",
+        "sizeKb": 315,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_BacNinh_Ma013_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_BacNinh_Ma013_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_BacNinh_Ma013_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 12 De01",
+        "fileName": "De_Kiem_Tra_Hoa_12_De01_De.pdf",
+        "topic": "",
+        "sizeKb": 344,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De01_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De01_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De01_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 12 De02",
+        "fileName": "De_Kiem_Tra_Hoa_12_De02_De.pdf",
+        "topic": "",
+        "sizeKb": 1529,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De02_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De02_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De02_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 12 De03",
+        "fileName": "De_Kiem_Tra_Hoa_12_De03_De.pdf",
+        "topic": "",
+        "sizeKb": 554,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De03_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De03_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De03_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 12 De04",
+        "fileName": "De_Kiem_Tra_Hoa_12_De04_De.pdf",
+        "topic": "",
+        "sizeKb": 1464,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De04_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De04_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De04_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 12 De05",
+        "fileName": "De_Kiem_Tra_Hoa_12_De05_De.pdf",
+        "topic": "",
+        "sizeKb": 2797,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De05_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De05_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De05_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 12 De06",
+        "fileName": "De_Kiem_Tra_Hoa_12_De06_De.pdf",
+        "topic": "",
+        "sizeKb": 874,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De06_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De06_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De06_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 12 De07",
+        "fileName": "De_Kiem_Tra_Hoa_12_De07_De.pdf",
+        "topic": "",
+        "sizeKb": 249,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De07_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De07_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De07_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 12 De08",
+        "fileName": "De_Kiem_Tra_Hoa_12_De08_De.pdf",
+        "topic": "",
+        "sizeKb": 622,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De08_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De08_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De08_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 12 De09",
+        "fileName": "De_Kiem_Tra_Hoa_12_De09_De.pdf",
+        "topic": "",
+        "sizeKb": 670,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De09_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De09_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De09_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 12 De10",
+        "fileName": "De_Kiem_Tra_Hoa_12_De10_De.pdf",
+        "topic": "",
+        "sizeKb": 176,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De10_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De10_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De10_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 12 De11",
+        "fileName": "De_Kiem_Tra_Hoa_12_De11_De.pdf",
+        "topic": "",
+        "sizeKb": 226,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De11_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De11_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De11_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 12 De12",
+        "fileName": "De_Kiem_Tra_Hoa_12_De12_De.pdf",
+        "topic": "",
+        "sizeKb": 260,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De12_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De12_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De12_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 12 De13",
+        "fileName": "De_Kiem_Tra_Hoa_12_De13_De.pdf",
+        "topic": "",
+        "sizeKb": 775,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De13_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De13_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De13_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 12 De14",
+        "fileName": "De_Kiem_Tra_Hoa_12_De14_De.pdf",
+        "topic": "",
+        "sizeKb": 180,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De14_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De14_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De14_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 12 De15",
+        "fileName": "De_Kiem_Tra_Hoa_12_De15_De.pdf",
+        "topic": "",
+        "sizeKb": 183,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De15_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De15_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De15_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 12 De16",
+        "fileName": "De_Kiem_Tra_Hoa_12_De16_De.pdf",
+        "topic": "",
+        "sizeKb": 290,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De16_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De16_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De16_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 12 De17",
+        "fileName": "De_Kiem_Tra_Hoa_12_De17_De.pdf",
+        "topic": "",
+        "sizeKb": 374,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De17_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De17_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De17_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 12 De18",
+        "fileName": "De_Kiem_Tra_Hoa_12_De18_De.pdf",
+        "topic": "",
+        "sizeKb": 1150,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De18_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De18_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De18_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 12 De19",
+        "fileName": "De_Kiem_Tra_Hoa_12_De19_De.pdf",
+        "topic": "",
+        "sizeKb": 599,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De19_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De19_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De19_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 12 De20",
+        "fileName": "De_Kiem_Tra_Hoa_12_De20_De.pdf",
+        "topic": "",
+        "sizeKb": 589,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De20_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De20_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De20_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 12 De21",
+        "fileName": "De_Kiem_Tra_Hoa_12_De21_De.pdf",
+        "topic": "",
+        "sizeKb": 506,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De21_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De21_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De21_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 12 De22",
+        "fileName": "De_Kiem_Tra_Hoa_12_De22_De.pdf",
+        "topic": "",
+        "sizeKb": 455,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De22_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De22_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De22_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 12 De23",
+        "fileName": "De_Kiem_Tra_Hoa_12_De23_De.pdf",
+        "topic": "",
+        "sizeKb": 565,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De23_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De23_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De23_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 12 De24",
+        "fileName": "De_Kiem_Tra_Hoa_12_De24_De.pdf",
+        "topic": "",
+        "sizeKb": 750,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De24_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De24_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_De24_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 12 HungYen Ma0301",
+        "fileName": "De_Kiem_Tra_Hoa_12_HungYen_Ma0301_De.pdf",
+        "topic": "",
+        "sizeKb": 1317,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_HungYen_Ma0301_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_HungYen_Ma0301_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_HungYen_Ma0301_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 12 Ma1011",
+        "fileName": "De_Kiem_Tra_Hoa_12_Ma1011_De.pdf",
+        "topic": "",
+        "sizeKb": 386,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_Ma1011_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_Ma1011_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_Ma1011_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 12 Ma104",
+        "fileName": "De_Kiem_Tra_Hoa_12_Ma104_De.pdf",
+        "topic": "",
+        "sizeKb": 427,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_Ma104_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_Ma104_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_Ma104_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 12 Ma485",
+        "fileName": "De_Kiem_Tra_Hoa_12_Ma485_De.pdf",
+        "topic": "",
+        "sizeKb": 322,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_Ma485_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_Ma485_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_Ma485_answers.json"
+      },
+      {
+        "title": "De Kiem Tra Hoa 12 Ma638",
+        "fileName": "De_Kiem_Tra_Hoa_12_Ma638_De.pdf",
+        "topic": "",
+        "sizeKb": 278,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_Ma638_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_Ma638_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_Hoa_12_Ma638_answers.json"
+      },
+      {
+        "title": "De On Tap Hoa 12 De01",
+        "fileName": "De_On_Tap_Hoa_12_De01_De.pdf",
+        "topic": "Ôn tập",
+        "sizeKb": 846,
+        "url": "./de_hoa/lop_12/De_On_Tap_Hoa_12_De01_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_On_Tap_Hoa_12_De01_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_On_Tap_Hoa_12_De01_answers.json"
+      },
+      {
+        "title": "De On Tap Hoa 12 De02",
+        "fileName": "De_On_Tap_Hoa_12_De02_De.pdf",
+        "topic": "Ôn tập",
+        "sizeKb": 217,
+        "url": "./de_hoa/lop_12/De_On_Tap_Hoa_12_De02_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_On_Tap_Hoa_12_De02_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_On_Tap_Hoa_12_De02_answers.json"
+      },
+      {
+        "title": "De On Tap Hoa 12 De03",
+        "fileName": "De_On_Tap_Hoa_12_De03_De.pdf",
+        "topic": "Ôn tập",
+        "sizeKb": 219,
+        "url": "./de_hoa/lop_12/De_On_Tap_Hoa_12_De03_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_On_Tap_Hoa_12_De03_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_On_Tap_Hoa_12_De03_answers.json"
+      },
+      {
+        "title": "De On Tap Hoa 12 De04",
+        "fileName": "De_On_Tap_Hoa_12_De04_De.pdf",
+        "topic": "Ôn tập",
+        "sizeKb": 216,
+        "url": "./de_hoa/lop_12/De_On_Tap_Hoa_12_De04_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_On_Tap_Hoa_12_De04_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_On_Tap_Hoa_12_De04_answers.json"
+      },
+      {
+        "title": "De On Tap Hoa 12 De05",
+        "fileName": "De_On_Tap_Hoa_12_De05_De.pdf",
+        "topic": "Ôn tập",
+        "sizeKb": 213,
+        "url": "./de_hoa/lop_12/De_On_Tap_Hoa_12_De05_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_On_Tap_Hoa_12_De05_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_On_Tap_Hoa_12_De05_answers.json"
+      },
+      {
+        "title": "De On Tap Hoa 12 De06",
+        "fileName": "De_On_Tap_Hoa_12_De06_De.pdf",
+        "topic": "Ôn tập",
+        "sizeKb": 218,
+        "url": "./de_hoa/lop_12/De_On_Tap_Hoa_12_De06_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_On_Tap_Hoa_12_De06_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_On_Tap_Hoa_12_De06_answers.json"
+      },
+      {
+        "title": "De On Tap Hoa 12 De07",
+        "fileName": "De_On_Tap_Hoa_12_De07_De.pdf",
+        "topic": "Ôn tập",
+        "sizeKb": 220,
+        "url": "./de_hoa/lop_12/De_On_Tap_Hoa_12_De07_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_On_Tap_Hoa_12_De07_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_On_Tap_Hoa_12_De07_answers.json"
+      },
+      {
+        "title": "De On Tap Hoa 12 De08",
+        "fileName": "De_On_Tap_Hoa_12_De08_De.pdf",
+        "topic": "Ôn tập",
+        "sizeKb": 213,
+        "url": "./de_hoa/lop_12/De_On_Tap_Hoa_12_De08_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_On_Tap_Hoa_12_De08_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_On_Tap_Hoa_12_De08_answers.json"
+      },
+      {
+        "title": "De On Tap Hoa 12 De09",
+        "fileName": "De_On_Tap_Hoa_12_De09_De.pdf",
+        "topic": "Ôn tập",
+        "sizeKb": 225,
+        "url": "./de_hoa/lop_12/De_On_Tap_Hoa_12_De09_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_On_Tap_Hoa_12_De09_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_On_Tap_Hoa_12_De09_answers.json"
+      },
+      {
+        "title": "De On Tap Hoa 12 De10",
+        "fileName": "De_On_Tap_Hoa_12_De10_De.pdf",
+        "topic": "Ôn tập",
+        "sizeKb": 215,
+        "url": "./de_hoa/lop_12/De_On_Tap_Hoa_12_De10_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_On_Tap_Hoa_12_De10_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_On_Tap_Hoa_12_De10_answers.json"
+      }
+    ]
+  }
+}

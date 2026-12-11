@@ -1,0 +1,37 @@
+{
+  "title": "De_Kiem_Tra_Hoa_10_Ma132",
+  "part1": [
+    "A",
+    "C",
+    "C",
+    "D",
+    "D",
+    "C",
+    "C",
+    "B",
+    "B",
+    "A",
+    "D",
+    "A"
+  ],
+  "part2": [
+    {
+      "a": true,
+      "b": true,
+      "c": false,
+      "d": false
+    },
+    {
+      "a": true,
+      "b": true,
+      "c": false,
+      "d": false
+    }
+  ],
+  "part3": [
+    "4",
+    "20",
+    "15",
+    "28"
+  ]
+}

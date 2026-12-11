@@ -1,0 +1,41 @@
+{
+  "title": "De_Kiem_Tra_Hoa_10_Giua_HK1_DeThem01",
+  "part1": [
+    "D",
+    "A",
+    "B",
+    "C",
+    "C",
+    "A",
+    "B",
+    "A",
+    "B",
+    "C",
+    "B",
+    "B"
+  ],
+  "part2": [
+    {
+      "a": true,
+      "b": false,
+      "c": true,
+      "d": true
+    },
+    {
+      "a": false,
+      "b": true,
+      "c": true,
+      "d": true
+    }
+  ],
+  "part3": [
+    "95",
+    "8",
+    "2",
+    "40",
+    "1",
+    "26",
+    "1",
+    "15"
+  ]
+}

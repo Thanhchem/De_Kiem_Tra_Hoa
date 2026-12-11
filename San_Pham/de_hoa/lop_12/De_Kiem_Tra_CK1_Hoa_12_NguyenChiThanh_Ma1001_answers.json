@@ -1,0 +1,41 @@
+{
+  "title": "De_Kiem_Tra_CK1_Hoa_12_NguyenChiThanh_Ma1001",
+  "part1": [
+    "C",
+    "C",
+    "C",
+    "A",
+    "D",
+    "C",
+    "D",
+    "C",
+    "C",
+    "D",
+    "C",
+    "B",
+    "C",
+    "D",
+    "D",
+    "B"
+  ],
+  "part2": [
+    {
+      "a": false,
+      "b": false,
+      "c": true,
+      "d": true
+    },
+    {
+      "a": false,
+      "b": true,
+      "c": false,
+      "d": false
+    }
+  ],
+  "part3": [
+    "74,1",
+    "4",
+    "3",
+    "165"
+  ]
+}

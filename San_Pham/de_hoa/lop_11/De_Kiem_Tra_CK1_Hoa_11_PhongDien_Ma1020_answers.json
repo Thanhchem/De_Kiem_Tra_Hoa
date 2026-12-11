@@ -1,0 +1,37 @@
+{
+  "title": "De_Kiem_Tra_CK1_Hoa_11_PhongDien_Ma1020",
+  "part1": [
+    "A",
+    "C",
+    "C",
+    "A",
+    "C",
+    "A",
+    "A",
+    "B",
+    "C",
+    "B",
+    "D",
+    "B"
+  ],
+  "part2": [
+    {
+      "a": true,
+      "b": true,
+      "c": false,
+      "d": false
+    },
+    {
+      "a": false,
+      "b": true,
+      "c": false,
+      "d": true
+    }
+  ],
+  "part3": [
+    "2",
+    "5",
+    "6",
+    "4"
+  ]
+}

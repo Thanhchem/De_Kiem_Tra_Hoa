@@ -1,0 +1,37 @@
+{
+  "title": "De_Kiem_Tra_GK1_Hoa_12_HaiBaTrung_Hue",
+  "part1": [
+    "B",
+    "A",
+    "C",
+    "C",
+    "B",
+    "C",
+    "C",
+    "B",
+    "A",
+    "B",
+    "B",
+    "B"
+  ],
+  "part2": [
+    {
+      "a": true,
+      "b": false,
+      "c": true,
+      "d": false
+    },
+    {
+      "a": true,
+      "b": true,
+      "c": true,
+      "d": true
+    }
+  ],
+  "part3": [
+    "70",
+    "7",
+    "16,7",
+    "5"
+  ]
+}

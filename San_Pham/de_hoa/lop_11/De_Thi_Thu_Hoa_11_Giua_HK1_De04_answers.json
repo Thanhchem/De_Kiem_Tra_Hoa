@@ -1,0 +1,57 @@
+{
+  "title": "De_Thi_Thu_Hoa_11_Giua_HK1_De04",
+  "part1": [
+    "A",
+    "C",
+    "B",
+    "A",
+    "B",
+    "D",
+    "B",
+    "B",
+    "B",
+    "C",
+    "B",
+    "C",
+    "B",
+    "B",
+    "C",
+    "A",
+    "C",
+    "B"
+  ],
+  "part2": [
+    {
+      "a": true,
+      "b": true,
+      "c": true,
+      "d": true
+    },
+    {
+      "a": false,
+      "b": true,
+      "c": true,
+      "d": false
+    },
+    {
+      "a": true,
+      "b": false,
+      "c": true,
+      "d": true
+    },
+    {
+      "a": true,
+      "b": false,
+      "c": true,
+      "d": true
+    }
+  ],
+  "part3": [
+    "3",
+    "2",
+    "2",
+    "7",
+    "5",
+    "4"
+  ]
+}

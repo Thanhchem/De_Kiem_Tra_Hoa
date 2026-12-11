@@ -1,0 +1,43 @@
+{
+  "title": "De_Kiem_Tra_GK1_Hoa_10_NguyenDinhChieu",
+  "part1": [
+    "A",
+    "B",
+    "A",
+    "A",
+    "C",
+    "D",
+    "B",
+    "B",
+    "D",
+    "C",
+    "A",
+    "A"
+  ],
+  "part2": [
+    {
+      "a": true,
+      "b": true,
+      "c": true,
+      "d": false
+    },
+    {
+      "a": true,
+      "b": false,
+      "c": true,
+      "d": true
+    },
+    {
+      "a": true,
+      "b": true,
+      "c": false,
+      "d": true
+    }
+  ],
+  "part3": [
+    "137",
+    "124",
+    "11",
+    "2"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "title": "De_Kiem_Tra_GK1_Hoa_11_NguyenChiThanh_Ma1002",
+  "part1": [
+    "A",
+    "A",
+    "D",
+    "C",
+    "C",
+    "D",
+    "B",
+    "B",
+    "B",
+    "A",
+    "D",
+    "D",
+    "D",
+    "C",
+    "D",
+    "D"
+  ],
+  "part2": [
+    {
+      "a": true,
+      "b": true,
+      "c": false,
+      "d": true
+    },
+    {
+      "a": true,
+      "b": false,
+      "c": true,
+      "d": false
+    }
+  ],
+  "part3": [
+    "1,7",
+    "12",
+    "4",
+    "3"
+  ]
+}

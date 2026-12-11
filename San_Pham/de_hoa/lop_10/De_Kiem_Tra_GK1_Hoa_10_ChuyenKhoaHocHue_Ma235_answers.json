@@ -1,0 +1,37 @@
+{
+  "title": "De_Kiem_Tra_GK1_Hoa_10_ChuyenKhoaHocHue_Ma235",
+  "part1": [
+    "B",
+    "C",
+    "D",
+    "B",
+    "D",
+    "B",
+    "C",
+    "A",
+    "C",
+    "D",
+    "C",
+    "A"
+  ],
+  "part2": [
+    {
+      "a": true,
+      "b": false,
+      "c": true,
+      "d": true
+    },
+    {
+      "a": false,
+      "b": true,
+      "c": true,
+      "d": true
+    }
+  ],
+  "part3": [
+    "9",
+    "12",
+    "19",
+    "3"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "title": "De_Kiem_Tra_CK1_Hoa_10_HoaChau_Ma132",
+  "part1": [
+    "B",
+    "C",
+    "D",
+    "B",
+    "C",
+    "D",
+    "C",
+    "B",
+    "D",
+    "D",
+    "A",
+    "A"
+  ],
+  "part2": [
+    {
+      "a": false,
+      "b": true,
+      "c": false,
+      "d": false
+    },
+    {
+      "a": true,
+      "b": false,
+      "c": true,
+      "d": false
+    }
+  ],
+  "part3": [
+    "2",
+    "9",
+    "108",
+    "8",
+    "3",
+    "14",
+    "6",
+    "16"
+  ]
+}

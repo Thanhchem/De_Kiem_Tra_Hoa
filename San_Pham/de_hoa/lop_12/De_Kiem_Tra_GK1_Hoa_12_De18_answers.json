@@ -1,0 +1,57 @@
+{
+  "title": "De_Kiem_Tra_GK1_Hoa_12_De18",
+  "part1": [
+    "D",
+    "B",
+    "C",
+    "C",
+    "B",
+    "B",
+    "C",
+    "B",
+    "A",
+    "A",
+    "B",
+    "D",
+    "D",
+    "B",
+    "A",
+    "C",
+    "A",
+    "D"
+  ],
+  "part2": [
+    {
+      "a": false,
+      "b": true,
+      "c": false,
+      "d": true
+    },
+    {
+      "a": true,
+      "b": false,
+      "c": false,
+      "d": true
+    },
+    {
+      "a": true,
+      "b": false,
+      "c": true,
+      "d": false
+    },
+    {
+      "a": true,
+      "b": true,
+      "c": false,
+      "d": false
+    }
+  ],
+  "part3": [
+    "3",
+    "234",
+    "1388",
+    "714",
+    "205",
+    "3"
+  ]
+}
