@@ -1,0 +1,37 @@
+{
+  "title": "De_Kiem_Tra_CK1_Hoa_12_HaiBaTrung_Ma132",
+  "part1": [
+    "C",
+    "C",
+    "D",
+    "A",
+    "C",
+    "A",
+    "A",
+    "B",
+    "B",
+    "D",
+    "D",
+    "B"
+  ],
+  "part2": [
+    {
+      "a": true,
+      "b": false,
+      "c": false,
+      "d": true
+    },
+    {
+      "a": true,
+      "b": false,
+      "c": false,
+      "d": true
+    }
+  ],
+  "part3": [
+    "22,3",
+    "3",
+    "2",
+    "4259"
+  ]
+}

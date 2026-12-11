@@ -205,11 +205,12 @@ def group_questions(plist, stop_on_essay_marker=False):
                 break
         m_q = None if in_tbl else re.match(r'^Câu\s+(\d+)\s*[\.:]', t)
         if m_q:
-            if stop_on_essay_marker and re.search(r'\(\d+[,\.]\d+\s*điểm\)', t):
+            q_idx = int(m_q.group(1))
+            if stop_on_essay_marker and re.search(r'\(\d+[,\.]\d+\s*điểm\)', t) and (q_idx == 1 and (len(blocks) > 0 or cur_q is not None)):
                 break
             if cur_q is not None:
                 blocks.append(cur_q)
-            cur_q = (int(m_q.group(1)), [(p, in_tbl)])
+            cur_q = (q_idx, [(p, in_tbl)])
         elif cur_q is not None:
             cur_q[1].append((p, in_tbl))
     if cur_q is not None:
@@ -496,7 +497,8 @@ def main():
                 convert_jobs.append((src_hs, de_pdf))
 
         # Teacher PDF (_HDG.pdf)
-        if 'GV.pdf' in files:
+        force_docx_hdg = stem in ('De_Kiem_Tra_Hoa_12_Ma104', 'De_Kiem_Tra_Hoa_12_Ma1011')
+        if 'GV.pdf' in files and not force_docx_hdg:
             shutil.copy2(files['GV.pdf'], hdg_pdf)
             copied_pdfs += 1
         else:

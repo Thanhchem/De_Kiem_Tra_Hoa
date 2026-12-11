@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11 17:29:56",
+  "updatedAt": "2026-12-11 19:41:28",
   "grades": {
     "10": [
       {
@@ -655,6 +655,24 @@
         "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_CK1_Hoa_12_De03_Ma103_answers.json"
       },
       {
+        "title": "De Kiem Tra CK1 Hoa 12 GiaHoi Ma485",
+        "fileName": "De_Kiem_Tra_CK1_Hoa_12_GiaHoi_Ma485_De.pdf",
+        "topic": "Cuối HK1",
+        "sizeKb": 233,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_CK1_Hoa_12_GiaHoi_Ma485_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_CK1_Hoa_12_GiaHoi_Ma485_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_CK1_Hoa_12_GiaHoi_Ma485_answers.json"
+      },
+      {
+        "title": "De Kiem Tra CK1 Hoa 12 HaiBaTrung Ma132",
+        "fileName": "De_Kiem_Tra_CK1_Hoa_12_HaiBaTrung_Ma132_De.pdf",
+        "topic": "Cuối HK1",
+        "sizeKb": 252,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_CK1_Hoa_12_HaiBaTrung_Ma132_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_CK1_Hoa_12_HaiBaTrung_Ma132_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_CK1_Hoa_12_HaiBaTrung_Ma132_answers.json"
+      },
+      {
         "title": "De Kiem Tra CK1 Hoa 12 HoaChau Ma357",
         "fileName": "De_Kiem_Tra_CK1_Hoa_12_HoaChau_Ma357_De.pdf",
         "topic": "Cuối HK1",
@@ -689,6 +707,33 @@
         "url": "./de_hoa/lop_12/De_Kiem_Tra_CK1_Hoa_12_NguyenDinhChieu_Ma1003_De.pdf",
         "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_CK1_Hoa_12_NguyenDinhChieu_Ma1003_HDG.pdf",
         "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_CK1_Hoa_12_NguyenDinhChieu_Ma1003_answers.json"
+      },
+      {
+        "title": "De Kiem Tra CK1 Hoa 12 NguyenHue Ma0002",
+        "fileName": "De_Kiem_Tra_CK1_Hoa_12_NguyenHue_Ma0002_De.pdf",
+        "topic": "Cuối HK1",
+        "sizeKb": 269,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_CK1_Hoa_12_NguyenHue_Ma0002_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_CK1_Hoa_12_NguyenHue_Ma0002_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_CK1_Hoa_12_NguyenHue_Ma0002_answers.json"
+      },
+      {
+        "title": "De Kiem Tra CK1 Hoa 12 NguyenTruongTo Ma101",
+        "fileName": "De_Kiem_Tra_CK1_Hoa_12_NguyenTruongTo_Ma101_De.pdf",
+        "topic": "Cuối HK1",
+        "sizeKb": 268,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_CK1_Hoa_12_NguyenTruongTo_Ma101_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_CK1_Hoa_12_NguyenTruongTo_Ma101_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_CK1_Hoa_12_NguyenTruongTo_Ma101_answers.json"
+      },
+      {
+        "title": "De Kiem Tra CK1 Hoa 12 QuocHoc Ma1207",
+        "fileName": "De_Kiem_Tra_CK1_Hoa_12_QuocHoc_Ma1207_De.pdf",
+        "topic": "Cuối HK1",
+        "sizeKb": 292,
+        "url": "./de_hoa/lop_12/De_Kiem_Tra_CK1_Hoa_12_QuocHoc_Ma1207_De.pdf",
+        "hdgUrl": "./de_hoa/lop_12/De_Kiem_Tra_CK1_Hoa_12_QuocHoc_Ma1207_HDG.pdf",
+        "answersUrl": "./de_hoa/lop_12/De_Kiem_Tra_CK1_Hoa_12_QuocHoc_Ma1207_answers.json"
       },
       {
         "title": "De Kiem Tra CK2 Hoa 12 HaiBaTrung Ma485",

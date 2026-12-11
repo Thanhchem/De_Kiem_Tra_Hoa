@@ -1,0 +1,37 @@
+{
+  "title": "De_Kiem_Tra_CK1_Hoa_12_NguyenHue_Ma0002",
+  "part1": [
+    "A",
+    "D",
+    "B",
+    "C",
+    "B",
+    "C",
+    "A",
+    "D",
+    "C",
+    "B",
+    "D",
+    "C"
+  ],
+  "part2": [
+    {
+      "a": true,
+      "b": false,
+      "c": true,
+      "d": true
+    },
+    {
+      "a": true,
+      "b": true,
+      "c": true,
+      "d": false
+    }
+  ],
+  "part3": [
+    "1",
+    "4",
+    "3",
+    "124"
+  ]
+}

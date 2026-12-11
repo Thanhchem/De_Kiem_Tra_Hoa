@@ -1,0 +1,37 @@
+{
+  "title": "De_Kiem_Tra_CK1_Hoa_12_QuocHoc_Ma1207",
+  "part1": [
+    "C",
+    "B",
+    "D",
+    "B",
+    "D",
+    "A",
+    "D",
+    "A",
+    "C",
+    "A",
+    "C",
+    "D"
+  ],
+  "part2": [
+    {
+      "a": true,
+      "b": true,
+      "c": false,
+      "d": false
+    },
+    {
+      "a": true,
+      "b": false,
+      "c": false,
+      "d": true
+    }
+  ],
+  "part3": [
+    "2",
+    "14",
+    "864",
+    "996"
+  ]
+}
