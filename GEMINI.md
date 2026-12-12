@@ -137,10 +137,13 @@ Khi xử lý đề thi hoặc câu hỏi có liên quan đến các cấu trúc 
 - **Mã nguồn vẽ (TikZ):** Xem tại `San_Pham/So_Do_Thuy_Phan_Salicin/so_do_thuy_phan_salicin.tex`.
 - **Script sinh hình ảnh:** `scripts/ve_so_do_salicin.py`.
 
-### 4.6. Logo chính chủ TVT & Khung tiêu đề đề thi Lớp Hóa Thầy Thạnh
-- **Logo chính thức (BẮT BUỘC dùng đúng logo TVT này, không tự tạo logo khác):**
+### 4.6. Bộ Logo & Khung tiêu đề đề thi Lớp Hóa Thầy Thạnh
+- **Logo chính thức (Logo 1 – Logo TVT chính chủ, mặc định khi soạn đề):**
   - Bản nền trắng: `San_Pham/Tieu_De_De_Hoa/logo_lop_hoa_thay_thanh.png`
   - Bản nền trong suốt: `San_Pham/Tieu_De_De_Hoa/logo_lop_hoa_thay_thanh_transparent.png`
+- **Logo 2 (Logo tròn Chùa Thiên Mụ – Bình tam giác Hóa học – Sách mở):**
+  - Bản nền trắng: `San_Pham/Tieu_De_De_Hoa/logo_2_lop_hoa_thay_thanh.png`
+  - Bản nền trong suốt: `San_Pham/Tieu_De_De_Hoa/logo_2_lop_hoa_thay_thanh_transparent.png`
 - **Khung tiêu đề đề thi bo góc xanh dương (`LỚP HÓA THẦY THẠNH`):**
   - Bản LaTeX mẫu A4 (có macro `\TieuDeHoa`): `San_Pham/Tieu_De_De_Hoa/mau_tieu_de_hoa_thay_thanh.tex` & `.pdf`
   - Bản khung rời vector & PNG: `San_Pham/Tieu_De_De_Hoa/tieu_de_hoa_thay_thanh.pdf`, `.png`, `_hd.png`
