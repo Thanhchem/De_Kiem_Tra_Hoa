@@ -1,0 +1,464 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[vietnamese]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[version=4]{mhchem}
+\usepackage{geometry}
+\geometry{top=1.5cm,bottom=1.2cm,left=1.4cm,right=1.4cm,headheight=28pt,headsep=12pt,footskip=18pt}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{colortbl}
+\usepackage{fancyhdr}
+\usepackage{enumitem}
+\usepackage{multido}
+\usepackage{tcolorbox}
+
+\definecolor{hfRed}{HTML}{D32F2F}
+\definecolor{hfGreen}{HTML}{8BC390}
+\definecolor{mainGreen}{HTML}{2E7D32}
+\definecolor{solBlue}{HTML}{1565C0}
+\definecolor{tableGreen}{HTML}{E8F5E9}
+
+\usepackage[solcolor]{ex_test}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0.75pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{hfGreen}\leaders\hrule height \headrulewidth\hfill}}
+\renewcommand{\footrulewidth}{0.75pt}
+\renewcommand{\footrule}{\hbox to\headwidth{\color{hfGreen}\leaders\hrule height \footrulewidth\hfill}}
+
+\fancyhead[L]{\small\itshape\color{hfRed}Tài liệu lưu hành nội bộ}
+\fancyhead[R]{\small\color{hfRed}Thầy \textbf{TRẦN VĂN THẠNH} - 0777.470.803}
+
+\fancyfoot[L]{\footnotesize\itshape\color{hfRed}CS1: 6/15 Nguyễn Hoàng, P. Kim Long, TP Huế \quad|\quad CS2: 24 Đặng Thái Thân, TP Huế}
+\fancyfoot[R]{\small\textbf{\color{hfRed}Trang \thepage}}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+
+\begin{document}
+\begin{minipage}[t]{0.44\textwidth}
+\textbf{SỞ GD\&ĐT THÀNH PHỐ HUẾ}\\
+\textbf{ĐỀ KIỂM TRA ĐỊNH KỲ}\\
+\textit{ĐỀ CHÍNH THỨC}\\
+\textit{(Đề thi gồm 04 phần -- 21 câu)}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.54\textwidth}
+\raggedleft
+\textbf{\color{hfRed}ĐỀ KIỂM TRA CUỐI HỌC KÌ I (ĐỀ SỐ 01)}\\
+\textbf{NĂM HỌC 2026 -- 2027}\\
+\textbf{MÔN: HÓA HỌC -- LỚP 11}\\
+{\small\textit{Thời gian làm bài: 45 phút (không kể thời gian phát đề)}}\\
+\textbf{MÃ ĐỀ THI: 111}
+\end{minipage}
+
+\vspace{3pt}
+\begin{center}
+\textbf{\color{hfRed}(BẢN GIÁO VIÊN -- CÓ LỜI GIẢI CHI TIẾT)}
+\end{center}
+
+\vspace{4pt}
+\noindent
+\textit{Họ, tên thí sinh:} \dotfill \textit{Lớp:} \dotfill \textit{Số báo danh:} \dotfill
+
+\vspace{3pt}
+\noindent
+\textit{\footnotesize (Cho biết nguyên tử khối: H = 1; C = 12; N = 14; O = 16; Na = 23; Mg = 24; S = 32; Cl = 35,5; Fe = 56; Cu = 64; Ba = 137).}
+
+\vspace{3pt}
+{\color{hfGreen}\hrule height 0.6pt}
+
+\vspace{5pt}
+\noindent
+{\color{mainGreen}\textbf{PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn (3,0 điểm).}}\\
+\textit{\small Thí sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi thí sinh chỉ chọn một phương án (0,25 điểm/câu).}
+\vspace{2pt}
+
+\begin{ex}
+Phản ứng thuận nghịch là phản ứng
+\choice
+{\True xảy ra theo hai chiều trái ngược nhau trong cùng điều kiện}
+{chỉ xảy ra theo một chiều từ chất đầu tạo thành sản phẩm}
+{có phương trình hóa học được biểu diễn bằng mũi tên một chiều}
+{luôn xảy ra hoàn toàn giữa các chất ở thể khí}
+\loigiai{
+Theo định nghĩa, phản ứng thuận nghịch là phản ứng hóa học xảy ra đồng thời theo hai chiều trái ngược nhau trong cùng điều kiện, biểu diễn bằng hai nửa mũi tên ngược chiều nhau ($\rightleftharpoons$).\\
+\textbf{Chọn A.}
+}
+\end{ex}
+
+\begin{ex}
+Cho cân bằng hóa học trong bình kín: PCl\textsubscript{5}(g) $\rightleftharpoons$ PCl\textsubscript{3}(g) + Cl\textsubscript{2}(g); $\Delta$\textsubscript{r}H$^\circ$\textsubscript{298} > 0. Cân bằng trên chuyển dịch theo chiều thuận khi
+\choice
+{thêm khí PCl\textsubscript{3} vào hệ phản ứng}
+{tăng áp suất chung của hệ phản ứng}
+{\True tăng nhiệt độ của hệ phản ứng}
+{thêm khí Cl\textsubscript{2} vào hệ phản ứng}
+\loigiai{
+Phản ứng thuận có $\Delta$\textsubscript{r}H$^\circ$\textsubscript{298} > 0 (thu nhiệt). Theo nguyên lí chuyển dịch cân bằng Le Chatelier, khi tăng nhiệt độ, cân bằng chuyển dịch theo chiều thu nhiệt, tức là chiều thuận. Tăng áp suất làm chuyển dịch theo chiều giảm số mol khí (chiều nghịch); thêm PCl\textsubscript{3} hoặc Cl\textsubscript{2} làm chuyển dịch theo chiều nghịch.\\
+\textbf{Chọn C.}
+}
+\end{ex}
+
+\begin{ex}
+Chất nào sau đây thuộc loại chất điện li mạnh trong dung môi nước?
+\choice
+{CH\textsubscript{3}COOH}
+{C\textsubscript{2}H\textsubscript{5}OH}
+{H\textsubscript{2}O}
+{\True NaCl}
+\loigiai{
+NaCl là muối tan, khi tan trong nước phân li hoàn toàn thành ion Na\textsuperscript{+} và Cl\textsuperscript{-} nên là chất điện li mạnh. CH\textsubscript{3}COOH và H\textsubscript{2}O là chất điện li yếu; C\textsubscript{2}H\textsubscript{5}OH là chất không điện li.\\
+\textbf{Chọn D.}
+}
+\end{ex}
+
+\begin{ex}
+Cho cân bằng: NH\textsubscript{3}(aq) + H\textsubscript{2}O(l) $\rightleftharpoons$ NH\textsubscript{4}\textsuperscript{+}(aq) + OH\textsuperscript{-}(aq). Trong phản ứng thuận, theo thuyết Br\o nsted -- Lowry, chất đóng vai trò acid là
+\choice
+{NH\textsubscript{3}}
+{\True H\textsubscript{2}O}
+{NH\textsubscript{4}\textsuperscript{+}}
+{OH\textsuperscript{-}}
+\loigiai{
+Trong phản ứng thuận, H\textsubscript{2}O nhường proton H\textsuperscript{+} cho NH\textsubscript{3} để tạo thành OH\textsuperscript{-}, nên theo thuyết Br\o nsted -- Lowry, H\textsubscript{2}O là acid còn NH\textsubscript{3} là base.\\
+\textbf{Chọn B.}
+}
+\end{ex}
+
+\begin{ex}
+Nước mưa thông thường có pH khoảng 5,6 do có khí CO\textsubscript{2} hòa tan. Khi nước mưa có pH < 5,6 gọi là hiện tượng mưa acid. Tác nhân chính gây ra hiện tượng mưa acid là
+\choice
+{CO\textsubscript{2} và H\textsubscript{2}O}
+{SO\textsubscript{2} và CO\textsubscript{2}}
+{\True SO\textsubscript{2} và NO\textsubscript{x}}
+{CO\textsubscript{2} và CH\textsubscript{4}}
+\loigiai{
+Các khí thải SO\textsubscript{2} và NO\textsubscript{x} (NO, NO\textsubscript{2}) trong khí quyển bị oxi hóa rồi hòa tan trong nước mưa tạo thành H\textsubscript{2}SO\textsubscript{4} và HNO\textsubscript{3}, là tác nhân chính gây ra mưa acid (pH < 5,6).\\
+\textbf{Chọn C.}
+}
+\end{ex}
+
+\begin{ex}
+Khi nhiệt kế thủy ngân bị vỡ, để xử lí thủy ngân rơi vãi thành hợp chất rắn ít độc hại, người ta thường rắc chất bột nào sau đây lên chỗ thủy ngân?
+\choice
+{Than đá}
+{Đá vôi}
+{Muối ăn}
+{\True Sulfur}
+\loigiai{
+Sulfur (S) phản ứng trực tiếp với thủy ngân ngay ở nhiệt độ thường tạo thành thủy ngân(II) sulfide không bay hơi và dễ thu gom: Hg(l) + S(s) $\to$ HgS(s).\\
+\textbf{Chọn D.}
+}
+\end{ex}
+
+\begin{ex}
+Trong các hợp chất sau đây, chất nào là hợp chất hữu cơ?
+\choice
+{CO\textsubscript{2}}
+{\True CH\textsubscript{3}COONa}
+{Na\textsubscript{2}CO\textsubscript{3}}
+{Al\textsubscript{4}C\textsubscript{3}}
+\loigiai{
+Hợp chất hữu cơ là hợp chất của carbon (trừ các oxide của carbon, muối carbonate, cyanide, carbide,...). Do đó CH\textsubscript{3}COONa là hợp chất hữu cơ; CO\textsubscript{2}, Na\textsubscript{2}CO\textsubscript{3}, Al\textsubscript{4}C\textsubscript{3} là hợp chất vô cơ.\\
+\textbf{Chọn B.}
+}
+\end{ex}
+
+\begin{ex}
+Phổ hồng ngoại (IR) của hợp chất hữu cơ X (chứa C, H, O) xuất hiện tín hiệu hấp thụ mạnh, tù ở vùng 3350 cm\textsuperscript{-1} và không có tín hiệu hấp thụ đặc trưng ở vùng 1750 -- 1680 cm\textsuperscript{-1}. Nhóm chức có khả năng tồn tại trong phân tử X là
+\choice
+{\True nhóm --OH của alcohol}
+{nhóm --CHO của aldehyde}
+{nhóm --COOH của carboxylic acid}
+{nhóm >C=O của ketone}
+\loigiai{
+Tín hiệu hấp thụ mạnh, tù ở vùng 3600 -- 3200 cm\textsuperscript{-1} đặc trưng cho liên kết O--H (nhóm --OH của alcohol). Việc không có tín hiệu hấp thụ mạnh ở vùng 1750 -- 1680 cm\textsuperscript{-1} chứng tỏ không có liên kết C=O (loại aldehyde, ketone, carboxylic acid).\\
+\textbf{Chọn A.}
+}
+\end{ex}
+
+\begin{ex}
+Phương pháp dùng dung môi lỏng hòa tan chất hữu cơ để tách chúng ra khỏi hỗn hợp rắn (như ngâm rượu thuốc, chiết tinh dầu từ thảo dược) là phương pháp
+\choice
+{chiết lỏng -- lỏng}
+{\True chiết lỏng -- rắn}
+{chưng cất phân đoạn}
+{sắc kí cột}
+\loigiai{
+Chiết lỏng -- rắn là phương pháp dùng dung môi lỏng thích hợp để hòa tan và tách các hợp chất hữu cơ ra khỏi mẫu chất rắn.\\
+\textbf{Chọn B.}
+}
+\end{ex}
+
+\begin{ex}
+Glucose là hợp chất hữu cơ có công thức phân tử C\textsubscript{6}H\textsubscript{12}O\textsubscript{6}. Công thức đơn giản nhất của glucose là
+\choice
+{C\textsubscript{2}H\textsubscript{4}O\textsubscript{2}}
+{\True CH\textsubscript{2}O}
+{C\textsubscript{3}H\textsubscript{6}O\textsubscript{3}}
+{CHO}
+\loigiai{
+Chia các chỉ số của C\textsubscript{6}H\textsubscript{12}O\textsubscript{6} cho ước chung lớn nhất là 6, thu được tỉ lệ tối giản C : H : O = 1 : 2 : 1, nên công thức đơn giản nhất là CH\textsubscript{2}O.\\
+\textbf{Chọn B.}
+}
+\end{ex}
+
+\begin{ex}
+Alkane là những hydrocarbon no, mạch hở có công thức chung là
+\choice
+{\True C\textsubscript{n}H\textsubscript{2n+2} (n $\ge$ 1)}
+{C\textsubscript{n}H\textsubscript{2n} (n $\ge$ 2)}
+{C\textsubscript{n}H\textsubscript{2n-2} (n $\ge$ 2)}
+{C\textsubscript{n}H\textsubscript{2n-6} (n $\ge$ 6)}
+\loigiai{
+Alkane là hydrocarbon no, mạch hở, trong phân tử chỉ chứa liên kết đơn ($\sigma$), có công thức phân tử chung là C\textsubscript{n}H\textsubscript{2n+2} (với n $\ge$ 1).\\
+\textbf{Chọn A.}
+}
+\end{ex}
+
+\begin{ex}
+Một alkane X có phần trăm khối lượng carbon bằng 82,76\%. Công thức phân tử của X là
+\choice
+{C\textsubscript{2}H\textsubscript{6}}
+{C\textsubscript{3}H\textsubscript{8}}
+{\True C\textsubscript{4}H\textsubscript{10}}
+{C\textsubscript{5}H\textsubscript{12}}
+\loigiai{
+Gọi công thức của alkane X là C\textsubscript{n}H\textsubscript{2n+2} (n $\ge$ 1).\\
+Ta có: \%m\textsubscript{C} = (12n / (14n + 2)) $\times$ 100\% = 82,76\% $\Rightarrow$ 12n = 0,8276 $\times$ (14n + 2) $\Rightarrow$ 0,4136n = 1,6552 $\Rightarrow$ n = 4.\\
+Vậy công thức phân tử của X là C\textsubscript{4}H\textsubscript{10}.\\
+\textbf{Chọn C.}
+}
+\end{ex}
+
+\vspace{6pt}
+\noindent
+{\color{mainGreen}\textbf{PHẦN II. Câu trắc nghiệm đúng sai (2,0 điểm).}}\\
+\textit{\small Thí sinh trả lời từ câu 13 đến câu 14. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai (0,25 điểm/ý).}
+\vspace{2pt}
+
+\begin{ex}
+Cho các phát biểu về đơn chất nitrogen, ammonia, hợp chất của nitrogen với oxygen và sulfur dioxide:
+\choiceTF
+{\True Ở điều kiện thường, đơn chất nitrogen (N\textsubscript{2}) khá trơ về mặt hóa học do trong phân tử có liên kết ba N$\equiv$N rất bền vững}
+{\True Phân tử ammonia (NH\textsubscript{3}) có cấu trúc hình chóp tam giác, tan rất nhiều trong nước tạo dung dịch có môi trường base}
+{Khí nitrogen dioxide (NO\textsubscript{2}) là chất khí không màu, không mùi và nhẹ hơn không khí}
+{\True Khi sục khí SO\textsubscript{2} vào dung dịch nước bromine, màu vàng nâu của nước bromine bị nhạt dần do SO\textsubscript{2} thể hiện tính khử}
+\loigiai{
+- Ý a) Đúng: Liên kết ba N$\equiv$N có năng lượng liên kết rất lớn (945 kJ/mol) nên N\textsubscript{2} rất trơ ở điều kiện thường.\\
+- Ý b) Đúng: NH\textsubscript{3} có cấu trúc chóp tam giác, tạo được liên kết hydrogen với nước nên tan rất tốt và thể hiện tính base yếu (NH\textsubscript{3} + H\textsubscript{2}O $\rightleftharpoons$ NH\textsubscript{4}\textsuperscript{+} + OH\textsuperscript{-}).\\
+- Ý c) Sai: NO\textsubscript{2} là khí có màu nâu đỏ, mùi xốc, rất độc và nặng hơn không khí (M = 46 > 29).\\
+- Ý d) Đúng: SO\textsubscript{2} khử Br\textsubscript{2} theo phản ứng: SO\textsubscript{2} + Br\textsubscript{2} + 2H\textsubscript{2}O $\to$ H\textsubscript{2}SO\textsubscript{4} + 2HBr (số oxi hóa của S tăng từ +4 lên +6).
+}
+\end{ex}
+
+\begin{ex}
+Cho các nhận định về hợp chất hữu cơ, phương pháp tách biệt -- tinh chế và công thức phân tử hợp chất hữu cơ:
+\choiceTF
+{\True Trong phân tử hợp chất hữu cơ, liên kết hóa học giữa các nguyên tử chủ yếu là liên kết cộng hóa trị}
+{Các hợp chất hữu cơ thường có nhiệt độ nóng chảy, nhiệt độ sôi cao và tan rất tốt trong nước}
+{\True Để tách tinh dầu sả (không tan trong nước, nhẹ hơn nước) ra khỏi hỗn hợp lỏng với nước sau khi chưng cất lôi cuốn hơi nước, người ta sử dụng phễu chiết}
+{\True Hai hợp chất hữu cơ khác nhau có thể có cùng công thức đơn giản nhất nhưng khác công thức phân tử, ví dụ như C\textsubscript{2}H\textsubscript{4} và C\textsubscript{3}H\textsubscript{6}}
+\loigiai{
+- Ý a) Đúng: Đặc điểm chung của hợp chất hữu cơ là liên kết cộng hóa trị chiếm ưu thế.\\
+- Ý b) Sai: Đa số hợp chất hữu cơ có nhiệt độ nóng chảy, nhiệt độ sôi thấp, dễ bay hơi, thường không tan hoặc ít tan trong nước nhưng tan nhiều trong dung môi hữu cơ.\\
+- Ý c) Đúng: Tinh dầu sả và nước là hai chất lỏng không trộn lẫn vào nhau, tách thành hai lớp riêng biệt nên dùng phương pháp chiết lỏng -- lỏng bằng phễu chiết.\\
+- Ý d) Đúng: Cả C\textsubscript{2}H\textsubscript{4} và C\textsubscript{3}H\textsubscript{6} đều có chung công thức đơn giản nhất là CH\textsubscript{2} nhưng công thức phân tử khác nhau.
+}
+\end{ex}
+
+\vspace{6pt}
+\noindent
+{\color{mainGreen}\textbf{PHẦN III. Câu trắc nghiệm yêu cầu trả lời ngắn (2,0 điểm).}}\\
+\textit{\small Thí sinh trả lời từ câu 15 đến câu 18. Mỗi câu trả lời đúng được 0,5 điểm.}
+\vspace{2pt}
+
+\begin{ex}
+Trộn 100 mL dung dịch HCl 0,15 M với 100 mL dung dịch NaOH 0,05 M, thu được 200 mL dung dịch X. Tính giá trị pH của dung dịch X ở 25 $^\circ$C (làm tròn kết quả đến hàng phần mười).
+\loigiai{
+n\textsubscript{H+} = 0,1 $\times$ 0,15 = 0,015 mol; n\textsubscript{OH-} = 0,1 $\times$ 0,05 = 0,005 mol.\\
+Phản ứng trung hòa: H\textsuperscript{+} + OH\textsuperscript{-} $\to$ H\textsubscript{2}O.\\
+Số mol H\textsuperscript{+} dư = 0,015 -- 0,005 = 0,010 mol.\\
+Nồng độ [H\textsuperscript{+}] = 0,010 / 0,200 = 0,05 M.\\
+Giá trị pH = --log(0,05) $\approx$ 1,301 $\approx$ 1,3.\\
+\textbf{\color{hfRed}Đáp số chuẩn: 1,3}
+}
+\end{ex}
+
+\begin{ex}
+Cho các quá trình thực tiễn sau: (1) Nấu rượu gạo thủ công; (2) Sản xuất đường cát từ nước mía; (3) Ngâm củ nghệ với ethanol nóng để tách lấy curcumin; (4) Tách các sắc tố trong lá cây bằng cột nhồi silica gel. Có bao nhiêu quá trình sử dụng phương pháp chiết?
+\loigiai{
+Phân loại từng quá trình:\\
+(1) Nấu rượu gạo: phương pháp chưng cất.\\
+(2) Làm đường cát từ nước mía: phương pháp kết tinh.\\
+(3) Ngâm củ nghệ với ethanol nóng: phương pháp chiết (chiết lỏng -- rắn).\\
+(4) Tách sắc tố lá cây bằng cột silica gel: phương pháp sắc kí cột.\\
+Vậy có 1 quá trình sử dụng phương pháp chiết.\\
+\textbf{\color{hfRed}Đáp số chuẩn: 1}
+}
+\end{ex}
+
+\begin{ex}
+Hợp chất hữu cơ X (có trong giấm ăn) có công thức đơn giản nhất là CH\textsubscript{2}O. Trên phổ khối lượng (MS) của X xuất hiện peak ion phân tử [M\textsuperscript{+}] có giá trị m/z = 60. Số nguyên tử hydrogen trong một phân tử X là bao nhiêu?
+\loigiai{
+Công thức phân tử của X có dạng (CH\textsubscript{2}O)\textsubscript{n}. Từ phổ MS, phân tử khối M\textsubscript{X} = 60.\\
+Ta có: (12 + 2 + 16) $\times$ n = 60 $\Rightarrow$ 30n = 60 $\Rightarrow$ n = 2.\\
+Công thức phân tử của X là C\textsubscript{2}H\textsubscript{4}O\textsubscript{2}. Vậy số nguyên tử hydrogen trong một phân tử X là 4.\\
+\textbf{\color{hfRed}Đáp số chuẩn: 4}
+}
+\end{ex}
+
+\begin{ex}
+Khi cho 2,2-dimethylbutane phản ứng thế với khí chlorine (có chiếu sáng, tỉ lệ mol 1 : 1), thu được tối đa bao nhiêu dẫn xuất monochloro là đồng phân cấu tạo của nhau?
+\loigiai{
+Công thức cấu tạo của 2,2-dimethylbutane là: (CH\textsubscript{3})\textsubscript{3}C--CH\textsubscript{2}--CH\textsubscript{3}.\\
+Phân tử có 3 vị trí nguyên tử hydrogen không tương đương về mặt đối xứng:\\
+(1) Ba nhóm --CH\textsubscript{3} gắn vào C số 2 (tương đương nhau);\\
+(2) Nhóm --CH\textsubscript{2}-- ở vị trí C số 3;\\
+(3) Nhóm --CH\textsubscript{3} ở vị trí C số 4.\\
+Do đó phản ứng thế chlorine (tỉ lệ 1 : 1) tạo tối đa 3 dẫn xuất monochloro khác nhau.\\
+\textbf{\color{hfRed}Đáp số chuẩn: 3}
+}
+\end{ex}
+
+\vspace{6pt}
+\noindent
+{\color{mainGreen}\textbf{PHẦN IV. Tự luận (3,0 điểm).}}\\
+\textit{\small Thí sinh trình bày lời giải chi tiết từ câu 19 đến câu 21 (1,0 điểm/câu).}
+\vspace{3pt}
+
+\noindent\textbf{Câu 19 (1,0 điểm).} Trong công nghiệp, sulfuric acid được sản xuất theo phương pháp tiếp xúc đi từ nguyên liệu chính là quặng pyrite sắt (chứa 80\% FeS\textsubscript{2} về khối lượng, phần còn lại là tạp chất trơ không chứa sulfur).\\
+\hspace*{12pt}a) Viết các phương trình hóa học chính của quá trình sản xuất H\textsubscript{2}SO\textsubscript{4} từ FeS\textsubscript{2} (ghi rõ điều kiện phản ứng nếu có).\\
+\hspace*{12pt}b) Từ 1,5 tấn quặng pyrite sắt nói trên, với hiệu suất của cả quá trình đạt 80\%, hãy tính khối lượng (tấn) dung dịch H\textsubscript{2}SO\textsubscript{4} 98\% thu được.
+
+\begin{tcolorbox}[colback=blue!3,colframe=solBlue!75,left=6pt,right=6pt,top=4pt,bottom=4pt,boxrule=0.6pt]
+\textbf{\color{solBlue}Lời giải chi tiết:}\\[2pt]
+a) Các phương trình hóa học chính (0,5 điểm):\\
+\hspace*{12pt}(1) 4FeS\textsubscript{2}(s) + 11O\textsubscript{2}(g) ---(t$^\circ$)$\to$ 2Fe\textsubscript{2}O\textsubscript{3}(s) + 8SO\textsubscript{2}(g)\\
+\hspace*{12pt}(2) 2SO\textsubscript{2}(g) + O\textsubscript{2}(g) $\rightleftharpoons$(V\textsubscript{2}O\textsubscript{5}, 450 $^\circ$C) 2SO\textsubscript{3}(g)\\
+\hspace*{12pt}(3) H\textsubscript{2}SO\textsubscript{4}(l) + nSO\textsubscript{3}(g) $\to$ H\textsubscript{2}SO\textsubscript{4}.nSO\textsubscript{3}(l) (oleum)\\
+\hspace*{12pt}(4) H\textsubscript{2}SO\textsubscript{4}.nSO\textsubscript{3}(l) + nH\textsubscript{2}O(l) $\to$ (n + 1)H\textsubscript{2}SO\textsubscript{4}(aq)\\
+\hspace*{12pt}(Hoặc học sinh viết gộp giai đoạn hấp thụ: SO\textsubscript{3} + H\textsubscript{2}O $\to$ H\textsubscript{2}SO\textsubscript{4} theo sơ đồ bảo toàn S vẫn cho đủ điểm bước tính).\\
+b) Tính khối lượng dung dịch H\textsubscript{2}SO\textsubscript{4} 98\% (0,5 điểm):\\
+- Khối lượng FeS\textsubscript{2} nguyên chất trong 1,5 tấn quặng: m\textsubscript{FeS2} = 1,5 $\times$ 80\% = 1,2 (tấn).\\
+- Theo bảo toàn nguyên tố S: FeS\textsubscript{2} (120) $\to$ 2H\textsubscript{2}SO\textsubscript{4} (2 $\times$ 98 = 196).\\
+- Khối lượng H\textsubscript{2}SO\textsubscript{4} nguyên chất thu được (H = 80\%):\\
+\hspace*{12pt}m\textsubscript{H2SO4} = (1,2 / 120) $\times$ 196 $\times$ 80\% = 1,568 (tấn).\\
+- Khối lượng dung dịch H\textsubscript{2}SO\textsubscript{4} 98\% thu được:\\
+\hspace*{12pt}m\textsubscript{dd} = (1,568 $\times$ 100) / 98 = 1,6 (tấn).
+\end{tcolorbox}
+
+\noindent\textbf{Câu 20 (1,0 điểm).} Cho hợp chất hữu cơ X có công thức phân tử là C\textsubscript{3}H\textsubscript{8}O.\\
+\hspace*{12pt}a) Viết tất cả các công thức cấu tạo thu gọn (các đồng phân cấu tạo) ứng với công thức phân tử C\textsubscript{3}H\textsubscript{8}O.\\
+\hspace*{12pt}b) Chỉ rõ loại nhóm chức có trong từng đồng phân và phân loại cặp đồng phân vị trí nhóm chức, cặp đồng phân loại nhóm chức trong các chất vừa viết.
+
+\begin{tcolorbox}[colback=blue!3,colframe=solBlue!75,left=6pt,right=6pt,top=4pt,bottom=4pt,boxrule=0.6pt]
+\textbf{\color{solBlue}Lời giải chi tiết:}\\[2pt]
+a) Các đồng phân cấu tạo của C\textsubscript{3}H\textsubscript{8}O gồm 3 chất (0,5 điểm):\\
+\hspace*{12pt}(1) CH\textsubscript{3}--CH\textsubscript{2}--CH\textsubscript{2}--OH\\
+\hspace*{12pt}(2) CH\textsubscript{3}--CH(OH)--CH\textsubscript{3}\\
+\hspace*{12pt}(3) CH\textsubscript{3}--O--CH\textsubscript{2}--CH\textsubscript{3}\\
+b) Phân loại nhóm chức và loại đồng phân (0,5 điểm):\\
+- Chất (1) và (2) chứa nhóm chức alcohol (--OH); chất (3) chứa nhóm chức ether (--O--).\\
+- Cặp (1) và (2) là đồng phân vị trí nhóm chức (vị trí nhóm --OH khác nhau trên mạch carbon).\\
+- Cặp (1) với (3) và cặp (2) với (3) là đồng phân loại nhóm chức.
+\end{tcolorbox}
+
+\noindent\textbf{Câu 21 (1,0 điểm).} Một bình gas dân dụng chứa 10,2 kg hỗn hợp khí hóa lỏng (LPG) gồm propane (C\textsubscript{3}H\textsubscript{8}) và butane (C\textsubscript{4}H\textsubscript{10}) với tỉ lệ số mol là 1 : 1. Biết khi đốt cháy hoàn toàn 1 mol C\textsubscript{3}H\textsubscript{8} tỏa ra 2220 kJ nhiệt và 1 mol C\textsubscript{4}H\textsubscript{10} tỏa ra 2874 kJ nhiệt.\\
+\hspace*{12pt}a) Viết phương trình hóa học của phản ứng đốt cháy hoàn toàn propane và butane.\\
+\hspace*{12pt}b) Tính tổng nhiệt lượng tỏa ra khi đốt cháy hoàn toàn bình gas trên. Nếu trung bình mỗi ngày một hộ gia đình cần dùng 10 000 kJ nhiệt để đun nấu và hiệu suất hấp thụ nhiệt của bếp gas là 80\%, hỏi sau bao nhiêu ngày hộ gia đình đó dùng hết bình gas này (làm tròn đến hàng đơn vị)?
+
+\begin{tcolorbox}[colback=blue!3,colframe=solBlue!75,left=6pt,right=6pt,top=4pt,bottom=4pt,boxrule=0.6pt]
+\textbf{\color{solBlue}Lời giải chi tiết:}\\[2pt]
+a) Phương trình hóa học đốt cháy hoàn toàn (0,25 điểm):\\
+\hspace*{12pt}C\textsubscript{3}H\textsubscript{8}(g) + 5O\textsubscript{2}(g) ---(t$^\circ$)$\to$ 3CO\textsubscript{2}(g) + 4H\textsubscript{2}O(g)\\
+\hspace*{12pt}C\textsubscript{4}H\textsubscript{10}(g) + 13/2 O\textsubscript{2}(g) ---(t$^\circ$)$\to$ 4CO\textsubscript{2}(g) + 5H\textsubscript{2}O(g)\\
+b) Tính nhiệt lượng và số ngày sử dụng (0,75 điểm):\\
+- Đặt số mol của C\textsubscript{3}H\textsubscript{8} và C\textsubscript{4}H\textsubscript{10} đều bằng x (mol).\\
+- Ta có: 44x + 58x = 10 200 (g) $\Rightarrow$ 102x = 10 200 $\Rightarrow$ x = 100 (mol).\\
+- Tổng nhiệt lượng tỏa ra khi đốt cháy hoàn toàn bình gas:\\
+\hspace*{12pt}Q\textsubscript{tỏa} = 100 $\times$ 2220 + 100 $\times$ 2874 = 509 400 (kJ).\\
+- Nhiệt lượng có ích hộ gia đình hấp thụ được (H = 80\%):\\
+\hspace*{12pt}Q\textsubscript{có ích} = 509 400 $\times$ 80\% = 407 520 (kJ).\\
+- Số ngày sử dụng hết bình gas: 407 520 / 10 000 = 40,752 $\approx$ 41 (ngày).
+\end{tcolorbox}
+
+\vspace{6pt}
+\begin{center}
+\rule[0.5ex]{2.2cm}{0.6pt}\;\;\textbf{HẾT}\;\;\rule[0.5ex]{2.2cm}{0.6pt}
+\end{center}
+
+\newpage
+\begin{center}
+{\large\textbf{\color{hfRed}BẢNG ĐÁP ÁN \& BIỂU ĐIỂM TỔNG HỢP (ĐỀ SỐ 01 -- MÃ ĐỀ 111)}}
+\end{center}
+
+\vspace{3pt}
+\noindent
+\textbf{\color{mainGreen}1. Phần I: Trắc nghiệm nhiều phương án lựa chọn (3,0 điểm -- 0,25 đ/câu)}
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\setlength{\tabcolsep}{6pt}
+\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|c|c|c|}
+\hline
+\rowcolor{tableGreen}
+\textbf{Câu} & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} & \textbf{7} & \textbf{8} & \textbf{9} & \textbf{10} & \textbf{11} & \textbf{12} \\
+\hline
+\textbf{Đ/A} & \textbf{\color{hfRed}A} & \textbf{\color{hfRed}C} & \textbf{\color{hfRed}D} & \textbf{\color{hfRed}B} & \textbf{\color{hfRed}C} & \textbf{\color{hfRed}D} & \textbf{\color{hfRed}B} & \textbf{\color{hfRed}A} & \textbf{\color{hfRed}B} & \textbf{\color{hfRed}B} & \textbf{\color{hfRed}A} & \textbf{\color{hfRed}C} \\
+\hline
+\end{tabular}
+\end{center}
+
+\vspace{4pt}
+\noindent
+\textbf{\color{mainGreen}2. Phần II: Trắc nghiệm Đúng / Sai (2,0 điểm -- 0,25 đ/ý)}
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{|c|p{7.8cm}|c|c|c|c|}
+\hline
+\rowcolor{tableGreen}
+\textbf{Câu} & \textbf{Chủ đề} & \textbf{Ý a)} & \textbf{Ý b)} & \textbf{Ý c)} & \textbf{Ý d)} \\
+\hline
+\textbf{Câu 13} & Chủ đề 2: Nitrogen -- Sulfur & \textbf{\color{hfRed}Đ} & \textbf{\color{hfRed}Đ} & \textbf{\color{gray}S} & \textbf{\color{hfRed}Đ} \\ \hline
+\textbf{Câu 14} & Chủ đề 3: Đại cương về hóa học hữu cơ & \textbf{\color{hfRed}Đ} & \textbf{\color{gray}S} & \textbf{\color{hfRed}Đ} & \textbf{\color{hfRed}Đ} \\ \hline
+\end{tabular}
+\end{center}
+
+\vspace{4pt}
+\noindent
+\textbf{\color{mainGreen}3. Phần III: Trắc nghiệm Trả lời ngắn (2,0 điểm -- 0,5 đ/câu)}
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\setlength{\tabcolsep}{10pt}
+\begin{tabular}{|c|c|c|c|c|}
+\hline
+\rowcolor{tableGreen}
+\textbf{Câu} & \textbf{Câu 15} & \textbf{Câu 16} & \textbf{Câu 17} & \textbf{Câu 18} \\
+\hline
+\textbf{Đáp án} & \textbf{\color{hfRed}1,3} & \textbf{\color{hfRed}1} & \textbf{\color{hfRed}4} & \textbf{\color{hfRed}3} \\
+\hline
+\end{tabular}
+\end{center}
+
+\vspace{4pt}
+\noindent
+\textbf{\color{mainGreen}4. Phần IV: Tóm tắt đáp số Tự luận (3,0 điểm -- 1,0 đ/câu)}
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{|c|c|p{12.2cm}|}
+\hline
+\rowcolor{tableGreen}
+\textbf{Câu} & \textbf{Điểm} & \textbf{Nội dung yêu cầu \& Đáp số cốt lõi} \\
+\hline
+\textbf{Câu 19} & 1,0 đ & Viết đúng 4 PTHH tiếp xúc (0,5 đ); m(dd H\textsubscript{2}SO\textsubscript{4} 98\%) = 1,6 tấn (0,5 đ). \\ \hline
+\textbf{Câu 20} & 1,0 đ & Viết đúng 3 CTCT C\textsubscript{3}H\textsubscript{8}O (0,5 đ); xác định đúng nhóm chức --OH, --O-- và loại đồng phân (0,5 đ). \\ \hline
+\textbf{Câu 21} & 1,0 đ & 2 PTHH đốt cháy (0,25 đ); Q\textsubscript{tỏa} = 509 400 kJ (0,5 đ); thời gian $\approx$ 41 ngày (0,25 đ). \\ \hline
+\end{tabular}
+\end{center}
+
+\end{document}
