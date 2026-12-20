@@ -4,7 +4,7 @@ Curate 200 verified, deduplicated, clean 4-choice MCQs from folder
 '10. Hóa 12 Cuối Kì 1 Năm 2025-2026 (Thầy Dũng)' and generate
 Azota-ready Word document (.docx).
 """
-import os, re, sys, json, unicodedata
+import os, re, sys, json, random, unicodedata
 from collections import Counter
 import docx
 from docx.shared import Cm, Pt, RGBColor
@@ -18,7 +18,7 @@ POOL2 = r'C:\Users\Admin\.gemini\antigravity\brain\269f9588-3ff3-40c2-b82f-63afa
 OUT_JSON = r'C:\Users\Admin\.gemini\antigravity\brain\269f9588-3ff3-40c2-b82f-63afa6e3a2a6\scratch\selected_200.json'
 OUT_AUDIT = r'C:\Users\Admin\.gemini\antigravity\brain\269f9588-3ff3-40c2-b82f-63afa6e3a2a6\scratch\selected_200_audit.txt'
 
-OUT_DOCX = r'c:\Antigravity_Thanh\San_Pham\200_Cau_Trac_Nghiem_CK1_Hoa_12_Azota.docx'
+OUT_DOCX = r'c:\Antigravity_Thanh\San_Pham\200_Cau_Trac_Nghiem_CK1_Hoa_12_Azota_XaoDeuChuong.docx'
 COLOR_AZOTA_BLUE = RGBColor(0, 0, 255)
 
 # Sources excluded due to mismatched answer tables or duplicate exam
@@ -248,16 +248,18 @@ def is_near_duplicate(q_new, existing_list):
 
 
 def classify_chapter(q):
-    txt = (q['stem'] + ' ' + ' '.join(q['opts'].values())).lower()
+    # Classify using stem + correct answer only (not distractors!) for high precision
+    txt = (q['stem'] + ' ' + q['opts'][q['answer']]).lower()
     txt_plain = re.sub(r'[~^]', '', txt)
     if re.search(r'(điện cực|pin |galvani|điện phân|cathode|anode|cầu muối|tính khử|tính oxi h|dãy điện h|mạng tinh thể|liên kết kim loại|cặp oxi h|fecl3|đinh sắt)', txt_plain):
         return (5, 'Pin điện và Điện phân')
-    if re.search(r'(polymer|polystyrene|polyethylene|polypropylene|poly\(|tơ |cao su|chất dẻo|keo dán|composite|trùng hợp|trùng ngưng|nylon|visco|nitron|pvc|lưu hóa|lưu hoá|monomer|mắt xích)', txt_plain):
-        return (4, 'Polymer')
-    if re.search(r'(amine|aniline|amino acid|aminoacid|glycine|alanine|valine|lysine|glutamic|peptide|protein|enzyme|albumin|lòng trắng trứng|biuret|riêu cua|quỳ tím|lưỡng tính|oxytocin|điện di|h2nch2cooh|nh2-ch2-cooh|gly-ala)', txt_plain):
+    if re.search(r'(sự điện di|amino acid|aminoacid|amine|aniline|glycine|alanine|valine|lysine|glutamic|peptide|protein|enzyme|albumin|lòng trắng trứng|biuret|riêu cua|quỳ tím|lưỡng tính|oxytocin|h2nch2cooh|nh2-ch2-cooh|gly-ala|mùi tanh)', txt_plain):
         return (3, 'Hợp chất chứa Nitrogen')
-    if re.search(r'(glucose|fructose|saccharose|maltose|tinh bột|cellulose|carbohydrate|monosaccharide|disaccharide|polysaccharide|amylose|amylopectin|tráng bạc|tráng gương|tollens|iodine|schweizer|mùn cưa|quả nho|mật ong|cây mía)', txt_plain):
-        return (2, 'Carbohydrate')
+    if re.search(r'(glucose|fructose|saccharose|maltose|tinh bột|cellulose|carbohydrate|monosaccharide|disaccharide|polysaccharide|amylose|amylopectin|tráng bạc|tráng gương|tollens|iodine|schweizer|mùn cưa|quả nho|mật ong|cây mía|khoai tây|sợi bông)', txt_plain):
+        if not re.search(r'(cắt mạch polymer|polymer thiên nhiên nào|không thuộc loại polymer)', txt_plain):
+            return (2, 'Carbohydrate')
+    if re.search(r'(polymer|polystyrene|polyethylene|polypropylene|poly\(|tơ |cao su|chất dẻo|keo dán|composite|trùng hợp|trùng ngưng|nylon|visco|nitron|pvc|lưu hóa|lưu hoá|monomer|mắt xích|đàn hồi)', txt_plain):
+        return (4, 'Polymer')
     return (1, 'Ester – Lipid')
 
 
@@ -420,10 +422,24 @@ def main():
         by_ch[largest_cid].pop()
         excess -= 1
 
+    # Shuffle within each chapter (deterministic seed) so difficulty & sources are mixed evenly
+    rng = random.Random(20261220)
     for cid in range(1, 6):
-        selected.extend(by_ch[cid])
+        rng.shuffle(by_ch[cid])
+
+    # Interleave evenly in round-robin order: Ch1 -> Ch2 -> Ch3 -> Ch4 -> Ch5 -> Ch1 -> ...
+    queues = {cid: list(by_ch[cid]) for cid in range(1, 6)}
+    while any(queues.values()):
+        for cid in range(1, 6):
+            if queues[cid]:
+                selected.append(queues[cid].pop(0))
 
     assert len(selected) == 200, f"Expected 200, got {len(selected)}"
+    # Verify adjacent chapters
+    same_adj = sum(1 for i in range(len(selected) - 1) if selected[i]['ch_id'] == selected[i + 1]['ch_id'])
+    print(f"\nInterleaved order (first 25): {[q['ch_id'] for q in selected[:25]]}")
+    print(f"Interleaved order (last 25) : {[q['ch_id'] for q in selected[-25:]]}")
+    print(f"Consecutive same-chapter pairs: {same_adj}")
     print("\nSelected 200 chapter distribution:")
     for cid in range(1, 6):
         print(f"  Ch{cid} ({by_ch[cid][0]['ch_name'] if by_ch[cid] else ''}): {len(by_ch[cid])}")
