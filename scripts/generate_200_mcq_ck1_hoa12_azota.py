@@ -253,13 +253,14 @@ def classify_chapter(q):
     txt_plain = re.sub(r'[~^]', '', txt)
     if re.search(r'(điện cực|pin |galvani|điện phân|cathode|anode|cầu muối|tính khử|tính oxi h|dãy điện h|mạng tinh thể|liên kết kim loại|cặp oxi h|fecl3|đinh sắt)', txt_plain):
         return (5, 'Pin điện và Điện phân')
-    if re.search(r'(sự điện di|amino acid|aminoacid|amine|aniline|glycine|alanine|valine|lysine|glutamic|peptide|protein|enzyme|albumin|lòng trắng trứng|biuret|riêu cua|quỳ tím|lưỡng tính|oxytocin|h2nch2cooh|nh2-ch2-cooh|gly-ala|mùi tanh)', txt_plain):
+    if re.search(r'(cắt mạch polymer|tăng mạch polymer|giữ nguyên mạch polymer|polymer thiên nhiên nào|không thuộc loại polymer|polymer|polystyrene|polyethylene|polypropylene|poly\(|tơ |cao su|chất dẻo|keo dán|composite|trùng hợp|trùng ngưng|nylon|visco|nitron|pvc|lưu hóa|lưu hoá|monomer|mắt xích|đàn hồi)', txt_plain):
+        # Except protein defined as "hợp chất cao phân tử" or starch iodine question
+        if not re.search(r'(chuỗi polypeptide|màu xanh tím)', txt_plain):
+            return (4, 'Polymer')
+    if re.search(r'(sự điện di|amino acid|aminoacid|aminoacetic|amine|aniline|glycine|alanine|valine|lysine|glutamic|peptide|protein|enzyme|albumin|lòng trắng trứng|biuret|riêu cua|quỳ tím|lưỡng tính|oxytocin|h2n-?ch2-?cooh|nh2-?ch2-?cooh|gly-ala|mùi tanh)', txt_plain):
         return (3, 'Hợp chất chứa Nitrogen')
     if re.search(r'(glucose|fructose|saccharose|maltose|tinh bột|cellulose|carbohydrate|monosaccharide|disaccharide|polysaccharide|amylose|amylopectin|tráng bạc|tráng gương|tollens|iodine|schweizer|mùn cưa|quả nho|mật ong|cây mía|khoai tây|sợi bông)', txt_plain):
-        if not re.search(r'(cắt mạch polymer|polymer thiên nhiên nào|không thuộc loại polymer)', txt_plain):
-            return (2, 'Carbohydrate')
-    if re.search(r'(polymer|polystyrene|polyethylene|polypropylene|poly\(|tơ |cao su|chất dẻo|keo dán|composite|trùng hợp|trùng ngưng|nylon|visco|nitron|pvc|lưu hóa|lưu hoá|monomer|mắt xích|đàn hồi)', txt_plain):
-        return (4, 'Polymer')
+        return (2, 'Carbohydrate')
     return (1, 'Ester – Lipid')
 
 
