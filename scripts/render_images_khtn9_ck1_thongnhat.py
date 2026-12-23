@@ -141,7 +141,7 @@ TIKZ_CODON_POLY = r"""
     1.4/A/A/A/Lysine/cBlue/cBlueBg,
     4.2/U/A/U/Tyrosine/cGreen/cGreenBg,
     7.0/G/G/U/Glycine/cOrange/cOrangeBg,
-    9.8/C/G/U/Arginine/cPurple/cPurpleBg
+    9.8/C/G/U/Arginine/cPurple/cPurpleBg%
   } {
     \draw[\col, line width=1.3pt] (\x-0.55, 2.2) -- (\x-0.55, 1.72) node[below=-1pt, font=\bfseries\small, text=black] {\bA};
     \draw[\col, line width=1.3pt] (\x,      2.2) -- (\x,      1.72) node[below=-1pt, font=\bfseries\small, text=black] {\bB};
