@@ -711,7 +711,7 @@ PART1_QUESTIONS = [
         "stem": (
             "Cho các phát biểu sau về liên kết hóa học:\n"
             "(1) Liên kết σ được tạo thành do sự xen phủ trục, thường bền vững hơn liên kết π được tạo thành do sự xen phủ bên.\n"
-            "(2) Giữa hai nguyên tử cùng loại, khi bậc liên kết tăng (từ đơn đến đôi, ba) thì độ dài liên kết giảm và năng lượng liên kết tăng.\n"
+            "(2) Giữa hai nguyên tử cùng loại, khi số lượng liên kết tăng (từ đơn đến đôi, ba) thì độ dài liên kết giảm và năng lượng liên kết tăng.\n"
             "(3) Trong phân tử CO~2~ có 2 liên kết σ và 2 liên kết π.\n"
             "(4) Hợp chất ion dẫn điện tốt ở trạng thái rắn do các ion trong mạng tinh thể chuyển động tự do.\n"
             "(5) Cặp electron dùng chung trong phân tử HCl bị lệch về phía nguyên tử chlorine.\n"
