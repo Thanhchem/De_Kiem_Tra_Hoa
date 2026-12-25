@@ -115,7 +115,7 @@ def build_title_block_clean(doc, is_teacher=False):
     p_note.paragraph_format.space_after = Pt(3)
     render_text_clean(
         p_note,
-        "(Cho biết nguyên tử khối: H = 1; Be = 9; C = 12; N = 14; O = 16; F = 19; Na = 23; Mg = 24; Al = 27; Si = 28; P = 31; S = 32; Cl = 35,5; K = 39; Ca = 40; Fe = 56; Cu = 64; Sr = 88; Ba = 137; Au = 196,97. Thể tích 1 mol khí ở đkc 25^o^C, 1 bar là 24,79 lít).",
+        "(Cho biết nguyên tử khối: H = 1; Be = 9; C = 12; N = 14; O = 16; F = 19; Na = 23; Mg = 24; Al = 27; Si = 28; P = 31; S = 32; Cl = 35,5; K = 39; Ca = 40; Fe = 56; Cu = 64; Sr = 88; Ba = 137. Thể tích 1 mol khí ở đkc 25^o^C, 1 bar là 24,79 lít).",
         base_size=9.5,
         base_italic=True,
     )
@@ -834,36 +834,33 @@ PART3_QUESTIONS = [
     {
         "ch": "C1",
         "stem": (
-            "Hợp chất ion A có công thức phân tử MX~2~ (M là kim loại, X là phi kim). Tổng số hạt cơ bản (proton, neutron, electron) trong một phân tử MX~2~ là 140, "
-            "trong đó số hạt mang điện nhiều hơn số hạt không mang điện là 44. Số khối của nguyên tử X lớn hơn số khối của nguyên tử M là 11. "
-            "Tổng số hạt cơ bản trong ion X^–^ nhiều hơn trong ion M^2+^ là 19 hạt. Xác định số hiệu nguyên tử (Z) của nguyên tố M."
+            "Nguyên tử của nguyên tố X có tổng số hạt cơ bản (proton, neutron, electron) là 58. "
+            "Biết trong nguyên tử X, số hạt mang điện nhiều hơn số hạt không mang điện là 18 hạt. "
+            "Tính số khối của nguyên tử X."
         ),
-        "answer": "12",
+        "answer": "39",
         "solution": (
-            "Gọi Z~M~, N~M~ và Z~X~, N~X~ lần lượt là số proton và số neutron của nguyên tử M và X.\n"
-            "• Tổng hạt và hiệu hạt trong MX~2~:\n"
-            "  (2Z~M~ + 4Z~X~) + (N~M~ + 2N~X~) = 140 và (2Z~M~ + 4Z~X~) – (N~M~ + 2N~X~) = 44\n"
-            "  ⇒ 2Z~M~ + 4Z~X~ = 92 ⇒ Z~M~ + 2Z~X~ = 46  (1).\n"
-            "• Số khối của X lớn hơn M là 11: (Z~X~ + N~X~) – (Z~M~ + N~M~) = 11  (2).\n"
-            "• Tổng hạt trong X^–^ nhiều hơn trong M^2+^ là 19:\n"
-            "  (2Z~X~ + N~X~ + 1) – (2Z~M~ + N~M~ – 2) = 19 ⇒ (2Z~X~ + N~X~) – (2Z~M~ + N~M~) = 16  (3).\n"
-            "• Lấy (3) trừ (2): Z~X~ – Z~M~ = 5  (4).\n"
-            "• Từ (1) và (4): 3Z~M~ + 10 = 46 ⇒ Z~M~ = 12 (Mg) và Z~X~ = 17 (Cl; hợp chất là MgCl~2~)."
+            "Gọi Z là số proton (= số electron) và N là số neutron trong nguyên tử X.\n"
+            "Theo đề bài ta có hệ phương trình:\n"
+            "• 2Z + N = 58\n"
+            "• 2Z – N = 18\n"
+            "Cộng hai phương trình: 4Z = 76 ⇒ Z = 19 (Potassium, K) ⇒ N = 58 – 2 × 19 = 20.\n"
+            "Số khối của nguyên tử X là: A = Z + N = 19 + 20 = 39."
         ),
     },
     {
         "ch": "C1",
         "stem": (
-            "Ở 20^o^C, khối lượng riêng của kim loại vàng (Au) là 19,32 g/cm^3^ và khối lượng mol nguyên tử là 196,97 g/mol. "
-            "Giả thiết trong tinh thể, các nguyên tử Au là những hình cầu chiếm 74% thể tích tinh thể, phần còn lại là khe rỗng. "
-            "Cho π = 3,1416 và số Avogadro N~A~ = 6,022.10^23^ mol^-1^. Tính bán kính nguyên tử của Au theo đơn vị picômét (pm), làm tròn kết quả đến hàng đơn vị."
+            "Trong tự nhiên, nguyên tố bạc (Ag) có hai đồng vị bền là ^107^Ag và ^109^Ag. "
+            "Biết nguyên tử khối trung bình của Ag là 107,87. "
+            "Tính thành phần phần trăm số nguyên tử của đồng vị ^107^Ag (làm tròn kết quả đến hàng phần mười)."
         ),
-        "answer": "144",
+        "answer": "56,5",
         "solution": (
-            "• Khối lượng của 1 nguyên tử Au: m~1nt~ = 196,97 / (6,022 × 10^23^) ≈ 3,27084 × 10^-22^ g.\n"
-            "• Thể tích tinh thể ứng với 1 nguyên tử Au: V~tt~ = m~1nt~ / D = (3,27084 × 10^-22^) / 19,32 ≈ 1,69298 × 10^-23^ cm^3^.\n"
-            "• Thể tích thực của 1 nguyên tử Au (chiếm 74%): V~1nt~ = 0,74 × V~tt~ ≈ 1,25281 × 10^-23^ cm^3^.\n"
-            "• Từ V~1nt~ = (4/3)πr^3^ ⇒ r = [(3 × 1,25281 × 10^-23^) / (4 × 3,1416)]^(1/3)^ ≈ 1,4408 × 10^-8^ cm = 144,08 pm ≈ 144 pm."
+            "Gọi x (%) là phần trăm số nguyên tử của đồng vị ^107^Ag ⇒ phần trăm số nguyên tử của ^109^Ag là (100 – x) (%).\n"
+            "Ta có phương trình nguyên tử khối trung bình:\n"
+            "[107x + 109(100 – x)] / 100 = 107,87\n"
+            "⇔ 10900 – 2x = 10787 ⇔ 2x = 113 ⇔ x = 56,5 (%)."
         ),
     },
     {
