@@ -866,16 +866,15 @@ PART3_QUESTIONS = [
     {
         "ch": "C1",
         "stem": (
-            "Trong tự nhiên, nguyên tố chlorine có hai đồng vị bền là ^35^Cl (chiếm 75,77% số nguyên tử) và ^37^Cl (chiếm 24,23% số nguyên tử). "
-            "Tính thành phần phần trăm về khối lượng của đồng vị ^35^Cl trong hợp chất potassium chlorate (KClO~3~), biết nguyên tử khối của K = 39 và O = 16 (làm tròn kết quả đến hàng phần mười)."
+            "Cho các nguyên tử có số hiệu nguyên tử sau: C (Z = 6), N (Z = 7), O (Z = 8), Na (Z = 11), Mg (Z = 12), Al (Z = 13), Cl (Z = 17). "
+            "Ở trạng thái cơ bản, có bao nhiêu nguyên tử trong dãy trên có 3 lớp electron?"
         ),
-        "answer": "21,7",
+        "answer": "4",
         "solution": (
-            "• Nguyên tử khối trung bình của Cl: A~tb~(Cl) = (35 × 75,77 + 37 × 24,23) / 100 = 35,4846.\n"
-            "• Phân tử khối trung bình của KClO~3~: M(KClO~3~) = 39 + 35,4846 + 3 × 16 = 122,4846.\n"
-            "• Xét 1 mol KClO~3~ có 1 mol nguyên tử Cl, trong đó có 0,7577 mol đồng vị ^35^Cl.\n"
-            "• Phần trăm khối lượng của đồng vị ^35^Cl trong KClO~3~:\n"
-            "  %m(^35^Cl) = (0,7577 × 35) / 122,4846 × 100% = 26,5195 / 122,4846 × 100% ≈ 21,65% ≈ 21,7%."
+            "Viết cấu hình electron của từng nguyên tử để xác định số lớp electron:\n"
+            "• 2 lớp electron: C (1s^2^2s^2^2p^2^), N (1s^2^2s^2^2p^3^), O (1s^2^2s^2^2p^4^).\n"
+            "• 3 lớp electron: Na ([Ne]3s^1^), Mg ([Ne]3s^2^), Al ([Ne]3s^2^3p^1^), Cl ([Ne]3s^2^3p^5^).\n"
+            "Vậy có 4 nguyên tử có 3 lớp electron."
         ),
     },
     {
