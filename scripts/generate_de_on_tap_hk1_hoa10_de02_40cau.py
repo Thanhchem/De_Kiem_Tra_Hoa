@@ -1000,13 +1000,11 @@ def generate_standard_docx(out_path, is_teacher=False):
 
 def generate_azota_docx(out_path):
     """
-    Xuất bản Word chuẩn nhập đề tự động vào AZOTA:
-    - Không có Header/Footer/khung tiêu đề rườm rà.
+    Xuất bản Word chuẩn nhập đề tự động vào AZOTA (gọn nhẹ, chỉ gạch chân đáp án đúng):
+    - Không có Header/Footer/khung tiêu đề, không kèm Lời giải.
     - Mở đầu bằng: PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn...
     - Mỗi câu: 'Câu X. ' in đậm màu xanh dương (#0000FF).
-    - Phương án A., B., C., D.: nhãn in đậm màu xanh dương (#0000FF),
-      riêng ĐÁP ÁN ĐÚNG ĐƯỢC GẠCH CHÂN nhãn (underline=True).
-    - Dưới mỗi câu có mục 'Lời giải:' để Azota tự động nhận diện lời giải chi tiết.
+    - Phương án A., B., C., D.: nhãn in đậm, chỉ GẠCH CHÂN nhãn đáp án đúng (underline=True).
     """
     doc = docx.Document()
     style = doc.styles["Normal"]
@@ -1032,7 +1030,7 @@ def generate_azota_docx(out_path):
     for idx, q in enumerate(QUESTIONS, start=1):
         lines = q["stem"].strip().split("\n")
         p_q = doc.add_paragraph()
-        p_q.paragraph_format.space_before = Pt(6)
+        p_q.paragraph_format.space_before = Pt(5)
         p_q.paragraph_format.space_after = Pt(2)
         r_qn = p_q.add_run(f"Câu {idx}. ")
         set_run_style(r_qn, font_size=12, bold=True, color=COLOR_AZOTA_BLUE)
@@ -1044,12 +1042,12 @@ def generate_azota_docx(out_path):
                 continue
             p_ex = doc.add_paragraph()
             p_ex.paragraph_format.space_before = Pt(1)
-            p_ex.paragraph_format.space_after = Pt(2)
+            p_ex.paragraph_format.space_after = Pt(1.5)
             if re.match(r'^(\(\d+\)|\([a-z]\))', txt):
                 p_ex.paragraph_format.left_indent = Cm(0.5)
             render_text_clean(p_ex, txt, base_size=12)
 
-        # Phương án A, B, C, D chuẩn Azota (gạch chân nhãn đáp án đúng)
+        # Phương án A, B, C, D chuẩn Azota (chỉ gạch chân nhãn đáp án đúng)
         opts = q["options"]
         correct_ans = q["answer"]
         clean_lens = [len(re.sub(r'[*_~^]', '', opts[k])) for k in ["A", "B", "C", "D"]]
@@ -1059,16 +1057,24 @@ def generate_azota_docx(out_path):
             if prefix_tab:
                 p.add_run("\t")
             r_lbl = p.add_run(f"{letter}.")
-            set_run_style(r_lbl, font_size=12, bold=True, color=COLOR_AZOTA_BLUE)
+            set_run_style(r_lbl, font_size=12, bold=True)
             r_lbl.underline = (letter == correct_ans)
             r_sp = p.add_run(" ")
             set_run_style(r_sp, font_size=12)
             render_text_clean(p, txt, base_size=12)
 
-        if max_len <= 34:
+        if max_len <= 16:
+            p_opt = doc.add_paragraph()
+            p_opt.paragraph_format.space_before = Pt(1.5)
+            p_opt.paragraph_format.space_after = Pt(2)
+            p_opt.paragraph_format.tab_stops.add_tab_stop(Cm(4.2), WD_TAB_ALIGNMENT.LEFT)
+            p_opt.paragraph_format.tab_stops.add_tab_stop(Cm(8.4), WD_TAB_ALIGNMENT.LEFT)
+            p_opt.paragraph_format.tab_stops.add_tab_stop(Cm(12.6), WD_TAB_ALIGNMENT.LEFT)
+            for i_l, letter in enumerate(["A", "B", "C", "D"]):
+                add_azota_opt(p_opt, letter, opts[letter], prefix_tab=(i_l > 0))
+        elif max_len <= 34:
             for pair in [("A", "B"), ("C", "D")]:
                 p_opt = doc.add_paragraph()
-                p_opt.paragraph_format.left_indent = Cm(0.5)
                 p_opt.paragraph_format.space_before = Pt(1.5)
                 p_opt.paragraph_format.space_after = Pt(1.5)
                 p_opt.paragraph_format.tab_stops.add_tab_stop(Cm(8.5), WD_TAB_ALIGNMENT.LEFT)
@@ -1077,26 +1083,9 @@ def generate_azota_docx(out_path):
         else:
             for letter in ["A", "B", "C", "D"]:
                 p_opt = doc.add_paragraph()
-                p_opt.paragraph_format.left_indent = Cm(0.5)
                 p_opt.paragraph_format.space_before = Pt(1.5)
                 p_opt.paragraph_format.space_after = Pt(1.5)
                 add_azota_opt(p_opt, letter, opts[letter], prefix_tab=False)
-
-        # Lời giải chuẩn Azota
-        p_lg = doc.add_paragraph()
-        p_lg.paragraph_format.space_before = Pt(2)
-        p_lg.paragraph_format.space_after = Pt(1)
-        r_lg = p_lg.add_run("Lời giải:")
-        set_run_style(r_lg, font_size=12, bold=True)
-
-        for sln in q["solution"].strip().split("\n"):
-            sln = sln.strip()
-            if not sln:
-                continue
-            p_sl = doc.add_paragraph()
-            p_sl.paragraph_format.space_before = Pt(1)
-            p_sl.paragraph_format.space_after = Pt(1.5)
-            render_text_clean(p_sl, sln, base_size=12)
 
     os.makedirs(os.path.dirname(out_path), exist_ok=True)
     doc.save(out_path)
