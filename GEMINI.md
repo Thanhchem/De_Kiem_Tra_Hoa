@@ -235,6 +235,43 @@ Khi người dùng nhắc đến **"kho đề 11"**, **"ngân hàng câu hỏi H
 - **Script sinh và cập nhật ngân hàng:** `c:\Antigravity_Thanh\scripts\build_ngan_hang_hoa11_full.py`.
 - **Kho hình ảnh sơ đồ/thí nghiệm trích xuất:** `c:\Antigravity_Thanh\San_Pham\images_hoa11\`.
 
+---
+
+## 9. QUY TẮC KIỂM DUYỆT CHẤT LƯỢNG ĐỀ THI, XÁO ĐỀ, AZOTA & EXCEL ĐÁP ÁN (BẮT BUỘC)
+
+Trước khi xuất bản bất kỳ đề kiểm tra mới nào (Hóa 10, 11, 12 hoặc KHTN), AI **BẮT BUỘC** tự kiểm duyệt qua toàn bộ 5 nguyên tắc sau để tránh sai sót chuyên môn và lỗi chấm thi:
+
+### 9.1. Chống trùng ý tưởng & chống lộ đáp án chéo giữa các phần
+- Rà soát toàn bộ chất, công thức, cấu hình, khái niệm xuất hiện ở **Phần I, Phần II và Phần III**: tuyệt đối không để câu ở Phần II/III vô tình giải đáp hoặc gợi ý trực tiếp cho câu ở Phần I (và ngược lại).
+- Mỗi mục tiêu kiến thức cụ thể (ví dụ: liên kết cho–nhận trong $\text{NH}_4^+$, cấu hình đặc biệt của $\text{Cu}$, đếm liên kết $\sigma/\pi$ của $\text{CO}_2$...) chỉ kiểm tra ở **tối đa 1 vị trí** trong đề.
+
+### 9.2. Bám sát 100% chuẩn chương trình CT GDPT 2018 đúng khối lớp & thuật ngữ SGK
+- Không đưa kiến thức "vượt trần" sang đề đại trà của lớp dưới (ví dụ: không đưa cấu hình electron ion kim loại chuyển tiếp như $\text{Fe}^{3+}$ của Hóa 12 vào đề đại trà Hóa 10; không đưa mục đọc thêm/ngoại lệ như $\text{BF}_3$ nếu không có dẫn giải hoặc yêu cầu riêng cho lớp chọn).
+- Sử dụng chính xác thuật ngữ chuẩn SGK mới (ví dụ: dùng **"số lượng liên kết"** thay vì *"bậc liên kết"* ở Hóa 10).
+- Luôn tuân thủ tuyệt đối các giới hạn loại trừ chương/bài mà người dùng yêu cầu (kiểm tra tự động bằng regex trên toàn bộ đề, phương án và lời giải).
+
+### 9.3. Đủ dữ kiện khoa học trong đề dẫn (chuẩn đánh giá năng lực BGD)
+- Khi yêu cầu so sánh/giải thích tính chất vật lí (nhiệt độ nóng chảy, nhiệt độ sôi), phân cực phân tử hoặc phân loại liên kết theo hiệu độ âm điện: **phải cung cấp đầy đủ dữ kiện thực nghiệm/cấu tạo ngay trong đề dẫn** (ví dụ: giá trị độ âm điện $\chi$, số liệu $t_{\text{nc}}$, cấu tạo đường thẳng $\text{O}=\text{C}=\text{O}$...), không bắt học sinh học thuộc lòng số liệu.
+
+### 9.4. Cân bằng độ khó & Kiểm chứng tự động bằng Python
+- Phân bố độ khó phù hợp thời gian làm bài (50 phút cho cấu trúc chuẩn BGD 18–4–6); Phần III ưu tiên bài toán gọn gàng, phân hóa rõ nhưng không cồng kềnh quá mức.
+- **Kiểm chứng bắt buộc trước khi bàn giao:**
+  - Dùng Python tính kiểm tra lại **100% phép toán** và kết quả làm tròn (đáp án Phần III tối đa 4 ký tự, dấu phẩy `,` cho số thập phân).
+  - Phân bố đáp án Phần I cân bằng đều giữa `A, B, C, D` và **không có 3 câu liên tiếp cùng đáp án**.
+  - Các câu Phần II (Đúng/Sai) phải có **mẫu đáp án đa dạng** (không lặp cùng 1 mẫu `Đ-Đ-S-Đ` cho nhiều câu).
+  - Không còn bất kỳ ký hiệu đánh dấu chưa xử lý (`~`, `^`, `*`, `_`) và **0 bảng (Table)** trong nội dung Word.
+  - Khi xáo đề: kiểm tra lời giải không còn chữ cái đáp án cũ (vd *"Vậy C sai"*), tự động cập nhật lại thứ tự lời giải `a), b), c), d)` ở Phần II và nhãn đáp án đúng ở Phần I.
+
+### 9.5. Quy chuẩn xuất File Azota, Excel đáp án 81 cột & PowerPoint Tivi 16:9
+- **File Azota (.docx):** Không có Header/Footer/khung tiêu đề; chỉ giữ câu hỏi và **gạch chân nhãn đáp án đúng (`A.`/`B.`/`C.`/`D.`)**, **không chèn phần `Lời giải:`** trừ khi người dùng yêu cầu thêm.
+- **File Excel đáp án khi xáo đề (.xlsx):** Đúng chuẩn `Sheet1` gồm **81 cột (`A` → `CC`)** để nạp phần mềm chấm phiếu tô trắc nghiệm:
+  - Cột `A`: `Đề\câu` (Hàng 2 là mã đề gốc `0000`, các hàng tiếp theo là các mã đề xáo).
+  - Cột `B` → `AO` (`1` → `40`): Phần I (`A`/`B`/`C`/`D`, để trống các cột dư).
+  - Cột `AP` → `BU` (`1a` → `8d`): Phần II dùng đúng ký tự **`D`** (Đúng) / **`S`** (Sai).
+  - Cột `BV` → `CC` (`1` → `8`): Phần III dùng dấu phẩy `,` cho số thập phân.
+- **File PowerPoint chiếu Tivi 16:9 (.pptx):** Khổ `13,333 × 7,5 in` (16:9), nền trắng `#FFFFFF`, chữ đen `Times New Roman`, không khung viền rườm rà; chỉ số trên/dưới chuẩn DrawingML XML; câu lý thuyết đếm nhiều dòng tách riêng 1 câu/slide tránh tràn; Phần III để trống 50–60% phía dưới chữa bài; có slide Bảng đáp án cuối cùng và nhúng lời giải vào Speaker Notes.
+
+
 
 
 
