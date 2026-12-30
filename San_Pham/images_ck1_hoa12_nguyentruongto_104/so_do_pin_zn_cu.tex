@@ -1,0 +1,56 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[utf8]{inputenc}
+\usepackage[vietnamese]{babel}
+\usepackage{amsmath}
+\usepackage[version=4]{mhchem}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,calc}
+
+\begin{document}
+\begin{tikzpicture}[>=Stealth, font=\small\sffamily]
+  % --- Cốc trái (ZnSO4) ---
+  \fill[blue!10] (-3.2,-1.6) rectangle (-0.8,-0.15);
+  \draw[line width=0.9pt] (-3.25,0.6) -- (-3.25,-1.65) -- (-0.75,-1.65) -- (-0.75,0.6);
+  \draw[line width=0.5pt, blue!50!black] (-3.25,-0.15) -- (-0.75,-0.15);
+  \node[below=3pt] at (-2.0,-1.65) {\ce{ZnSO4}};
+
+  % Thanh điện cực Zn
+  \fill[gray!55] (-2.75,-1.35) rectangle (-2.42,0.95);
+  \draw[line width=0.8pt] (-2.75,-1.35) rectangle (-2.42,0.95);
+  \node[left=3pt] at (-2.75,0.75) {\textbf{Zn}};
+
+  % --- Cốc phải (CuSO4 1M) ---
+  \fill[cyan!22] (0.8,-1.6) rectangle (3.2,-0.15);
+  \draw[line width=0.9pt] (0.75,0.6) -- (0.75,-1.65) -- (3.25,-1.65) -- (3.25,0.6);
+  \draw[line width=0.5pt, cyan!60!black] (0.75,-0.15) -- (3.25,-0.15);
+  \node[below=3pt] at (2.0,-1.65) {\ce{CuSO4}\ 1M};
+
+  % Thanh điện cực Cu
+  \fill[orange!55!brown!75] (2.42,-1.35) rectangle (2.75,0.95);
+  \draw[line width=0.8pt] (2.42,-1.35) rectangle (2.75,0.95);
+  \node[right=3pt] at (2.75,0.75) {\textbf{Cu}};
+
+  % --- Cầu muối (ống chữ U ngược) ---
+  \draw[line width=6.5pt, gray!25, rounded corners=6pt]
+    (-1.25,-1.05) -- (-1.25,1.25) -- (1.25,1.25) -- (1.25,-1.05);
+  \draw[line width=0.8pt, rounded corners=7pt]
+    (-1.38,-1.05) -- (-1.38,1.38) -- (1.38,1.38) -- (1.38,-1.05);
+  \draw[line width=0.8pt, rounded corners=5pt]
+    (-1.12,-1.05) -- (-1.12,1.12) -- (1.12,1.12) -- (1.12,-1.05);
+  % Bông nút 2 đầu cầu muối
+  \draw[line width=0.7pt] (-1.38,-1.05) -- (-1.12,-1.05);
+  \draw[line width=0.7pt] (1.12,-1.05) -- (1.38,-1.05);
+  \node[below=3pt] at (0,-1.65) {Cầu muối};
+  \draw[->, line width=0.6pt, gray!70!black] (0,-1.55) -- (0,1.08);
+
+  % --- Dây dẫn và Điện kế ---
+  \draw[line width=0.9pt] (-2.585,0.95) -- (-2.585,2.2) -- (-0.42,2.2);
+  \draw[line width=0.9pt] (2.585,0.95) -- (2.585,2.2) -- (0.42,2.2);
+
+  % Kí hiệu Điện kế (Vôn kế / Điện kế G hoặc V)
+  \fill[white] (0,2.2) circle (0.42);
+  \draw[line width=0.9pt] (0,2.2) circle (0.42);
+  \node at (0,2.2) {\textbf{V}};
+  \node[above=3pt] at (0,2.62) {Điện kế};
+\end{tikzpicture}
+\end{document}
