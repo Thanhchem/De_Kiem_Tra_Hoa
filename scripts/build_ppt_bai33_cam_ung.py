@@ -587,8 +587,8 @@ s10 = new_slide(prs)
 add_banner(s10, 'I. THẢO LUẬN – THÊM VÍ DỤ CẢM ỨNG Ở THỰC VẬT')
 
 add_textbox(s10, 1.4, 1.65, 31.0, 0.9,
-            text='Câu 2 (Trang 139): Nêu thêm một số ví dụ về hiện tượng cảm ứng ở THỰC VẬT (chỉ rõ kích thích & phản ứng):',
-            font_name=FONT_MAIN, font_size=19, bold=True, color=C_NAVY)
+            text='Câu 2 (Trang 139): Nêu thêm một số ví dụ về hiện tượng cảm ứng ở THỰC VẬT (kích thích & phản ứng):',
+            font_name=FONT_MAIN, font_size=18.5, bold=True, color=C_NAVY)
 
 rh10 = [1.3, 3.0, 3.0, 3.0, 3.0]
 t10_sh = s10.shapes.add_table(5, 3, Cm(1.4), Cm(2.7), Cm(31.0), Cm(sum(rh10)))
